@@ -27,8 +27,10 @@ React, using Typescript. We will use Vite to build the client.
 
 TailwindCSS will be used for styling the client.
 
+For simple components we will look at shadcn.ui which is a minimal ui component library.
+
 #### Server
 
 For the database. We will use PostgreSQL.
 
-We will also create an Express.js backend. Which will communicate with our postgreSQL database.
+We will also create an Express.js backend. Which will communicate with our postgreSQL database. We will use Drizzle ORM to handle communication with the database.
