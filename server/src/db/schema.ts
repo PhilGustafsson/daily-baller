@@ -9,7 +9,7 @@ import {
 } from "drizzle-orm/pg-core";
 
 export const playersTable = pgTable("players", {
-  id: integer().primaryKey().generatedAlwaysAsIdentity(),
+  id: integer().primaryKey(),
   name: varchar({ length: 255 }).notNull(),
   birthDate: date("birth_date").notNull(),
   length: smallint().notNull(),
@@ -25,7 +25,7 @@ export const playersRelations = relations(playersTable, ({ many }) => ({
 }));
 
 export const trophiesTable = pgTable("trophies", {
-  id: integer().primaryKey().generatedAlwaysAsIdentity(),
+  id: integer().primaryKey(),
   name: varchar({ length: 255 }).notNull(),
   imageUrl: varchar("image_url", { length: 255 }).notNull(),
 });
@@ -62,7 +62,7 @@ export const playersToTrophiesRelations = relations(
 );
 
 export const leaguesTable = pgTable("leagues", {
-  id: integer().primaryKey().generatedAlwaysAsIdentity(),
+  id: integer().primaryKey(),
   name: varchar({ length: 255 }).notNull(),
   imageUrl: varchar("image_url", { length: 255 }).notNull(),
 });
@@ -72,10 +72,12 @@ export const leaguesRelations = relations(leaguesTable, ({ many }) => ({
 }));
 
 export const clubsTable = pgTable("clubs", {
-  id: integer().primaryKey().generatedAlwaysAsIdentity(),
+  id: integer().primaryKey(),
   name: varchar({ length: 255 }).notNull(),
   imageUrl: varchar("image_url", { length: 255 }).notNull(),
-  leagueId: integer("league_id").notNull(),
+  leagueId: integer("league_id")
+    .notNull()
+    .references(() => leaguesTable.id),
 });
 
 export const clubsRelations = relations(clubsTable, ({ one }) => ({
