@@ -29,6 +29,8 @@ TailwindCSS will be used for styling the client.
 
 For simple components we will look at shadcn.ui which is a minimal ui component library.
 
+For data fetching we use Tanstack-Query (formerly React-Query).
+
 #### Server
 
 For the database. We will use PostgreSQL.
