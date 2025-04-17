@@ -8,6 +8,7 @@ export type Club = {
   id: number;
   name: string;
   league: League;
+  imageUrl: string;
 };
 
 export type Trophy = {
@@ -16,14 +17,16 @@ export type Trophy = {
   imageUrl: string;
 };
 
+export type playersToClubs = { clubId: number; playerId: number; club: Club };
+
 export type Player = {
   id: number;
   name: string;
   length: number;
   age: number;
   marketValue: number;
-  clubs: Club[];
-  trophies: Trophy[];
+  playersToClubs: playersToClubs[];
+  playersToTrophies: Trophy[];
   position: string;
   imageUrl: string;
 };
