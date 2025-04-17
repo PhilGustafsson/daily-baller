@@ -23,7 +23,7 @@ export type Player = {
   id: number;
   name: string;
   length: number;
-  age: number;
+  birthDate: string;
   marketValue: number;
   playersToClubs: playersToClubs[];
   playersToTrophies: Trophy[];

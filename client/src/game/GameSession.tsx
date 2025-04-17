@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Player } from "../models";
 import { fetchPlayerByName } from "../fetch";
 import { useQuery } from "@tanstack/react-query";
+import GuessSummary from "./GuessSummary";
 
 interface GameSessionProps {
   correctPlayer: Player;
@@ -36,16 +37,16 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
       >
         Guess
       </button>
-      <h1>{correctPlayer.name}</h1>
-      <img src={correctPlayer.imageUrl} alt={correctPlayer.name} />
-      <h2>Clubs</h2>
-      <ul>
-        {correctPlayer.playersToClubs.map((p) => (
-          <li key={p.club.id}>
-            <img src={p.club.imageUrl} alt={p.club.name} />
-          </li>
-        ))}
-      </ul>
+      <div className="flex flex-col items-center justify-center h-full w-[50vw] text-primary border-2 border-white rounded-lg p-4">
+        {guessedPlayers.length > 0 &&
+          guessedPlayers.map((guessedPlayer) => (
+            <GuessSummary
+              key={guessedPlayer.id}
+              correctPlayer={correctPlayer}
+              guessedPlayer={guessedPlayer}
+            />
+          ))}
+      </div>
     </div>
   );
 };
