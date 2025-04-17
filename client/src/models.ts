@@ -29,4 +29,5 @@ export type Player = {
   playersToTrophies: Trophy[];
   position: string;
   imageUrl: string;
+  totalGoals: number;
 };

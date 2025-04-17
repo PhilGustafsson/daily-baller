@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Player } from "../models";
 import { fetchPlayerByName } from "../fetch";
 import { useQuery } from "@tanstack/react-query";
-import GuessSummary from "./GuessSummary";
+import GuessSummary from "./GuessRow/GuessSummary";
 
 interface GameSessionProps {
   correctPlayer: Player;

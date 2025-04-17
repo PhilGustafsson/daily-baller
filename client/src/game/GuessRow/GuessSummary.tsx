@@ -1,4 +1,4 @@
-import { Player } from "../models";
+import { Player } from "../../models";
 
 interface GuessSummaryProps {
   correctPlayer: Player;
@@ -7,7 +7,7 @@ interface GuessSummaryProps {
 
 const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
   return (
-    <div className="flex flex-row items-center w-full justify-start border-primary p-4 mb-4 bg-background border-b-2">
+    <div className="flex flex-row items-center w-full justify-start border-white p-4 mb-4 bg-background border-b-1">
       <div className="flex flex-col items-center justify-start">
         <img
           src={guessedPlayer.imageUrl}
