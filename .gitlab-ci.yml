@@ -50,6 +50,6 @@ test-server:
     - cd server
     - npm ci
     - npm run start &
-    - npx wait-on http://localhost:3000
+    - npx wait-on http://localhost:3000 &
     - npm run test
     - exit 0
