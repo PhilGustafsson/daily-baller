@@ -1,0 +1,53 @@
+stages:
+  - setup
+  - build
+  - test
+
+variables:
+  DATABASE_URL: postgres://user:password@localhost:5432/cidb
+  POSTGRES_DB: cidb
+  POSTGRES_USER: user
+  POSTGRES_PASSWORD: password
+
+services:
+  - name: postgres:15
+    alias: postgres
+
+default:
+  image: node:18
+
+cache:
+  paths:
+    - frontend/node_modules/
+    - backend/node_modules/
+
+before_script:
+  - apt-get update && apt-get install -y libpq-dev
+
+build-backend:
+  stage: build
+  script:
+    - cd backend
+    - npm ci
+    - npx drizzle-kit push
+    - npm run build
+  artifacts:
+    paths:
+      - backend/dist
+
+build-frontend:
+  stage: build
+  script:
+    - cd frontend
+    - npm ci
+    - npm run build
+  artifacts:
+    paths:
+      - frontend/dist
+
+test-backend:
+  stage: test
+  script:
+    - cd backend
+    - npm ci
+    - npm run test

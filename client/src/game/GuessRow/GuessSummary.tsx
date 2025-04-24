@@ -14,6 +14,7 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
           alt={guessedPlayer.name}
           className="w-24 h-24 rounded-full"
         />
+        {correctPlayer.name}
         <h2 className="text-lg font-bold">{guessedPlayer.name}</h2>
       </div>
     </div>

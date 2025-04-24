@@ -10,7 +10,7 @@ interface GuessSummaryBoxProps {
 }
 
 const GuessSummaryBox = ({ type }: GuessSummaryBoxProps) => {
-  return <div className="bg-primary w-[200px] h-[200px]"></div>;
+  return <div className="bg-primary w-[200px] h-[200px]">{type}</div>;
 };
 
 export default GuessSummaryBox;

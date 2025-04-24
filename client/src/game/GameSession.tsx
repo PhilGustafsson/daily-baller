@@ -28,6 +28,7 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
         onChange={(e) => setSearch(e.target.value)}
         placeholder="Search for a player"
       />
+      {isLoadingSearchedPlayer && <p>Loading...</p>}
       <button
         onClick={() => {
           if (searchedPlayer) {
