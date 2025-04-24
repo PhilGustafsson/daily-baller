@@ -55,23 +55,16 @@ unit-test-server:
 
 start-server:
   stage: start
+  services:
+    - name: postgres:15
+      alias: postgres
   script:
     - cd server
     - npm ci
-    - npm run start
+    - npm run start &
   environment:
     name: production
     url: http://localhost:3000
   dependencies:
     - build-server
     - build-client
-  services:
-    - name: postgres:15
-      alias: postgres
-  variables:
-    DATABASE_URL: postgres://user:password@postgres:5432/cidb
-    POSTGRES_DB: cidb
-    POSTGRES_USER: user
-    POSTGRES_PASSWORD: password
-  ports:
-    - 3000:3000
