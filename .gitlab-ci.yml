@@ -29,7 +29,6 @@ build-server:
     - npm ci
     - npx drizzle-kit push
     - npm run build
-    - npm run start
   artifacts:
     paths:
       - server/dist
