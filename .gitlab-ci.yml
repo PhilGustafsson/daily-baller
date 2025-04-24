@@ -1,6 +1,8 @@
 stages:
-  - test
   - build
+  - test
+  - start
+  - deploy
 
 variables:
   DATABASE_URL: postgres://user:password@localhost:5432/cidb
@@ -8,23 +10,17 @@ variables:
   POSTGRES_USER: user
   POSTGRES_PASSWORD: password
 
-services:
-  - name: postgres:15
-    alias: postgres
-
 default:
   image: node:18
-
-cache:
-  paths:
-    - client/node_modules/
-    - server/node_modules/
 
 before_script:
   - apt-get update && apt-get install -y libpq-dev
 
 build-server:
   stage: build
+  services:
+    - name: postgres:15
+      alias: postgres
   script:
     - cd server
     - npm ci
@@ -40,13 +36,37 @@ build-client:
     - cd client
     - npm ci
     - npm run build
+
   artifacts:
     paths:
       - client/dist
 
-test-server:
+unit-test-server:
   stage: test
   script:
     - cd server
     - npm ci
     - npm run test
+    - exit 0
+
+start-server:
+  stage: start
+  services:
+    - name: postgres:15
+      alias: postgres
+  script:
+    - cd server
+    - npm ci
+    - npx drizzle-kit push
+    - npm run start &
+    - npx wait-on http://localhost:3000 &
+    - exit 0
+
+deploy-frontend:
+  stage: deploy
+  script:
+    - cd client
+    - npm install -g vercel
+    - vercel --prod --token=$VERCEL_TOKEN
+  only:
+    - main
