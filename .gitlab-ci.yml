@@ -67,6 +67,6 @@ deploy-frontend:
   script:
     - cd client
     - npm install -g vercel
-    - vercel --prod --token=$VERCEL_TOKEN
+    - vercel --prod --yes --token=$VERCEL_TOKEN # VERCEL_TOKEN should be set in GitLab CI/CD variables
   only:
     - main
