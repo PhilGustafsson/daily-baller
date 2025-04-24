@@ -62,9 +62,6 @@ start-server:
   environment:
     name: production
     url: http://localhost:3000
-  only:
-    - master
-  when: manual
   dependencies:
     - build-server
     - build-client
