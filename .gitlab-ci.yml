@@ -1,6 +1,6 @@
 stages:
-  - test
   - build
+  - test
 
 variables:
   DATABASE_URL: postgres://user:password@localhost:5432/cidb
@@ -29,6 +29,7 @@ build-server:
     - npm ci
     - npx drizzle-kit push
     - npm run build
+    - npm run start
   artifacts:
     paths:
       - server/dist
@@ -39,6 +40,7 @@ build-client:
     - cd client
     - npm ci
     - npm run build
+
   artifacts:
     paths:
       - client/dist

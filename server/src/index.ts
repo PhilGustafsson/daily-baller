@@ -88,3 +88,7 @@ app.get("/player/:name", async (req, res) => {
   });
   res.json(player);
 });
+
+app.get("/test", async (req, res) => {
+  res.json({ message: "Hello from test" });
+});
