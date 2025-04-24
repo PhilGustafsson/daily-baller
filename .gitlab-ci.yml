@@ -1,7 +1,6 @@
 stages:
-  - setup
-  - build
   - test
+  - build
 
 variables:
   DATABASE_URL: postgres://user:password@localhost:5432/cidb
@@ -18,36 +17,36 @@ default:
 
 cache:
   paths:
-    - frontend/node_modules/
-    - backend/node_modules/
+    - client/node_modules/
+    - server/node_modules/
 
 before_script:
   - apt-get update && apt-get install -y libpq-dev
 
-build-backend:
+build-server:
   stage: build
   script:
-    - cd backend
+    - cd server
     - npm ci
     - npx drizzle-kit push
     - npm run build
   artifacts:
     paths:
-      - backend/dist
+      - server/dist
 
-build-frontend:
+build-client:
   stage: build
   script:
-    - cd frontend
+    - cd client
     - npm ci
     - npm run build
   artifacts:
     paths:
-      - frontend/dist
+      - client/dist
 
-test-backend:
+test-server:
   stage: test
   script:
-    - cd backend
+    - cd server
     - npm ci
     - npm run test
