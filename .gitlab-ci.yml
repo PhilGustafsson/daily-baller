@@ -8,10 +8,6 @@ variables:
   POSTGRES_USER: user
   POSTGRES_PASSWORD: password
 
-services:
-  - name: postgres:15
-    alias: postgres
-
 default:
   image: node:18
 
@@ -25,6 +21,9 @@ before_script:
 
 build-server:
   stage: build
+  services:
+    - name: postgres:15
+      alias: postgres
   script:
     - cd server
     - npm ci
