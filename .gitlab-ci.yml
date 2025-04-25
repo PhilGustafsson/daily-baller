@@ -1,5 +1,6 @@
 stages:
-  - build
+  - build-server
+  - build-client
   - test
   - start
   - deploy
@@ -11,30 +12,29 @@ variables:
   POSTGRES_PASSWORD: password
 
 default:
-  image: node:18
+  image: node:20
+  services:
+    - postgres
 
 before_script:
-  - apt-get update && apt-get install -y libpq-dev
+  - cd server && npm ci
+  - cd ../client && npm ci
+  - cd ../
 
 build-server:
-  stage: build
-  services:
-    - name: postgres:15
-      alias: postgres
+  stage: build-server
   script:
     - cd server
-    - npm ci
-    - npx drizzle-kit push
+    - npx drizzle-kit push # setup database schema
     - npm run build
   artifacts:
     paths:
       - server/dist
 
 build-client:
-  stage: build
+  stage: build-client
   script:
     - cd client
-    - npm ci
     - npm run build
 
   artifacts:
@@ -45,19 +45,13 @@ unit-test-server:
   stage: test
   script:
     - cd server
-    - npm ci
     - npm run test
     - exit 0
 
 start-server:
   stage: start
-  services:
-    - name: postgres:15
-      alias: postgres
   script:
     - cd server
-    - npm ci
-    - npx drizzle-kit push
     - npm run start &
     - npx wait-on http://localhost:3000 &
     - exit 0
