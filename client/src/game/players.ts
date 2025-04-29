@@ -115,3 +115,14 @@ const getLeagueIdsFromPlayer = (player: Player): number[] => {
 const getTrophyIdsFromPlayer = (player: Player): number[] => {
   return player.playersToTrophies.map((trophy) => trophy.trophy.id);
 };
+
+export const getPositionAbbreviation = (position: string): string => {
+  const words = position.split(" ");
+  if (words.length > 1) {
+    return words
+      .map((word) => word[0])
+      .join("")
+      .toUpperCase();
+  }
+  return position.slice(0, 2).toUpperCase();
+};
