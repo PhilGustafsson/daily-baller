@@ -29,10 +29,6 @@ app.get("/daily_player/:date", async (req, res) => {
         },
       },
       playersToTrophies: {
-        columns: {
-          trophyId: false,
-          playerId: false,
-        },
         with: {
           trophy: true,
         },
@@ -76,10 +72,6 @@ app.get("/player/:name", async (req, res) => {
         },
       },
       playersToTrophies: {
-        columns: {
-          trophyId: false,
-          playerId: false,
-        },
         with: {
           trophy: true,
         },
