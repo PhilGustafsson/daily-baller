@@ -14,7 +14,10 @@
     --color-secondary-900: #006A72;
 
     --color-background: #212830;
-    
+
+    --color-correct: #41CE5C;
+    --color-incorrect: #a32727;
+    --color-partially-correct: #c9c53c;
 }
 
 
