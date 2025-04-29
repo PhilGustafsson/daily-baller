@@ -19,15 +19,22 @@ export type Trophy = {
 
 export type playersToClubs = { clubId: number; playerId: number; club: Club };
 
+export type playersToTrophies = {
+  trophy: Trophy;
+  playerId: number;
+  trophyId: number;
+};
+
 export type Player = {
   id: number;
   name: string;
   length: number;
+  nationality: string;
   birthDate: string;
   marketValue: number;
   playersToClubs: playersToClubs[];
-  playersToTrophies: Trophy[];
-  position: string;
+  playersToTrophies: playersToTrophies[];
+  primaryPosition: string;
   imageUrl: string;
   totalGoals: number;
 };
