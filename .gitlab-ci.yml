@@ -1,5 +1,5 @@
 stages:
-  - deploy-frontend
+  - deploy
 
 deploy-frontend:
   stage: deploy
