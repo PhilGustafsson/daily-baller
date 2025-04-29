@@ -38,7 +38,7 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
       >
         Guess
       </button>
-      <div className="flex flex-col items-center justify-center h-full w-[50vw] text-primary border-2 border-white rounded-lg p-4">
+      <div className="flex flex-col items-center justify-center h-full w-[75vw] text-primary border-2 border-white rounded-lg p-4">
         {guessedPlayers.length > 0 &&
           guessedPlayers.map((guessedPlayer) => (
             <GuessSummary
