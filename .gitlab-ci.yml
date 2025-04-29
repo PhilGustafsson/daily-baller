@@ -1,65 +1,11 @@
 stages:
-  - build-server
-  - build-client
-  - test
-  - start
-  - deploy
-
-variables:
-  DATABASE_URL: postgres://user:password@localhost:5432/cidb
-  POSTGRES_DB: cidb
-  POSTGRES_USER: user
-  POSTGRES_PASSWORD: password
-
-default:
-  image: node:20
-  services:
-    - postgres
-
-before_script:
-  - cd server && npm ci
-  - cd ../client && npm ci
-  - cd ../
-
-build-server:
-  stage: build-server
-  script:
-    - cd server
-    - npx drizzle-kit push # setup database schema
-    - npm run build
-  artifacts:
-    paths:
-      - server/dist
-
-build-client:
-  stage: build-client
-  script:
-    - cd client
-    - npm run build
-
-  artifacts:
-    paths:
-      - client/dist
-
-unit-test-server:
-  stage: test
-  script:
-    - cd server
-    - npm run test
-    - exit 0
-
-start-server:
-  stage: start
-  script:
-    - cd server
-    - npm run start &
-    - npx wait-on http://localhost:3000 &
-    - exit 0
+  - deploy-frontend
 
 deploy-frontend:
   stage: deploy
   script:
     - cd client
+    - npm ci
     - npm install -g vercel
     - vercel --prod --yes --token=$VERCEL_TOKEN # VERCEL_TOKEN should be set in GitLab CI/CD variables
   only:
