@@ -43,25 +43,27 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
 
   console.log("Guessed Players:", guessedPlayers);
   return (
-    <div>
-      <AutoComplete
-        selectedValue={selectedPlayerId}
-        onSelectedValueChange={(id) => {
-          setSelectedPlayerId(id);
-        }}
-        searchValue={search}
-        onSearchValueChange={setSearch}
-        items={
-          searchedPlayers?.map((player) => ({
-            value: player.id.toString(),
-            label: player.name,
-          })) ?? []
-        }
-        isLoading={isLoadingSearchedPlayers}
-        emptyMessage="No players found."
-        placeholder="Search Player"
-      />
-      <div className="flex flex-col items-center justify-center h-full w-[75vw] text-primary border-2 border-white rounded-lg p-4">
+    <div className="flex flex-col items-center w-full h-full">
+      <div className="flex mb-4 w-1/2 justify-center">
+        <AutoComplete
+          selectedValue={selectedPlayerId}
+          onSelectedValueChange={(id) => {
+            setSelectedPlayerId(id);
+          }}
+          searchValue={search}
+          onSearchValueChange={setSearch}
+          items={
+            searchedPlayers?.map((player) => ({
+              value: player.id.toString(),
+              label: player.name,
+            })) ?? []
+          }
+          isLoading={isLoadingSearchedPlayers}
+          emptyMessage="No players found."
+          placeholder="Search Player"
+        />
+      </div>
+      <div className="flex flex-col w-full h-full items-center justify-center p-4">
         {guessedPlayers.length > 0 &&
           guessedPlayers.map((guessedPlayer) => (
             <GuessSummary

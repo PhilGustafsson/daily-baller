@@ -22,16 +22,18 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
     return getAgeFromBirthDate(guessedPlayer.birthDate);
   }, [guessedPlayer]);
   return (
-    <div className="flex flex-row items-center w-full h-full justify-start border-white p-4 bg-amber-100 border-b-1">
-      <div className="flex flex-col items-center justify-start bg-amber-950 w-[15%]">
+    <div className="flex flex-row items-center w-full h-full justify-start mb-4 p-2 border-2 rounded-lg border-white bg-green-700">
+      <div className="flex flex-col items-center justify-star w-[25%] h-full">
         <img
           src={guessedPlayer.imageUrl}
           alt={guessedPlayer.name}
           className="w-24 h-24 rounded-full"
         />
-        <h2 className="text-lg font-bold">{guessedPlayer.name}</h2>
+        <h2 className="sm:text-xs lg:text-lg text-white font-bold">
+          {guessedPlayer.name}
+        </h2>
       </div>
-      <div className="flex flex-row items-center w-[85%] h-full justify-end bg-amber-700 ">
+      <div className="flex flex-row items-center w-[75%] h-full justify-center bg-amber-50 ">
         <GuessSummaryBox title="Age" type={guessResult.age}>
           <h1>{birthdate}</h1>
         </GuessSummaryBox>
@@ -45,7 +47,8 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
                 key={club.club.id}
                 src={club.club.imageUrl}
                 alt={club.club.name}
-                className="w-8 h-8 m-1"
+                className="md:w-6 lg:w-8 xl:w-10 m-0.5 max-w-8"
+                title={club.club.name}
               />
             ))}
           </div>

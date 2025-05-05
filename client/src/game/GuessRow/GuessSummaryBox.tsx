@@ -33,12 +33,12 @@ const GuessSummaryBox = ({
   }, [type]);
 
   return (
-    <div className="h-full">
-      <h2 className="flex flex-col items-center text-lg font-bold text-white">
+    <div className="w-1/6 px-1 bg-amber-900">
+      <h2 className="flex flex-col items-center font-bold sm:text-sm md:text-lg text-white">
         {title}
       </h2>
       <div
-        className={`w-[100px] h-[80%] py-2 mx-1 border-2 text-white border-white rounded-lg flex flex-col justify-center items-center ${backgroundColor} ${className}`}
+        className={`w-full py-2  border-2 text-white border-white rounded-lg flex flex-row justify-center items-center ${backgroundColor} ${className}`}
         {...props}
       >
         {props.children}

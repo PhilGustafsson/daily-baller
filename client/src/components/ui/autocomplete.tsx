@@ -70,7 +70,7 @@ export function AutoComplete<T extends string>({
   };
 
   return (
-    <div className="flex items-center">
+    <div className="flex items-center w-full">
       <Popover open={open} onOpenChange={setOpen}>
         <Command shouldFilter={false}>
           <PopoverAnchor asChild>
@@ -117,14 +117,6 @@ export function AutoComplete<T extends string>({
                       onMouseDown={(e) => e.preventDefault()}
                       onSelect={onSelectItem}
                     >
-                      <Check
-                        className={cn(
-                          "mr-2 h-4 w-4",
-                          selectedValue === option.value
-                            ? "opacity-100"
-                            : "opacity-0"
-                        )}
-                      />
                       {option.label}
                     </CommandItem>
                   ))}
