@@ -4,7 +4,6 @@ import { fetchPlayerById, fetchPlayersByName } from "../fetch";
 import { useQuery } from "@tanstack/react-query";
 import GuessSummary from "./GuessRow/GuessSummary";
 import { AutoComplete } from "@/components/ui/autocomplete";
-import { c } from "node_modules/vite/dist/node/moduleRunnerTransport.d-CXw_Ws6P";
 
 interface GameSessionProps {
   correctPlayer: Player;
@@ -43,7 +42,7 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
 
   console.log("Guessed Players:", guessedPlayers);
   return (
-    <div className="flex flex-col items-center w-full h-full">
+    <div className="flex flex-col items-center w-full">
       <div className="flex mb-4 w-1/2 justify-center">
         <AutoComplete
           selectedValue={selectedPlayerId}
@@ -63,7 +62,7 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
           placeholder="Search Player"
         />
       </div>
-      <div className="flex flex-col w-full h-full items-center justify-center p-4">
+      <div className="flex flex-col w-full h-full items-center justify-center">
         {guessedPlayers.length > 0 &&
           guessedPlayers.map((guessedPlayer) => (
             <GuessSummary

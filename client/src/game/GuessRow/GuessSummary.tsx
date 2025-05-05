@@ -1,10 +1,10 @@
 import { useMemo } from "react";
 import { Player } from "../../models";
 import GuessSummaryBox from "./GuessSummaryBox";
-import { GuessSummaryBoxType } from "./GuessSummaryBox";
 import {
   getAgeFromBirthDate,
   getGuessedResult,
+  getLeaguesFromPlayer,
   getPositionAbbreviation,
 } from "../players";
 
@@ -21,19 +21,24 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
   const birthdate = useMemo(() => {
     return getAgeFromBirthDate(guessedPlayer.birthDate);
   }, [guessedPlayer]);
+
+  const leagues = useMemo(() => {
+    return getLeaguesFromPlayer(guessedPlayer);
+  }, [guessedPlayer]);
+
   return (
-    <div className="flex flex-row items-center w-full h-full justify-start mb-4 p-2 border-2 rounded-lg border-white bg-green-700">
-      <div className="flex flex-col items-center justify-star w-[25%] h-full">
+    <div className="flex flex-row items-center w-full h-full justify-between mb-4 py-2 border-2 rounded-lg border-white bg-background">
+      <div className="flex flex-col items-center sm:w-[15%] lg:w-[25%]">
         <img
           src={guessedPlayer.imageUrl}
           alt={guessedPlayer.name}
-          className="w-24 h-24 rounded-full"
+          className="h-16 w-16 lg:w-24 lg:h-24 rounded-full"
         />
         <h2 className="sm:text-xs lg:text-lg text-white font-bold">
           {guessedPlayer.name}
         </h2>
       </div>
-      <div className="flex flex-row items-center w-[75%] h-full justify-center bg-amber-50 ">
+      <div className="flex flex-row items-center sm:w-[85%] lg:w-[75%] h-full">
         <GuessSummaryBox title="Age" type={guessResult.age}>
           <h1>{birthdate}</h1>
         </GuessSummaryBox>
@@ -54,13 +59,33 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
           </div>
         </GuessSummaryBox>
         <GuessSummaryBox title="Leagues" type={guessResult.leagues}>
-          <div>hej</div>
+          <div className="flex flex-row items-center justify-center flex-wrap">
+            {leagues.map((league) => (
+              <img
+                key={league.id}
+                src={league.imageUrl}
+                alt={league.name}
+                className="md:w-6 lg:w-8 xl:w-10 m-0.5 max-w-8"
+                title={league.name}
+              />
+            ))}
+          </div>
         </GuessSummaryBox>
         <GuessSummaryBox title="Position" type={guessResult.primaryPosition}>
           <div>{getPositionAbbreviation(guessedPlayer.primaryPosition)}</div>
         </GuessSummaryBox>
         <GuessSummaryBox title="Trophies" type={guessResult.trophies}>
-          <div>hej</div>
+          <div className="flex flex-row items-center justify-center flex-wrap">
+            {guessedPlayer.playersToTrophies.map((playerToTrophy) => (
+              <img
+                key={playerToTrophy.trophy.id}
+                src={playerToTrophy.trophy.imageUrl}
+                alt={playerToTrophy.trophy.name}
+                className="md:w-6 lg:w-8 xl:w-10 m-0.5 max-w-8"
+                title={playerToTrophy.trophy.name}
+              />
+            ))}
+          </div>
         </GuessSummaryBox>
       </div>
     </div>
@@ -68,9 +93,3 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
 };
 
 export default GuessSummary;
-
-[
-  {
-    age: GuessSummaryBoxType.CORRECT,
-  },
-];

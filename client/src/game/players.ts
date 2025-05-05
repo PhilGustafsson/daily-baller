@@ -1,4 +1,4 @@
-import { Player } from "../models";
+import { League, Player } from "../models";
 import { GuessSummaryBoxType } from "./GuessRow/GuessSummaryBox";
 
 export const getGuessedResult = (
@@ -125,4 +125,14 @@ export const getPositionAbbreviation = (position: string): string => {
       .toUpperCase();
   }
   return position.slice(0, 2).toUpperCase();
+};
+
+export const getLeaguesFromPlayer = (player: Player): League[] => {
+  let leagues: League[] = [];
+  player.playersToClubs.forEach((club) => {
+    if (!leagues.some((league) => league.id === club.club.league.id)) {
+      leagues.push(club.club.league);
+    }
+  });
+  return leagues;
 };

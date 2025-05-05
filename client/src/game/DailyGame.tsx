@@ -20,7 +20,7 @@ const DailyGame = () => {
   };
 
   return (
-    <div className="flex flex-col h-full items-center justify-start mt-10 bg-background xl:w-[50vw] lg:w-[75vw] sm:w-[100vw] md:w-[100vw] mx-auto px-4 text-primary">
+    <div className="flex flex-col items-center justify-start bg-background h-screen mx-auto text-primary mt-10 2xl:w-[40vw] xl:w-[50vw] lg:w-[75vw] sm:w-[100vw] md:w-[100vw]">
       {isLoading ? renderLoading() : renderContent()}
     </div>
   );
