@@ -49,6 +49,33 @@ ALTER TABLE public.clubs ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
 
 
 --
+-- Name: daily_players; Type: TABLE; Schema: public; Owner: emil
+--
+
+CREATE TABLE public.daily_players (
+    id integer NOT NULL,
+    date date NOT NULL,
+    player_id integer NOT NULL
+);
+
+
+ALTER TABLE public.daily_players OWNER TO emil;
+
+--
+-- Name: daily_players_id_seq; Type: SEQUENCE; Schema: public; Owner: emil
+--
+
+ALTER TABLE public.daily_players ALTER COLUMN id ADD GENERATED ALWAYS AS IDENTITY (
+    SEQUENCE NAME public.daily_players_id_seq
+    START WITH 1
+    INCREMENT BY 1
+    NO MINVALUE
+    NO MAXVALUE
+    CACHE 1
+);
+
+
+--
 -- Name: leagues; Type: TABLE; Schema: public; Owner: emil
 --
 
@@ -260,6 +287,96 @@ COPY public.clubs (id, name, image_url, league_id) FROM stdin;
 94	Empoli	https://images.fotmob.com/image_resources/logo/teamlogo/8534_small.png	5
 95	Venezia	https://images.fotmob.com/image_resources/logo/teamlogo/7881_small.png	5
 96	Monza	https://images.fotmob.com/image_resources/logo/teamlogo/6504_small.png	5
+\.
+
+
+--
+-- Data for Name: daily_players; Type: TABLE DATA; Schema: public; Owner: emil
+--
+
+COPY public.daily_players (id, date, player_id) FROM stdin;
+250	2025-05-05	143
+251	2025-05-06	1136
+252	2025-05-07	378
+253	2025-05-08	22
+254	2025-05-09	1300
+255	2025-05-10	1636
+256	2025-05-11	101
+257	2025-05-12	38
+258	2025-05-13	708
+259	2025-05-14	5
+260	2025-05-15	578
+261	2025-05-16	48
+262	2025-05-17	2157
+263	2025-05-18	161
+264	2025-05-19	2385
+265	2025-05-20	186
+266	2025-05-21	1120
+267	2025-05-22	464
+268	2025-05-23	403
+269	2025-05-24	207
+270	2025-05-25	1683
+271	2025-05-26	629
+272	2025-05-27	315
+273	2025-05-28	2166
+274	2025-05-29	1633
+275	2025-05-30	1622
+276	2025-05-31	563
+277	2025-06-01	1117
+278	2025-06-02	1145
+279	2025-06-03	1630
+280	2025-06-04	426
+281	2025-06-05	2330
+282	2025-06-06	653
+283	2025-06-07	600
+284	2025-06-08	1
+285	2025-06-09	167
+286	2025-06-10	583
+287	2025-06-11	497
+288	2025-06-12	24
+289	2025-06-13	260
+290	2025-06-14	49
+291	2025-06-15	242
+292	2025-06-16	123
+293	2025-06-17	601
+294	2025-06-18	1684
+295	2025-06-19	79
+296	2025-06-20	1617
+297	2025-06-21	605
+298	2025-06-22	119
+299	2025-06-23	1620
+300	2025-06-24	520
+301	2025-06-25	2194
+302	2025-06-26	130
+303	2025-06-27	2341
+304	2025-06-28	1133
+305	2025-06-29	69
+306	2025-06-30	151
+307	2025-07-01	43
+308	2025-07-02	572
+309	2025-07-03	1632
+310	2025-07-04	599
+311	2025-07-05	2402
+312	2025-07-06	35
+313	2025-07-07	574
+314	2025-07-08	20
+315	2025-07-09	1141
+316	2025-07-10	603
+317	2025-07-11	2176
+318	2025-07-12	1113
+319	2025-07-13	329
+320	2025-07-14	2164
+321	2025-07-15	110
+322	2025-07-16	129
+323	2025-07-17	295
+324	2025-07-18	1107
+325	2025-07-19	1614
+326	2025-07-20	99
+327	2025-07-21	399
+328	2025-07-22	1720
+329	2025-07-23	579
+330	2025-07-24	131
+331	2025-07-25	72
 \.
 
 
@@ -10189,6 +10306,13 @@ SELECT pg_catalog.setval('public.clubs_id_seq', 96, true);
 
 
 --
+-- Name: daily_players_id_seq; Type: SEQUENCE SET; Schema: public; Owner: emil
+--
+
+SELECT pg_catalog.setval('public.daily_players_id_seq', 331, true);
+
+
+--
 -- Name: leagues_id_seq; Type: SEQUENCE SET; Schema: public; Owner: emil
 --
 
@@ -10215,6 +10339,14 @@ SELECT pg_catalog.setval('public.trophies_id_seq', 17, true);
 
 ALTER TABLE ONLY public.clubs
     ADD CONSTRAINT clubs_pkey PRIMARY KEY (id);
+
+
+--
+-- Name: daily_players daily_players_pkey; Type: CONSTRAINT; Schema: public; Owner: emil
+--
+
+ALTER TABLE ONLY public.daily_players
+    ADD CONSTRAINT daily_players_pkey PRIMARY KEY (id);
 
 
 --
@@ -10263,6 +10395,14 @@ ALTER TABLE ONLY public.trophies
 
 ALTER TABLE ONLY public.clubs
     ADD CONSTRAINT clubs_league_id_leagues_id_fk FOREIGN KEY (league_id) REFERENCES public.leagues(id);
+
+
+--
+-- Name: daily_players daily_players_player_id_players_id_fk; Type: FK CONSTRAINT; Schema: public; Owner: emil
+--
+
+ALTER TABLE ONLY public.daily_players
+    ADD CONSTRAINT daily_players_player_id_players_id_fk FOREIGN KEY (player_id) REFERENCES public.players(id);
 
 
 --

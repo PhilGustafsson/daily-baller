@@ -114,3 +114,21 @@ export const playersToClubsRelations = relations(
     }),
   })
 );
+
+export const dailyPlayersTable = pgTable("daily_players", {
+  id: integer().primaryKey().generatedAlwaysAsIdentity(),
+  date: date().notNull(),
+  playerId: integer("player_id")
+    .notNull()
+    .references(() => playersTable.id),
+});
+
+export const dailyPlayersRelations = relations(
+  dailyPlayersTable,
+  ({ one }) => ({
+    player: one(playersTable, {
+      fields: [dailyPlayersTable.playerId],
+      references: [playersTable.id],
+    }),
+  })
+);
