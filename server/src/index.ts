@@ -12,30 +12,35 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-// Hard coded as Rodri for now, should get daily player from database
 app.get("/daily_player/:date", async (req, res) => {
   const { date } = req.params;
-  // TODO: use date and select from DailyPlayer table
-  console.log("Fetching daily player for date:", date);
 
-  const player = await db.query.playersTable.findFirst({
-    where: (player, { eq }) => eq(player.name, "Rodri"),
+  const dailyPlayer = await db.query.dailyPlayersTable.findFirst({
+    where: (dailyPlayer, { eq }) => eq(dailyPlayer.date, date),
     with: {
-      playersToClubs: {
+      player: {
         with: {
-          club: {
-            with: { league: true },
+          playersToClubs: {
+            with: {
+              club: {
+                with: { league: true },
+              },
+            },
           },
-        },
-      },
-      playersToTrophies: {
-        with: {
-          trophy: true,
+          playersToTrophies: {
+            with: {
+              trophy: true,
+            },
+          },
         },
       },
     },
   });
-  res.json(player);
+  if (dailyPlayer) {
+    res.json(dailyPlayer!.player);
+  } else {
+    res.status(404).json({ message: `No player found for date: ${date}` });
+  }
 });
 
 app.get("/player/:id", async (req, res) => {
