@@ -2,7 +2,7 @@ import express from "express";
 import "dotenv/config";
 import { drizzle } from "drizzle-orm/node-postgres";
 import * as schema from "./db/schema";
-import { ilike } from "drizzle-orm";
+import { eq, ilike } from "drizzle-orm";
 
 var cors = require("cors");
 
@@ -38,31 +38,13 @@ app.get("/daily_player/:date", async (req, res) => {
   res.json(player);
 });
 
-app.get("/search/:keyword", async (req, res) => {
-  const { keyword } = req.params;
-  const players = await db.query.playersTable.findMany({
-    where: (player, { ilike }) => ilike(player.name, `%${keyword}%`),
-    columns: {
-      id: true,
-      name: true,
-      imageUrl: true,
-    },
-  });
-  console.log(players);
-  res.json(players);
-});
-
-const server = app.listen(3000, () => {
-  console.log("Server is running on port 3000");
-});
-
-app.get("/player/:name", async (req, res) => {
-  const { name } = req.params;
+app.get("/player/:id", async (req, res) => {
+  const { id } = req.params;
   // TODO: use date and select from DailyPlayer table
-  console.log("Fetching daily player for date:", name);
+  console.log("Fetching Guess for:", id);
 
   const player = await db.query.playersTable.findFirst({
-    where: (player, { ilike }) => ilike(player.name, `%${name}%`),
+    where: (player, { eq }) => eq(player.id, Number(id)),
     with: {
       playersToClubs: {
         with: {
@@ -79,4 +61,22 @@ app.get("/player/:name", async (req, res) => {
     },
   });
   res.json(player);
+});
+
+app.get("/search/:keyword", async (req, res) => {
+  const { keyword } = req.params;
+  const players = await db.query.playersTable.findMany({
+    where: (player, { ilike }) => ilike(player.name, `%${keyword}%`),
+    columns: {
+      id: true,
+      name: true,
+      imageUrl: true,
+    },
+  });
+  console.log(players);
+  res.json(players);
+});
+
+const server = app.listen(3000, () => {
+  console.log("Server is running on port 3000");
 });
