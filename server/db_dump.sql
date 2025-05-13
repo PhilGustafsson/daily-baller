@@ -398,2772 +398,2772 @@ COPY public.leagues (id, name, image_url) FROM stdin;
 --
 
 COPY public.players (id, name, birth_date, length, nationality, total_goals, market_value, primary_position, image_url) FROM stdin;
-1	Alisson Becker	1992-10-02	193	BRA	1	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/319784.png
-2	Caoimhin Kelleher	1998-11-23	188	IRL	0	24000000	Keeper	https://images.fotmob.com/image_resources/playerimages/776689.png
-3	Vitezslav Jaros	2001-07-23	187	CZE	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1068920.png
-4	Harvey Davies	2003-09-03	182	ENG	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1236818.png
-5	Virgil van Dijk	1991-07-08	193	NED	65	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/209405.png
-6	Andrew Robertson	1994-03-11	178	SCO	27	35000000	Left Back	https://images.fotmob.com/image_resources/playerimages/357880.png
-7	Joseph Gomez	1997-05-23	191	ENG	0	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/568571.png
-8	Konstantinos Tsimikas	1996-05-12	179	GRE	10	23000000	Left Back	https://images.fotmob.com/image_resources/playerimages/671529.png
-9	Trent Alexander-Arnold	1998-10-07	180	ENG	30	72000000	Right Back	https://images.fotmob.com/image_resources/playerimages/760712.png
-10	Ibrahima Konaté	1999-05-25	192	FRA	11	52000000	Center Back	https://images.fotmob.com/image_resources/playerimages/820140.png
-11	Jarell Quansah	2003-01-29	190	ENG	7	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1107620.png
-12	Conor Bradley	2003-07-09	181	NIR	12	17000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1113690.png
-13	Wataru Endo	1993-02-09	178	JPN	53	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/202643.png
-14	Alexis Mac Allister	1998-12-24	174	ARG	55	70000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/831489.png
-15	Dominik Szoboszlai	2000-10-25	185	HUN	98	80000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/846005.png
-16	Curtis Jones	2001-01-30	182	ENG	26	40000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/933768.png
-17	Ryan Gravenberch	2002-05-16	190	NED	27	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/956683.png
-18	Harvey Elliott	2003-04-04	170	ENG	31	38000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/963964.png
-19	Tyler Morton	2002-10-31	176	ENG	4	8300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1113724.png
-20	Mohamed Salah	1992-06-15	175	EGY	375	57000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/292462.png
-21	Diogo Jota	1996-12-04	178	POR	154	54000000	Striker	https://images.fotmob.com/image_resources/playerimages/570461.png
-22	Federico Chiesa	1997-10-25	175	ITA	78	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/784510.png
-23	Cody Gakpo	1999-05-07	193	NED	132	55000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/806552.png
-24	Luis Diaz	1997-01-13	180	COL	119	87000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/860914.png
-25	Darwin Nunez	1999-06-24	187	URU	124	50000000	Striker	https://images.fotmob.com/image_resources/playerimages/950561.png
-26	Neto	1989-07-19	189	BRA	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/176186.png
-27	David Raya	1995-09-15	183	ESP	0	33000000	Keeper	https://images.fotmob.com/image_resources/playerimages/562727.png
-28	Tommy Setford	2006-03-13	185	NED	0	550000	Keeper	https://images.fotmob.com/image_resources/playerimages/1243239.png
-29	Kieran Tierney	1997-06-05	178	SCO	14	11000000	Left Back	https://images.fotmob.com/image_resources/playerimages/582499.png
-30	Oleksandr Zinchenko	1996-12-15	175	UKR	19	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/623621.png
-31	Takehiro Tomiyasu	1998-11-05	188	JPN	9	37000000	Left Back	https://images.fotmob.com/image_resources/playerimages/664444.png
-32	Ben White	1997-10-08	186	ENG	9	60000000	Right Back	https://images.fotmob.com/image_resources/playerimages/776151.png
-33	Gabriel	1997-12-19	190	BRA	27	77000000	Center Back	https://images.fotmob.com/image_resources/playerimages/795179.png
-34	Jurrien Timber	2001-06-17	179	NED	10	42000000	Right Back	https://images.fotmob.com/image_resources/playerimages/942381.png
-35	William Saliba	2001-03-24	193	FRA	8	84000000	Center Back	https://images.fotmob.com/image_resources/playerimages/955406.png
-36	Jakub Kiwior	2000-02-15	189	POL	13	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1021834.png
-37	Riccardo Calafiori	2002-05-19	188	ITA	7	48000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1105912.png
-38	Myles Lewis-Skelly	2006-09-26	178	ENG	4	2500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1406436.png
-39	Jorginho	1991-12-20	180	ITA	53	30000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/282775.png
-40	Thomas Partey	1993-06-13	185	GHA	51	18000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/434325.png
-41	Martin Ødegaard	1998-12-17	176	NOR	79	120000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/534670.png
-42	Mikel Merino	1996-06-22	187	ESP	50	55000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/574645.png
-43	Declan Rice	1999-01-14	185	ENG	36	130000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/654096.png
-44	Ethan Nwaneri	2007-03-21	176	ENG	30	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1254234.png
-45	Raheem Sterling	1994-12-08	170	ENG	198	37000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/246575.png
-46	Leandro Trossard	1994-12-04	175	BEL	137	33000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/318615.png
-47	Gabriel Jesus	1997-04-03	175	BRA	172	57000000	Striker	https://images.fotmob.com/image_resources/playerimages/576165.png
-48	Kai Havertz	1999-06-11	193	GER	134	65000000	Striker	https://images.fotmob.com/image_resources/playerimages/749736.png
-49	Bukayo Saka	2001-09-05	178	ENG	84	130000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/961995.png
-50	Gabriel Martinelli	2001-06-18	180	BRA	60	80000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1021586.png
-51	Wayne Hennessey	1987-01-24	198	WAL	0	420000	Keeper	https://images.fotmob.com/image_resources/playerimages/36283.png
-52	Matz Sels	1992-02-26	188	BEL	0	7500000	Keeper	https://images.fotmob.com/image_resources/playerimages/181069.png
-53	Carlos Miguel	1998-10-09	200	BRA	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1043826.png
-54	Willy Boly	1991-02-03	195	CIV	22	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/246331.png
-55	Álex Moreno	1993-06-08	179	ESP	24	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/477588.png
-56	Harry Toffolo	1995-08-19	183	ENG	17	5500000	Left Back	https://images.fotmob.com/image_resources/playerimages/575804.png
-57	Ola Aina	1996-10-08	184	NGA	8	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/682548.png
-58	Nikola Milenkovic	1997-10-12	195	SRB	29	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/766611.png
-59	Morato	2001-06-30	192	BRA	6	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1053838.png
-60	Neco Williams	2001-04-13	188	WAL	12	20000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1078788.png
-61	Murillo	2002-07-04	182	BRA	1	51000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1458711.png
-62	Eric da Silva Moreira	2006-05-03	185	GER	3	900000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1487909.png
-63	Ryan Yates	1997-11-21	190	ENG	32	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/775614.png
-64	Morgan Gibbs-White	2000-01-27	171	ENG	39	52000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/789502.png
-65	Ibrahim Sangaré	1997-12-02	191	CIV	27	35000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/795371.png
-66	Nicolás Dominguez	1998-06-28	179	ARG	18	21000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/827315.png
-67	Elliot Anderson	2002-11-06	179	ENG	9	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1089691.png
-68	Danilo	2001-04-29	176	BRA	18	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1181700.png
-69	Chris Wood	1991-12-07	191	NZL	240	7200000	Striker	https://images.fotmob.com/image_resources/playerimages/169719.png
-70	Taiwo Awoniyi	1997-08-12	183	NGA	82	24000000	Striker	https://images.fotmob.com/image_resources/playerimages/643717.png
-71	Callum Hudson-Odoi	2000-11-07	182	ENG	38	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/846383.png
-72	Anthony Elanga	2002-04-27	178	SWE	27	25000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1050166.png
-73	Jota Silva	1999-08-01	179	POR	57	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1114798.png
-74	Ramon Sosa	1999-08-31	179	PAR	34	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1132960.png
-75	Joel Ndala	0001-01-01	175	COD	6	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1288332.png
-76	John Ruddy	1986-10-24	193	ENG	0	270000	Keeper	https://images.fotmob.com/image_resources/playerimages/40602.png
-77	Martin Dubravka	1989-01-15	190	SVK	0	1400000	Keeper	https://images.fotmob.com/image_resources/playerimages/72241.png
-78	Mark Gillespie	1992-03-27	190	ENG	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/195668.png
-79	Nick Pope	1992-04-19	191	ENG	0	20000000	Keeper	https://images.fotmob.com/image_resources/playerimages/280484.png
-80	Odisseas Vlachodimos	1994-04-26	188	GRE	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/304355.png
-81	Daniel Burn	1992-05-09	201	ENG	23	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/188058.png
-82	Fabian Schär	1991-12-20	188	SUI	55	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/189982.png
-83	Kieran Trippier	1990-09-19	178	ENG	15	12000000	Right Back	https://images.fotmob.com/image_resources/playerimages/191869.png
-84	Emil Krafth	1994-08-02	181	SWE	7	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/259306.png
-85	Jamaal Lascelles	1993-11-11	188	ENG	20	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/279489.png
-86	Matt Targett	1995-09-18	183	ENG	5	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/538112.png
-87	Jamal Lewis	1998-01-25	178	NIR	2	3800000	Left Back	https://images.fotmob.com/image_resources/playerimages/864983.png
-88	Sven Botman	2000-01-12	193	NED	11	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/956682.png
-89	Valentino Livramento	2002-11-12	182	ENG	2	38000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1107910.png
-90	Lewis Hall	2004-09-08	179	ENG	5	21000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1197655.png
-91	Joelinton	1996-08-14	186	BRA	69	45000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/535936.png
-92	Sean Longstaff	1997-10-30	181	ENG	28	25000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/820024.png
-93	Bruno Guimaraes	1997-11-16	182	BRA	35	83000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/850354.png
-94	Joseph Willock	1999-08-20	186	ENG	31	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/860975.png
-95	Sandro Tonali	2000-05-08	182	ITA	21	47000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/867414.png
-96	Lewis Miley	2006-05-01	185	ENG	4	17000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1296763.png
-97	Callum Wilson	1992-02-27	180	ENG	143	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/184321.png
-98	Jacob Murphy	1995-02-24	179	ENG	59	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/521148.png
-99	Alexander Isak	1999-09-21	192	SWE	155	77000000	Striker	https://images.fotmob.com/image_resources/playerimages/690107.png
-100	Harvey Barnes	1997-12-09	174	ENG	82	40000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/760359.png
-101	Anthony Gordon	2001-02-24	182	ENG	41	65000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/906937.png
-102	William Osula	2003-08-04	192	DEN	11	3100000	Striker	https://images.fotmob.com/image_resources/playerimages/1258092.png
-103	Garang Kuol	2004-09-15	175	AUS	10	700000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1324022.png
-104	Trevan Sanusi	2007-04-25	175	ENG	2	15000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1474503.png
-105	Scott Carson	1985-09-03	190	ENG	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/36373.png
-106	Stefan Ortega	1992-11-06	183	GER	0	9500000	Keeper	https://images.fotmob.com/image_resources/playerimages/276729.png
-107	Ederson Moraes	1993-08-17	188	BRA	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/363364.png
-108	John Stones	1994-05-28	188	ENG	24	40000000	Center Back	https://images.fotmob.com/image_resources/playerimages/263653.png
-109	Nathan Aké	1995-02-18	180	NED	32	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/417068.png
-110	Manuel Akanji	1995-07-19	186	SUI	20	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/521318.png
-111	Ruben Dias	1997-05-14	187	POR	21	85000000	Center Back	https://images.fotmob.com/image_resources/playerimages/614006.png
-112	Matheus Nunes	1998-08-27	183	POR	14	52000000	Right Back	https://images.fotmob.com/image_resources/playerimages/955529.png
-113	Josko Gvardiol	2002-01-23	185	CRO	24	80000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1070712.png
-114	Rico Lewis	2004-11-21	169	ENG	5	35000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1288450.png
-115	Christian McFarlane	2007-01-25	183	ENG	1	2100000	Left Back	https://images.fotmob.com/image_resources/playerimages/1339595.png
-116	Abdukodir Khusanov	2004-02-29	186	UZB	6	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1362998.png
-117	Jahmai Simpson-Pusey	2005-11-04	175	ENG	0	25000	Center Back	https://images.fotmob.com/image_resources/playerimages/1463271.png
-118	Vitor Reis	2006-01-12	186	BRA	3	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1580952.png
-119	Kevin De Bruyne	1991-06-28	181	BEL	185	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/169200.png
-120	Ilkay Gündogan	1990-10-24	180	GER	111	17000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/178818.png
-121	Mateo Kovacic	1994-05-06	178	CRO	38	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/239219.png
-122	Bernardo Silva	1994-08-10	173	POR	125	75000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/488139.png
-123	Rodri	1996-06-22	190	ESP	38	135000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/675088.png
-124	James McAtee	2002-10-18	180	ENG	29	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1107648.png
-125	Nico González	2002-01-03	188	ESP	13	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1280132.png
-126	Nico O'Reilly	2005-03-21	193	ENG	6	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1300526.png
-127	Claudio Echeverri	2006-01-02	171	ARG	21	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1486264.png
-128	Jack Grealish	1995-09-10	175	ENG	64	48000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/312765.png
-129	Erling Haaland	2000-07-21	194	NOR	315	190000000	Striker	https://images.fotmob.com/image_resources/playerimages/737066.png
-130	Phil Foden	2000-05-28	171	ENG	114	140000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/815006.png
-131	Omar Marmoush	1999-02-07	183	EGY	78	62000000	Striker	https://images.fotmob.com/image_resources/playerimages/839204.png
-132	Jérémy Doku	2002-05-27	171	BEL	39	70000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/942368.png
-133	Oscar Bobb	2003-07-12	174	NOR	6	28000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1113790.png
-134	Savinho	2004-04-10	176	BRA	19	55000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1174337.png
-135	Marcus Bettinelli	1992-05-24	194	ENG	0	1300000	Keeper	https://images.fotmob.com/image_resources/playerimages/363357.png
-136	Robert Sánchez	1997-11-18	197	ESP	0	23000000	Keeper	https://images.fotmob.com/image_resources/playerimages/789571.png
-137	Gabriel Slonina	2004-05-15	193	USA	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1031220.png
-138	Lucas Bergström	2002-09-05	200	FIN	0	800000	Keeper	https://images.fotmob.com/image_resources/playerimages/1096396.png
-139	Filip Jörgensen	2002-04-16	190	DEN	0	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1200984.png
-140	Tosin Adarabioyo	1997-09-24	189	ENG	12	21000000	Center Back	https://images.fotmob.com/image_resources/playerimages/683402.png
-141	Trevoh Chalobah	1999-07-05	190	ENG	16	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/793907.png
-142	Reece James	1999-12-08	182	ENG	17	45000000	Right Back	https://images.fotmob.com/image_resources/playerimages/807729.png
-143	Marc Cucurella	1998-07-22	177	ESP	15	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/873289.png
-144	Wesley Fofana	2000-12-17	190	FRA	5	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/917802.png
-145	Benoit Badiashile	2001-03-26	194	FRA	8	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/955376.png
-146	Levi Colwill	2003-02-26	187	ENG	5	55000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1096400.png
-147	Malo Gusto	2003-05-19	179	FRA	2	38000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1197250.png
-148	Josh Acheampong	2006-05-05	185	ENG	1	330000	Right Back	https://images.fotmob.com/image_resources/playerimages/1400216.png
-149	Aaron Anselmino	2005-04-29	186	ARG	2	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1494947.png
-150	Kiernan Dewsbury-Hall	1998-09-06	177	ENG	27	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/886016.png
-151	Cole Palmer	2002-05-06	189	ENG	55	94000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1096353.png
-152	Moisés Caicedo	2001-11-02	178	ECU	15	80000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1137668.png
-153	Enzo Fernández	2001-01-17	178	ARG	35	75000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1137705.png
-154	Romeo Lavia	2004-01-06	181	BEL	1	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1190867.png
-155	Mathis Amougou	2006-01-18	177	FRA	8	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1581053.png
-156	Christopher Nkunku	1997-11-14	178	FRA	104	53000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/704523.png
-157	Pedro Neto	2000-03-09	172	POR	28	50000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/843040.png
-158	Jadon Sancho	2000-03-25	180	ENG	85	32000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/846381.png
-159	Mykhaylo Mudryk	2001-01-05	175	UKR	34	40000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/976506.png
-160	Noni Madueke	2002-03-10	176	ENG	56	42000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1084981.png
-161	Nicolas Jackson	2001-06-20	186	SEN	48	34000000	Striker	https://images.fotmob.com/image_resources/playerimages/1197347.png
-162	David Datro Fofana	2002-12-22	181	CIV	30	10000000	Striker	https://images.fotmob.com/image_resources/playerimages/1207581.png
-163	Omari Kellyman	2005-09-25	191	ENG	2	1500000	Striker	https://images.fotmob.com/image_resources/playerimages/1315477.png
-164	Marc Guiu	2006-01-04	187	ESP	23	7700000	Striker	https://images.fotmob.com/image_resources/playerimages/1412137.png
-165	Tyrique George	2006-02-04	181	ENG	4	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1424875.png
-166	Robin Olsen	1990-01-08	198	SWE	0	2000000	Keeper	https://images.fotmob.com/image_resources/playerimages/120569.png
-167	Emiliano Martinez	1992-09-02	195	ARG	0	33000000	Keeper	https://images.fotmob.com/image_resources/playerimages/268375.png
-168	Lucas Digne	1993-07-20	178	FRA	20	16000000	Left Back	https://images.fotmob.com/image_resources/playerimages/210111.png
-169	Kortney Hause	1995-07-16	182	ENG	10	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/364549.png
-170	Tyrone Mings	1993-03-13	191	ENG	11	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/419664.png
-171	Axel Disasi	1998-03-11	191	FRA	24	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/696646.png
-172	Ezri Konsa	1997-10-23	183	ENG	10	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/710159.png
-173	Matty Cash	1997-08-07	185	POL	27	25000000	Right Back	https://images.fotmob.com/image_resources/playerimages/729731.png
-174	Pau Torres	1997-01-16	192	ESP	18	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/792645.png
-175	Ian Maatsen	2002-03-10	178	NED	17	45000000	Left Back	https://images.fotmob.com/image_resources/playerimages/966026.png
-176	Lamare Bogarde	2004-01-05	183	NED	0	5800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1190033.png
-177	Andres Garcia	2003-02-07	183	ESP	5	1200000	Right Back	https://images.fotmob.com/image_resources/playerimages/1430406.png
-178	Ross Barkley	1993-12-05	189	ENG	65	8500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/215384.png
-179	John McGinn	1994-10-18	175	SCO	71	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/356406.png
-180	Youri Tielemans	1997-05-07	177	BEL	89	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/465960.png
-181	Marco Asensio	1996-01-21	182	ESP	102	22000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/498033.png
-182	Boubacar Kamara	1999-11-23	178	FRA	5	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/816325.png
-183	Morgan Rogers	2002-07-26	187	ENG	41	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/883080.png
-184	Amadou Onana	2001-08-16	195	BEL	15	55000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1185748.png
-185	Jamaldeen Jimoh	2006-10-02	175	ENG	1	0	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1557236.png
-186	Ollie Watkins	1995-12-30	180	ENG	175	70000000	Striker	https://images.fotmob.com/image_resources/playerimages/540088.png
-187	Donyell Malen	1999-01-19	179	NED	126	30000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/660301.png
-188	Leon Bailey	1997-08-09	181	JAM	83	48000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/671331.png
-189	Marcus Rashford	1997-10-31	185	ENG	161	56000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/696365.png
-190	Jacob Ramsey	2001-05-28	180	ENG	24	40000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1021929.png
-191	Bradley Burrowes	2008-03-04	175	ENG	0	0	Striker	https://images.fotmob.com/image_resources/playerimages/1639163.png
-192	Bernd Leno	1992-03-04	190	GER	0	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/215168.png
-193	Steven-Andreas Benda	1998-10-01	192	GER	0	950000	Keeper	https://images.fotmob.com/image_resources/playerimages/887969.png
-194	Timothy Castagne	1995-12-05	185	BEL	21	22000000	Right Back	https://images.fotmob.com/image_resources/playerimages/465750.png
-195	Kenny Tete	1995-10-09	180	NED	10	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/469804.png
-196	Joachim Andersen	1996-05-31	188	DEN	11	37000000	Center Back	https://images.fotmob.com/image_resources/playerimages/503659.png
-197	Antonee Robinson	1997-08-08	183	USA	8	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/662428.png
-198	Issa Diop	1997-01-09	194	FRA	19	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/696443.png
-199	Ryan Sessegnon	2000-05-18	178	ENG	38	13000000	Left Back	https://images.fotmob.com/image_resources/playerimages/773991.png
-200	Jorge Cuenca	1999-11-17	190	ESP	10	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/821728.png
-201	Calvin Bassey	1999-12-31	185	NGA	5	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/877401.png
-202	Tom Cairney	1991-01-20	185	SCO	60	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/182962.png
-203	Harrison Reed	1995-01-27	181	ENG	7	19000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/502420.png
-204	Sander Berge	1998-02-14	193	NOR	24	22000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/540963.png
-205	Sasa Lukic	1996-08-13	183	SRB	26	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/556972.png
-206	Andreas Pereira	1996-01-01	178	BRA	34	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/575779.png
-207	Emile Smith Rowe	2000-07-28	182	ENG	32	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/889534.png
-208	Joshua King	2007-01-03	175	ENG	1	250000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1422593.png
-209	Willian	1988-08-09	175	BRA	120	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/94086.png
-210	Raul Jiménez	1991-05-05	188	MEX	187	6300000	Striker	https://images.fotmob.com/image_resources/playerimages/292313.png
-211	Adama Traoré	1996-01-25	178	ESP	34	9500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/493647.png
-212	Harry Wilson	1997-03-22	173	WAL	81	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/494417.png
-213	Alex Iwobi	1996-05-03	180	NGA	48	30000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/604785.png
-214	Reiss Nelson	1999-12-10	175	ENG	38	18000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/748382.png
-215	Carlos Vinicius	1995-03-25	190	BRA	83	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/866201.png
-216	Rodrigo Muniz	2001-05-04	186	BRA	39	22000000	Striker	https://images.fotmob.com/image_resources/playerimages/1128945.png
-217	Jason Steele	1990-08-18	188	ENG	0	4000000	Keeper	https://images.fotmob.com/image_resources/playerimages/107917.png
-218	Thomas McGill	2000-03-25	185	CAN	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/815080.png
-219	Bart Verbruggen	2002-08-18	193	NED	0	27000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1131987.png
-220	Carl Rushworth	2001-07-02	188	ENG	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1187236.png
-221	Lewis Dunk	1991-11-21	192	ENG	31	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/201690.png
-222	Adam Webster	1995-01-04	185	ENG	17	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/303346.png
-223	Joel Veltman	1992-01-15	182	NED	17	14000000	Right Back	https://images.fotmob.com/image_resources/playerimages/304455.png
-224	Pervis Estupinán	1998-01-21	175	ECU	22	35000000	Left Back	https://images.fotmob.com/image_resources/playerimages/688278.png
-225	Igor	1998-02-07	185	BRA	1	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/768331.png
-226	Ferdi Kadioglu	1999-10-07	173	TUR	40	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/774448.png
-227	Tariq Lamptey	2000-09-30	170	GHA	5	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/955139.png
-228	Jan Paul van Hecke	2000-06-08	189	NED	7	33000000	Center Back	https://images.fotmob.com/image_resources/playerimages/974618.png
-229	Eiran Cashin	2001-11-09	184	IRL	6	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1127305.png
-230	Jack Hinshelwood	2005-04-11	180	ENG	5	19000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1251334.png
-231	James Milner	1986-01-04	175	ENG	74	1500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/38807.png
-232	Matthew O'Riley	2000-11-21	187	DEN	40	22000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/866686.png
-233	Georginio Rutter	2002-04-20	182	FRA	39	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/956925.png
-234	Mats Wieffer	1999-11-16	188	NED	17	30500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/970243.png
-235	Yasin Ayari	2003-10-06	172	SWE	10	5000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1168311.png
-236	Carlos Baleba	2004-01-03	179	CMR	4	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1352713.png
-237	Diego Gomez	2003-03-27	183	PAR	20	8100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1354561.png
-238	Adrian Mazilu	2005-09-13	186	ROU	11	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1386101.png
-239	Brajan Gruda	2004-05-31	178	GER	6	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1430151.png
-240	Danny Welbeck	1990-11-26	185	ENG	127	5300000	Striker	https://images.fotmob.com/image_resources/playerimages/113836.png
-241	Solly March	1994-07-20	180	ENG	26	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/416850.png
-242	Kaoru Mitoma	1997-05-20	178	JPN	71	48000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/862608.png
-243	Joao Pedro	2001-09-26	182	BRA	64	52000000	Striker	https://images.fotmob.com/image_resources/playerimages/1021382.png
-244	Simon Adingra	2002-01-01	175	CIV	41	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1227012.png
-245	Yankuba Minteh	2004-07-22	180	GAM	26	19000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1400227.png
-246	Kepa Arrizabalaga	1994-10-03	189	ESP	0	11000000	Keeper	https://images.fotmob.com/image_resources/playerimages/317564.png
-247	Will Dennis	2000-07-10	188	ENG	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1096635.png
-248	Adam Smith	1991-04-29	180	ENG	9	1500000	Right Back	https://images.fotmob.com/image_resources/playerimages/160447.png
-249	Marcos Senesi	1997-05-10	184	ARG	16	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/785411.png
-250	James Hill	2002-01-10	184	ENG	2	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/959407.png
-251	Julian Araujo	2001-08-13	178	MEX	4	8500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1027447.png
-252	Illia Zabarnyi	2002-09-01	186	UKR	4	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1140003.png
-253	Milos Kerkez	2003-11-07	174	HUN	7	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1195281.png
-254	Matai Akinmboni	2006-10-17	191	USA	0	1200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1347568.png
-255	Julio Soler	2005-02-16	175	ARG	0	6250000	Left Back	https://images.fotmob.com/image_resources/playerimages/1358655.png
-256	Dean Huijsen	2005-04-14	195	ESP	8	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1367619.png
-257	Ryan Christie	1995-02-22	178	SCO	83	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/439369.png
-258	Lewis Cook	1997-02-03	175	ENG	6	16000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/562724.png
-259	Tyler Adams	1999-02-14	175	USA	7	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/729769.png
-260	Justin Kluivert	1999-05-05	175	NED	69	24000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/794253.png
-261	Alex Scott	2003-08-21	178	ENG	9	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1233655.png
-262	Zain Silcott-Duberry	2005-07-09	177	ENG	0	15000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1290411.png
-263	Ben Winterburn	2004-09-04	175	ENG	0	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1697214.png
-264	Enes Ünal	1997-05-10	185	TUR	115	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/464486.png
-265	David Brooks	1997-07-08	173	WAL	36	8500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/674014.png
-266	Marcus Tavernier	1999-03-22	178	ENG	31	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/789630.png
-267	Luis Sinisterra	1999-06-17	172	COL	60	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/846369.png
-268	Antoine Semenyo	2000-01-07	185	GHA	51	22000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/933576.png
-269	Evanilson	1999-10-06	183	BRA	90	37000000	Striker	https://images.fotmob.com/image_resources/playerimages/1098096.png
-270	Dango Ouattara	2002-02-11	177	BFA	29	25000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1250253.png
-271	Daniel Jebbison	2003-07-11	190	CAN	17	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/1253827.png
-272	Michael DaCosta	2005-03-05	186	ESP	0	45000	forward	https://images.fotmob.com/image_resources/playerimages/1432570.png
-273	Remy Rees-Dottin	2006-03-06	175	ENG	0	20000	forward	https://images.fotmob.com/image_resources/playerimages/1702426.png
-274	Mark Flekken	1993-06-13	189	NED	1	13000000	Keeper	https://images.fotmob.com/image_resources/playerimages/330643.png
-275	Hákon Rafn Valdimarsson	2001-10-13	188	ISL	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/850962.png
-276	Ben Mee	1989-09-21	180	ENG	17	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/240538.png
-277	Kristoffer Vassbakk Ajer	1998-04-17	196	NOR	26	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/552718.png
-278	Rico Henry	1997-07-08	170	ENG	8	25000000	Left Back	https://images.fotmob.com/image_resources/playerimages/562892.png
-279	Ethan Pinnock	1993-05-29	187	JAM	18	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/711357.png
-280	Sepp van den Berg	2001-12-20	189	NED	9	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/919435.png
-281	Nathan Collins	2001-04-30	193	IRL	10	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/961306.png
-282	Keane Lewis-Potter	2001-02-22	170	ENG	37	20000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1010426.png
-283	Ji-Soo Kim	2004-12-24	189	KOR	0	550000	Center Back	https://images.fotmob.com/image_resources/playerimages/1341538.png
-284	Michael Kayode	2004-07-10	179	ITA	2	27000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1429912.png
-285	Christian Nørgaard	1994-03-10	185	DEN	29	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/266520.png
-286	Mathias Jensen	1996-01-01	173	DEN	29	25000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/650616.png
-287	Vitaly Janelt	1998-05-10	184	GER	17	25000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/688273.png
-288	Edmond-Paris Maghoma	2001-05-08	184	ENG	11	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/886150.png
-289	Mikkel Damsgaard	2000-07-03	180	DEN	22	14000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/888912.png
-290	Aaron Hickey	2002-06-10	185	SCO	6	24000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1002039.png
-291	Yegor Yarmolyuk	2004-03-01	176	UKR	9	9500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1157236.png
-292	Yunus Emre Konak	2006-01-10	181	TUR	0	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1524063.png
-293	Yoane Wissa	1996-09-03	180	COD	119	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/666857.png
-294	Joshua Dasilva	1998-10-23	180	ENG	23	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/759566.png
-295	Bryan Mbeumo	1999-08-07	171	CMR	98	45000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/923312.png
-296	Fabio Carvalho	2002-08-30	170	POR	30	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/963965.png
-297	Kevin Schade	2001-11-27	183	GER	35	26000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1083796.png
-298	Thiago Rodrigues	2001-06-26	191	BRA	62	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/1302005.png
-299	Gustavo Gomes	2005-11-20	173	BRA	7	9000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1516030.png
-300	Remi Matthews	1994-02-10	184	ENG	0	450000	Keeper	https://images.fotmob.com/image_resources/playerimages/562726.png
-301	Dean Henderson	1997-03-12	188	ENG	0	16000000	Keeper	https://images.fotmob.com/image_resources/playerimages/719330.png
-302	Matt Turner	1994-06-24	190	USA	0	7500000	Keeper	https://images.fotmob.com/image_resources/playerimages/729988.png
-303	Louie Moulden	2002-01-06	190	ENG	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/997557.png
-304	Nathaniel Clyne	1991-04-05	175	ENG	8	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/157838.png
-305	Marc Guehi	2000-07-13	182	ENG	12	40000000	Center Back	https://images.fotmob.com/image_resources/playerimages/844425.png
-306	Maxence Lacroix	2000-04-06	190	FRA	8	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/950485.png
-307	Chris Richards	2000-03-28	188	USA	9	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/950829.png
-308	Chadi Riad	2003-06-17	187	MAR	4	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1187506.png
-309	Joel Ward	1989-10-29	188	ENG	12	1300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/146830.png
-310	Will Hughes	1995-04-17	185	ENG	24	9300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/295067.png
-311	Jefferson Lerma	1994-10-25	179	COL	26	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/466672.png
-312	Daichi Kamada	1996-08-05	184	JPN	84	22000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/621515.png
-313	Ben Chilwell	1996-12-21	178	ENG	14	23000000	midfielder	https://images.fotmob.com/image_resources/playerimages/672469.png
-314	Ismaila Sarr	1998-02-25	185	SEN	85	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/771294.png
-315	Eberechi Eze	1998-06-29	178	ENG	60	60000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/818975.png
-316	Daniel Munoz	1996-05-25	183	COL	39	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/859282.png
-317	Cheick Oumar Doucouré	2000-01-08	180	MLI	8	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/951954.png
-318	Tyrick Mitchell	1999-09-01	174	ENG	3	27000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1120224.png
-319	Adam Wharton	2004-02-06	182	ENG	4	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1296650.png
-320	Malcolm Ebiowei	2003-09-04	185	ENG	1	1600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1308370.png
-321	Justin Devenny	2003-10-11	175	NIR	11	130000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1336751.png
-322	Caleb Kporha	2006-07-15	175	ENG	0	1300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1418099.png
-323	Franco Umeh-Chibueze	2005-01-26	175	IRL	4	90000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1437781.png
-324	Jean-Philippe Mateta	1997-06-28	192	FRA	128	22000000	Striker	https://images.fotmob.com/image_resources/playerimages/706297.png
-325	Edward Nketiah	1999-05-30	175	ENG	73	32000000	Striker	https://images.fotmob.com/image_resources/playerimages/860920.png
-326	Matheus Franca	2004-04-01	182	BRA	10	18000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1316124.png
-327	Romain Esse	2005-05-13	178	ENG	10	5300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1428401.png
-328	Asmir Begovic	1987-06-20	199	BIH	1	320000	Keeper	https://images.fotmob.com/image_resources/playerimages/46518.png
-329	Jordan Pickford	1994-03-07	185	ENG	0	25000000	Keeper	https://images.fotmob.com/image_resources/playerimages/303919.png
-330	Joao Virginia	1999-10-10	191	POR	0	850000	Keeper	https://images.fotmob.com/image_resources/playerimages/959247.png
-331	Ashley Young	1985-07-09	175	ENG	86	550000	Right Back	https://images.fotmob.com/image_resources/playerimages/23354.png
-332	Seamus Coleman	1988-10-11	177	IRL	31	550000	Right Back	https://images.fotmob.com/image_resources/playerimages/77690.png
-333	James Tarkowski	1992-11-19	185	ENG	21	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/243138.png
-334	Michael Keane	1993-01-11	191	ENG	30	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/290410.png
-335	Vitaliy Mykolenko	1999-05-29	180	UKR	13	33000000	Left Back	https://images.fotmob.com/image_resources/playerimages/874025.png
-336	Jarrad Branthwaite	2002-06-27	195	ENG	9	47000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1030829.png
-337	Jake O'Brien	2001-05-15	197	IRL	10	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1098607.png
-338	Tyler Onyango	2003-03-04	190	ENG	0	550000	Center Back	https://images.fotmob.com/image_resources/playerimages/1109489.png
-339	Idrissa Gana Gueye	1989-09-26	174	SEN	27	3500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/179410.png
-340	Abdoulaye Doucouré	1993-01-01	184	MLI	56	9500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/352887.png
-341	Orel Mangala	1998-03-18	180	BEL	11	22000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/765693.png
-342	Dwight McNeil	1999-11-22	183	ENG	22	25000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/939542.png
-343	James Garner	2001-03-13	182	ENG	13	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/950474.png
-344	Nathan Patterson	2001-10-16	189	SCO	4	19000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1112684.png
-345	Carlos Alcaraz	2002-11-30	183	ARG	24	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1128965.png
-346	Tim Iroegbunam	2003-06-30	183	ENG	3	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1203512.png
-347	Dominic Calvert-Lewin	1997-03-16	187	ENG	97	23000000	Striker	https://images.fotmob.com/image_resources/playerimages/612150.png
-348	Jack Harrison	1996-11-20	175	ENG	53	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/751649.png
-349	Jesper Lindstrøm	2000-02-29	181	DEN	32	25000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/958335.png
-350	Iliman Ndiaye	2000-03-06	180	SEN	37	16000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/965764.png
-351	Armando Broja	2001-09-10	191	ALB	30	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/1077975.png
-352	Beto	1998-01-31	194	GNB	70	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/1079485.png
-353	Youssef Chermiti	2004-05-24	192	POR	10	10000000	Striker	https://images.fotmob.com/image_resources/playerimages/1356310.png
-354	Tom Heaton	1986-04-15	188	ENG	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/24155.png
-355	Andre Onana	1996-04-02	190	CMR	0	30000000	Keeper	https://images.fotmob.com/image_resources/playerimages/611491.png
-356	Altay Bayindir	1998-04-14	198	TUR	0	13000000	Keeper	https://images.fotmob.com/image_resources/playerimages/866967.png
-357	Jonny Evans	1988-01-03	188	NIR	28	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/43248.png
-358	Harry Maguire	1993-03-05	194	ENG	42	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/255610.png
-359	Victor Nilsson Lindelöf	1994-07-17	187	SWE	13	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/258269.png
-360	Luke Shaw	1995-07-12	178	ENG	8	37000000	Left Back	https://images.fotmob.com/image_resources/playerimages/362694.png
-361	Diogo Dalot	1999-03-18	183	POR	17	43000000	Left Back	https://images.fotmob.com/image_resources/playerimages/751550.png
-362	Matthijs de Ligt	1999-08-12	187	NED	31	68000000	Center Back	https://images.fotmob.com/image_resources/playerimages/769895.png
-363	Noussair Mazraoui	1997-11-14	183	MAR	25	29000000	Center Back	https://images.fotmob.com/image_resources/playerimages/775539.png
-364	Lisandro Martinez	1998-01-18	178	ARG	13	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/847983.png
-365	Leny Yoro	2005-11-13	190	FRA	4	55000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1358581.png
-366	Ayden Heaven	2006-09-22	189	ENG	0	350000	Center Back	https://images.fotmob.com/image_resources/playerimages/1559639.png
-367	Christian Eriksen	1992-02-14	182	DEN	162	13000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/157723.png
-368	Casemiro	1992-02-23	185	BRA	72	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/208494.png
-369	Bruno Fernandes	1994-09-08	179	POR	207	75000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/422685.png
-370	Mason Mount	1999-01-10	181	ENG	71	40000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/750032.png
-371	Manuel Ugarte	2001-04-11	182	URU	7	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1035614.png
-372	Kobbie Mainoo	2005-04-19	184	ENG	7	58000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1292810.png
-373	Toby Collyer	2004-01-03	180	ENG	0	2000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1421810.png
-374	Patrick Dorgu	2004-10-26	175	DEN	8	22000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1526560.png
-375	Joshua Zirkzee	2001-05-22	193	NED	61	54000000	Striker	https://images.fotmob.com/image_resources/playerimages/950830.png
-376	Amad Diallo	2002-07-11	174	CIV	31	25000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1070052.png
-377	Rasmus Højlund	2003-02-04	191	DEN	60	70000000	Striker	https://images.fotmob.com/image_resources/playerimages/1199272.png
-378	Alejandro Garnacho	2004-07-01	180	ARG	29	50000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1203665.png
-379	Fraser Forster	1988-03-17	201	ENG	0	1600000	Keeper	https://images.fotmob.com/image_resources/playerimages/95336.png
-380	Guglielmo Vicario	1996-10-07	194	ITA	0	40000000	Keeper	https://images.fotmob.com/image_resources/playerimages/538501.png
-381	Alfie Whiteman	1998-10-02	189	ENG	0	550000	Keeper	https://images.fotmob.com/image_resources/playerimages/795539.png
-382	Brandon Austin	1999-01-08	188	ENG	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/862993.png
-383	Antonin Kinsky	2003-03-13	190	CZE	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1341475.png
-384	Ben Davies	1993-04-24	181	WAL	15	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/276121.png
-385	Sergio Reguilon	1996-12-16	178	ESP	15	13000000	Left Back	https://images.fotmob.com/image_resources/playerimages/724436.png
-386	Kevin Danso	1998-09-19	190	AUT	15	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/754126.png
-387	Cristian Romero	1998-04-27	185	ARG	16	65000000	Center Back	https://images.fotmob.com/image_resources/playerimages/789066.png
-388	Djed Spence	2000-08-09	184	ENG	7	8500000	Left Back	https://images.fotmob.com/image_resources/playerimages/894803.png
-389	Pedro Porro	1999-09-13	176	ESP	26	47000000	Right Back	https://images.fotmob.com/image_resources/playerimages/941573.png
-390	Destiny Udogie	2002-11-28	188	ITA	12	45000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1052898.png
-391	Micky van de Ven	2001-04-19	193	NED	7	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1097466.png
-392	Radu Dragusin	2002-02-03	191	ROU	9	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1203661.png
-393	Archie Gray	2006-03-12	187	ENG	2	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1323305.png
-394	James Maddison	1996-11-23	175	ENG	94	75000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/493165.png
-395	Rodrigo Bentancur	1997-06-25	187	URU	17	36000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/620618.png
-396	Yves Bissouma	1996-08-30	182	MLI	20	38000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/724306.png
-397	Pape Sarr	2002-09-14	184	SEN	19	40000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1107280.png
-398	Lucas Bergvall	2006-02-02	186	SWE	12	27000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1386775.png
-399	Heung-Min Son	1992-07-08	184	KOR	280	48000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/212867.png
-400	Timo Werner	1996-03-06	181	GER	199	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/450980.png
-401	Dominic Solanke	1997-09-14	187	ENG	118	42000000	Striker	https://images.fotmob.com/image_resources/playerimages/591734.png
-402	Richarlison	1997-05-10	184	BRA	132	35000000	Striker	https://images.fotmob.com/image_resources/playerimages/654908.png
-403	Dejan Kulusevski	2000-04-25	186	SWE	53	50000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/935379.png
-404	Brennan Johnson	2001-05-23	186	WAL	69	40000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1076756.png
-405	Dane Scarlett	2004-03-24	179	ENG	30	1900000	Striker	https://images.fotmob.com/image_resources/playerimages/1113753.png
-406	Mathys Tel	2005-04-27	183	FRA	42	32000000	Striker	https://images.fotmob.com/image_resources/playerimages/1288111.png
-407	Wilson Odobert	2004-11-28	182	FRA	13	11000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1341387.png
-408	Mikey Moore	2007-08-11	180	ENG	19	40000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1407250.png
-409	Daniel Bentley	1993-07-13	188	ENG	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/189103.png
-410	Sam Johnstone	1993-03-25	193	ENG	0	13000000	Keeper	https://images.fotmob.com/image_resources/playerimages/280287.png
-411	José Sá	1993-01-17	192	POR	0	17000000	Keeper	https://images.fotmob.com/image_resources/playerimages/416175.png
-412	Tom King	1995-03-09	186	WAL	1	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/581530.png
-413	Craig Dawson	1990-05-06	188	ENG	60	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/169162.png
-414	Matt Doherty	1992-01-16	185	IRL	47	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/239920.png
-415	Santiago Bueno	1998-11-09	189	URU	9	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/848034.png
-416	Toti Gomes	1999-01-16	188	POR	6	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1013277.png
-417	Emmanuel Agbadou	1997-06-17	192	CIV	11	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1114979.png
-418	Yerson Mosquera	2001-05-02	187	COL	8	5000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1200657.png
-419	Nasser Djiga	2002-11-15	187	BFA	5	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1273707.png
-420	Bastien Meupiyou	2006-03-19	191	FRA	3	950000	Center Back	https://images.fotmob.com/image_resources/playerimages/1487920.png
-421	Pedro Lima	2006-07-01	174	BRA	2	5200000	Right Back	https://images.fotmob.com/image_resources/playerimages/1610952.png
-422	Pablo Sarabia	1992-05-11	176	ESP	137	8000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/240054.png
-423	Nélson Semedo	1993-11-16	180	POR	12	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/470834.png
-424	Jean-Ricner Bellegarde	1998-06-27	170	HAI	19	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/769166.png
-425	Marshall Munetsi	1996-06-22	187	ZIM	28	12000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/786580.png
-426	Matheus Cunha	1999-05-27	184	BRA	85	55000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/863098.png
-427	Rayan Ait Nouri	2001-06-06	179	ALG	12	37000000	Left Back	https://images.fotmob.com/image_resources/playerimages/933845.png
-428	Thomas Doyle	2001-10-17	172	ENG	15	8000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/940442.png
-429	Boubacar Traore	2001-08-20	183	MLI	5	6200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1054122.png
-430	Andre	2001-07-16	176	BRA	4	27000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1174296.png
-431	Joao Gomes	2001-02-12	176	BRA	11	40000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1174672.png
-432	Rodrigo Gomes	2003-07-07	171	POR	21	15000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1192166.png
-433	Goncalo Guedes	1996-11-29	179	POR	85	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/536455.png
-434	Hee-Chan Hwang	1996-01-26	177	KOR	108	24000000	Striker	https://images.fotmob.com/image_resources/playerimages/620026.png
-435	Jørgen Strand Larsen	2000-02-06	193	NOR	81	27000000	Striker	https://images.fotmob.com/image_resources/playerimages/821100.png
-436	Sasa Kalajdzic	1997-07-07	200	AUT	57	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/858198.png
-437	Carlos Forbs	2004-03-19	169	POR	7	8500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1186529.png
-438	Leon Chiwome	2006-01-10	175	ENG	4	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/1396741.png
-439	Enso Gonzalez	2005-01-20	169	PAR	4	5000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1458595.png
-440	Lukasz Fabianski	1985-04-18	190	POL	0	800000	Keeper	https://images.fotmob.com/image_resources/playerimages/30973.png
-441	Alphonse Areola	1993-02-27	195	FRA	0	13000000	Keeper	https://images.fotmob.com/image_resources/playerimages/210164.png
-442	Wesley Foderingham	1991-01-14	185	ENG	0	950000	Keeper	https://images.fotmob.com/image_resources/playerimages/212944.png
-443	Aaron Cresswell	1989-12-15	170	ENG	24	950000	Center Back	https://images.fotmob.com/image_resources/playerimages/155782.png
-444	Emerson	1994-08-03	176	ITA	14	14000000	Left Back	https://images.fotmob.com/image_resources/playerimages/267371.png
-445	Vladimir Coufal	1992-08-22	176	CZE	15	8200000	Right Back	https://images.fotmob.com/image_resources/playerimages/307317.png
-446	Konstantinos Mavropanos	1997-12-11	194	GRE	15	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/719219.png
-447	Aaron Wan-Bissaka	1997-11-26	183	ENG	4	21000000	Right Back	https://images.fotmob.com/image_resources/playerimages/760320.png
-448	Max Kilman	1997-05-23	192	ENG	4	37000000	Center Back	https://images.fotmob.com/image_resources/playerimages/865931.png
-449	Jean-Clair Todibo	1999-12-30	190	FRA	3	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/955214.png
-450	Kaelan Casey	2004-10-28	185	ENG	0	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1302814.png
-451	James Ward-Prowse	1994-11-01	173	ENG	70	33000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/279490.png
-452	Tomas Soucek	1995-02-27	190	CZE	94	35000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/524437.png
-453	Guido Rodriguez	1994-04-12	185	ARG	28	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/586768.png
-454	Carlos Soler	1997-01-02	183	ESP	54	22000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/708890.png
-455	Lucas Paquetá	1997-08-27	180	BRA	69	70000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/766435.png
-456	Edson Álvarez	1997-10-24	186	MEX	26	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/783505.png
-457	Andy Irving	2000-05-13	190	SCO	24	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/863359.png
-458	Oliver Scarles	2005-12-12	182	ENG	0	450000	Left Back	https://images.fotmob.com/image_resources/playerimages/1315319.png
-459	Lewis Orford	2006-02-18	187	ENG	2	450000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1331666.png
-460	Luis Guilherme	2006-02-09	175	BRA	3	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1458757.png
-461	Michail Antonio	1990-03-28	180	JAM	137	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/158545.png
-462	Danny Ings	1992-07-23	178	ENG	127	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/214426.png
-463	Niclas Füllkrug	1993-02-09	188	GER	140	16000000	Striker	https://images.fotmob.com/image_resources/playerimages/276791.png
-464	Jarrod Bowen	1996-12-20	174	ENG	125	55000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/523825.png
-465	Mohammed Kudus	2000-08-02	175	GHA	76	53000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/891743.png
-466	Crysencio Summerville	2001-10-30	174	NED	40	23000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/941213.png
-467	Evan Ferguson	2004-10-19	188	IRL	26	43000000	Striker	https://images.fotmob.com/image_resources/playerimages/1068482.png
-468	Christian Walton	1995-11-09	196	ENG	0	950000	Keeper	https://images.fotmob.com/image_resources/playerimages/512013.png
-469	Alex Palmer	1996-08-10	183	ENG	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/643228.png
-470	Arijanet Muric	1998-11-07	197	KVX	0	8000000	Keeper	https://images.fotmob.com/image_resources/playerimages/760752.png
-471	Cieran Slicker	2002-09-15	191	SCO	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/1107647.png
-472	Conor Townsend	1993-03-04	168	ENG	14	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/295069.png
-473	Cameron Burgess	1995-10-21	194	AUS	20	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/564842.png
-474	Ben Godfrey	1998-01-15	183	ENG	8	10000000	Right Back	https://images.fotmob.com/image_resources/playerimages/662936.png
-475	Axel Tuanzebe	1997-11-14	183	COD	1	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/690149.png
-476	Ben Johnson	2000-01-24	175	ENG	3	9000000	Right Back	https://images.fotmob.com/image_resources/playerimages/770267.png
-477	Dara O'Shea	1999-03-04	185	IRL	12	7300000	Center Back	https://images.fotmob.com/image_resources/playerimages/789578.png
-478	Luke Woolfenden	1998-10-21	183	ENG	8	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/866688.png
-479	Leif Davis	1999-12-31	183	ENG	6	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/980381.png
-480	Jacob Greaves	2000-09-12	193	ENG	7	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1079103.png
-481	Somto Boniface	2006-03-11	175	ENG	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1469135.png
-482	Sam Morsy	1991-09-10	173	EGY	34	950000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/185326.png
-483	Massimo Luongo	1992-09-25	176	AUS	40	550000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/305219.png
-484	Conor Chaplin	1997-02-16	178	ENG	105	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/605647.png
-485	Kalvin Phillips	1995-12-02	177	ENG	17	22000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/609755.png
-486	Jack Taylor	1998-06-23	185	IRL	45	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/789507.png
-487	Jens-Lys Cajuste	1999-08-10	188	SWE	9	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/801120.png
-488	Julio Enciso	2004-01-23	173	PAR	30	27000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1073742.png
-489	Omari Hutchinson	2003-10-29	174	ENG	15	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1215652.png
-490	Wes Burns	1994-11-23	173	WAL	72	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/421768.png
-491	Sammie Szmodics	1995-09-24	168	IRL	114	7300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/491827.png
-492	Chiedozie Ogbene	1997-05-01	175	IRL	34	8300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/674009.png
-493	George Hirst	1999-02-15	191	SCO	44	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/750033.png
-494	Nathan Broadhead	1998-04-05	178	WAL	52	4500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/760329.png
-495	Jack Clarke	2000-11-23	181	ENG	33	17000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/914402.png
-496	Jaden Philogene-Bidace	2002-02-08	191	ENG	27	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1089645.png
-497	Liam Delap	2003-02-08	186	ENG	39	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/1113903.png
-498	Danny Ward	1993-06-22	191	WAL	0	2300000	Keeper	https://images.fotmob.com/image_resources/playerimages/254472.png
-499	Daniel Iversen	1997-07-19	191	DEN	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/617763.png
-500	Mads Hermansen	2000-07-11	187	DEN	0	9500000	Keeper	https://images.fotmob.com/image_resources/playerimages/967941.png
-501	Jakub Stolarczyk	2000-12-19	194	POL	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/1096327.png
-502	Jannik Vestergaard	1992-08-03	199	DEN	34	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/205893.png
-503	Conor Coady	1993-02-25	185	ENG	21	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/247761.png
-504	Ricardo Pereira	1993-10-06	175	POR	35	8500000	Right Back	https://images.fotmob.com/image_resources/playerimages/306128.png
-505	Harry Souttar	1998-10-22	198	AUS	18	7300000	Center Back	https://images.fotmob.com/image_resources/playerimages/671518.png
-506	Wout Faes	1998-04-03	187	BEL	13	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/693678.png
-507	James Justin	1998-02-23	183	ENG	18	18000000	Right Back	https://images.fotmob.com/image_resources/playerimages/710158.png
-508	Luke Thomas	2001-06-10	181	ENG	2	6500000	Left Back	https://images.fotmob.com/image_resources/playerimages/916332.png
-509	Memeh Caleb Okoli	2001-07-13	191	ITA	3	8300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1006676.png
-510	Woyo Coulibaly	1999-05-26	188	FRA	1	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1074476.png
-511	Victor Kristiansen	2002-12-16	181	DEN	1	18000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1211437.png
-512	Harry Winks	1996-02-02	178	ENG	9	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/528453.png
-513	Wilfred Ndidi	1996-12-16	183	NGA	25	20000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/533228.png
-514	Oliver Skipp	2000-09-16	185	ENG	2	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/873014.png
-515	Boubakary Soumaré	1999-02-27	188	FRA	3	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/882401.png
-516	Bilal El Khannouss	2004-05-10	180	MAR	9	32000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1340895.png
-517	Michael Golding	2006-05-23	179	ENG	6	350000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1398484.png
-518	Jordan Ayew	1991-09-11	182	GHA	120	4200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/154280.png
-519	Bobby Reid	1993-02-02	170	JAM	77	6000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/262550.png
-520	Jamie Vardy	1987-01-11	179	ENG	242	1200000	Striker	https://images.fotmob.com/image_resources/playerimages/286119.png
-521	Odsonne Edouard	1998-01-16	187	FRA	150	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/637746.png
-522	Patson Daka	1998-10-09	183	ZAM	124	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/644459.png
-523	Stephy Mavididi	1998-05-31	180	ENG	57	9300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/759580.png
-524	Kasey McAteer	2001-11-22	179	IRL	8	950000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1113915.png
-525	Abdul Fatawu	2004-03-08	177	GHA	13	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1265626.png
-526	Facundo Buonanotte	2004-12-23	174	ARG	14	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1336566.png
-527	Jeremy Monga	2009-07-10	175	ENG	5	20000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1677188.png
-528	Alex McCarthy	1989-12-03	193	ENG	0	600000	Keeper	https://images.fotmob.com/image_resources/playerimages/119079.png
-529	Joe Lumley	1995-02-15	190	ENG	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/574448.png
-530	Aaron Ramsdale	1998-05-14	188	ENG	0	28000000	Keeper	https://images.fotmob.com/image_resources/playerimages/746395.png
-531	Jack Stephens	1994-01-27	185	ENG	7	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/215387.png
-532	Charlie Taylor	1993-09-18	176	ENG	4	3500000	Left Back	https://images.fotmob.com/image_resources/playerimages/289137.png
-533	Ryan Manning	1996-06-14	172	IRL	38	2500000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/435513.png
-534	Jan Bednarek	1996-04-12	189	POL	13	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/490868.png
-535	James Bree	1997-12-11	178	ENG	4	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/539939.png
-536	Kyle Walker-Peters	1997-04-13	173	ENG	7	23000000	Right Back	https://images.fotmob.com/image_resources/playerimages/734042.png
-537	Yukinari Sugawara	2000-06-28	179	JPN	18	11500000	Right Back	https://images.fotmob.com/image_resources/playerimages/924610.png
-538	Armel Bella-Kotchap	2001-12-11	190	GER	1	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/951765.png
-539	Nathan Wood	2002-05-31	188	ENG	1	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/953859.png
-540	Taylor Harwood-Bellis	2002-01-30	188	ENG	12	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/966021.png
-541	Welington	2001-02-19	177	BRA	2	3500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1118192.png
-542	Juan Larios	2004-01-12	170	ESP	0	5000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1195885.png
-543	Joachim Kayi Sanda	2006-11-29	186	FRA	0	850000	Center Back	https://images.fotmob.com/image_resources/playerimages/1487907.png
-544	Adam Lallana	1988-05-10	172	ENG	88	1300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/37234.png
-545	Joe Aribo	1996-07-21	183	NGA	53	5500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/798659.png
-546	William Smallbone	2000-02-21	173	IRL	17	5500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/807925.png
-547	Flynn Downes	1999-01-20	172	ENG	7	9500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/844943.png
-548	Albert Grønbæk	2001-05-23	185	DEN	41	11000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1133381.png
-549	Lesley Ugochukwu	2004-03-26	188	FRA	2	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1200631.png
-550	Tyler Dibling	2006-02-17	178	ENG	9	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1292833.png
-551	Mateus Fernandes	2004-07-10	178	POR	9	8300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1356312.png
-552	Ryan Fraser	1994-02-24	163	SCO	48	3500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/230916.png
-553	Paul Onuachu	1994-05-28	202	NGA	180	11000000	Striker	https://images.fotmob.com/image_resources/playerimages/412357.png
-554	Ross Stewart	1996-07-11	188	SCO	93	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/776159.png
-555	Cameron Archer	2001-12-09	181	ENG	44	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1086647.png
-556	Kamaldeen Sulemana	2002-02-15	174	GHA	24	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1130691.png
-557	Rento Takaoka	2007-03-12	165	JPN	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1580251.png
-558	Wojciech Szczesny	1990-04-18	195	POL	0	1300000	Keeper	https://images.fotmob.com/image_resources/playerimages/169718.png
-559	Marc-Andre ter Stegen	1992-04-30	187	GER	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/184554.png
-560	Inaki Pena	1999-03-02	184	ESP	0	8500000	Keeper	https://images.fotmob.com/image_resources/playerimages/990996.png
-561	Inigo Martinez	1991-05-17	181	ESP	32	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/282676.png
-562	Andreas Christensen	1996-04-10	188	DEN	19	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/449232.png
-563	Jules Koundé	1998-11-12	180	FRA	21	62000000	Right Back	https://images.fotmob.com/image_resources/playerimages/705450.png
-564	Ronald Araujo	1999-03-07	192	URU	25	0	Center Back	https://images.fotmob.com/image_resources/playerimages/921253.png
-565	Eric Garcia	2001-01-09	182	ESP	11	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/940573.png
-566	Alejandro Balde	2003-10-18	175	ESP	3	45000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1254166.png
-567	Héctor Fort	2006-08-02	185	ESP	2	600000	Right Back	https://images.fotmob.com/image_resources/playerimages/1490110.png
-568	Pau Cubarsi	2007-01-22	184	ESP	1	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1532137.png
-569	Gerard Martin	2002-02-26	186	ESP	1	450000	Left Back	https://images.fotmob.com/image_resources/playerimages/1598982.png
-570	Dani Olmo	1998-05-07	180	ESP	92	62000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/614834.png
-571	Frenkie de Jong	1997-05-12	181	NED	35	48000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/638622.png
-572	Pedri	2002-11-25	174	ESP	31	122000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1083323.png
-573	Pablo Torre	2003-04-03	173	ESP	24	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1233404.png
-574	Gavi	2004-08-05	173	ESP	15	95000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1279040.png
-575	Marc Casado	2003-09-14	172	ESP	1	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1384883.png
-576	Fermin Lopez	2003-05-11	176	ESP	35	35000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1404415.png
-577	Marc Bernal	2007-05-26	191	ESP	2	1000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1573126.png
-578	Robert Lewandowski	1988-08-21	185	POL	668	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/93447.png
-579	Raphinha	1996-12-14	176	BRA	120	90000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/696679.png
-580	Ferran Torres	2000-02-29	184	ESP	97	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/881771.png
-581	Ansu Fati	2002-10-31	178	ESP	35	12000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1086012.png
-582	Pau Victor	2001-11-26	184	ESP	43	5800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1159237.png
-583	Lamine Yamal	2007-07-13	180	ESP	29	190000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1467236.png
-584	Thibaut Courtois	1992-05-11	199	BEL	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/170323.png
-585	Andriy Lunin	1999-02-11	191	UKR	0	30000000	Keeper	https://images.fotmob.com/image_resources/playerimages/800882.png
-586	David Alaba	1992-06-24	180	AUT	57	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/121633.png
-587	Antonio Rüdiger	1993-03-03	190	GER	31	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/276738.png
-588	Daniel Carvajal	1992-01-11	173	ESP	20	14000000	Right Back	https://images.fotmob.com/image_resources/playerimages/282674.png
-589	Lucas Vázquez	1991-07-01	173	ESP	57	4000000	Right Back	https://images.fotmob.com/image_resources/playerimages/359193.png
-590	Jesus Vallejo	1997-01-05	183	ESP	5	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/574631.png
-591	Ferland Mendy	1995-06-08	178	FRA	12	27000000	Left Back	https://images.fotmob.com/image_resources/playerimages/623537.png
-592	Francisco Garcia	1999-08-14	169	ESP	9	18000000	Left Back	https://images.fotmob.com/image_resources/playerimages/750028.png
-593	Éder Militao	1998-01-18	186	BRA	25	70000000	Center Back	https://images.fotmob.com/image_resources/playerimages/844415.png
-594	Raul Asencio	2003-02-13	184	ESP	0	33000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1580528.png
-595	Luka Modric	1985-09-09	174	CRO	116	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/31097.png
-596	Daniel Ceballos	1996-08-07	176	ESP	25	7000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/531629.png
-597	Federico Valverde	1998-07-22	182	URU	48	130000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/743533.png
-598	Aurélien Tchouaméni	2000-01-27	185	FRA	19	95000000	Center Back	https://images.fotmob.com/image_resources/playerimages/914458.png
-599	Eduardo Camavinga	2002-11-10	182	FRA	14	84000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1015185.png
-600	Jude Bellingham	2003-06-29	186	ENG	75	190000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1077894.png
-601	Kylian Mbappé	1998-12-20	178	FRA	375	190000000	Striker	https://images.fotmob.com/image_resources/playerimages/701154.png
-602	Brahim Diaz	1999-08-03	170	MAR	54	45000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/750027.png
-603	Vinicius Junior	2000-07-12	177	BRA	135	210000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/846033.png
-604	Rodrygo	2001-01-09	174	BRA	96	102000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/895362.png
-605	Arda Güler	2005-02-25	176	TUR	26	47000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1253890.png
-606	Endrick	2006-07-21	173	BRA	34	50000000	Striker	https://images.fotmob.com/image_resources/playerimages/1406729.png
-607	Jan Oblak	1993-01-07	189	SVN	0	25000000	Keeper	https://images.fotmob.com/image_resources/playerimages/177126.png
-608	Juan Musso	1994-05-06	191	ARG	0	6000000	Keeper	https://images.fotmob.com/image_resources/playerimages/389050.png
-609	Antonio Gomis	2003-05-20	188	ESP	0	200000	keeper	https://images.fotmob.com/image_resources/playerimages/1338967.png
-610	Axel Witsel	1989-01-12	186	BEL	92	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/39591.png
-611	César Azpilicueta	1989-08-28	178	ESP	22	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/72541.png
-612	José Giménez	1995-01-20	185	URU	21	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/474589.png
-613	Clément Lenglet	1995-06-17	186	FRA	23	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/488412.png
-614	Reinildo	1994-01-21	178	MOZ	10	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/600524.png
-615	Marcos Llorente	1995-01-30	180	ESP	37	40000000	Right Back	https://images.fotmob.com/image_resources/playerimages/602563.png
-616	Robin Le Normand	1996-11-11	187	ESP	13	40000000	Center Back	https://images.fotmob.com/image_resources/playerimages/609516.png
-617	Javi Galán	1994-11-19	172	ESP	8	8000000	Left Back	https://images.fotmob.com/image_resources/playerimages/695062.png
-618	Nahuel Molina	1998-04-06	175	ARG	20	35000000	Right Back	https://images.fotmob.com/image_resources/playerimages/726345.png
-619	Ilias Kostis	2003-02-27	188	CYP	3	350000	Center Back	https://images.fotmob.com/image_resources/playerimages/1407076.png
-620	Geronimo Spina	2005-02-09	175	ARG	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1684516.png
-621	Koke	1992-01-08	176	ESP	51	17000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/184533.png
-622	Rodrigo De Paul	1994-05-24	178	ARG	59	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/324578.png
-623	Conor Gallagher	2000-02-06	182	ENG	34	50000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/966027.png
-624	Rodrigo Riquelme	2000-04-02	174	ESP	26	23000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/1072200.png
-625	Samuel Dias Lino	1999-12-23	178	BRA	51	25000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1082941.png
-626	Giuliano Simeone	2002-12-18	180	ARG	45	3500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1226147.png
-627	Javier Serrano	2003-01-16	178	ESP	0	500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1279726.png
-628	Pablo Barrios	2003-06-15	181	ESP	5	52000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1338192.png
-629	Antoine Griezmann	1991-03-21	174	FRA	334	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/184138.png
-630	Ángel Correa	1995-03-09	173	ARG	109	22000000	Striker	https://images.fotmob.com/image_resources/playerimages/432950.png
-631	Alexander Sørloth	1995-12-05	193	NOR	174	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/440330.png
-632	Thomas Lemar	1995-11-12	172	FRA	44	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/468931.png
-633	Victor Mollejo	2001-01-21	176	ESP	32	3300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/867647.png
-634	Julián Álvarez	2000-01-31	170	ARG	129	95000000	Striker	https://images.fotmob.com/image_resources/playerimages/974753.png
-635	Unai Simon	1997-06-11	190	ESP	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/660625.png
-636	Julen Agirrezabala	2000-12-26	187	ESP	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1280020.png
-637	Yuri Berchiche	1990-02-10	181	ESP	28	2400000	Left Back	https://images.fotmob.com/image_resources/playerimages/80295.png
-638	Oscar de Marcos	1989-04-14	180	ESP	43	1800000	Right Back	https://images.fotmob.com/image_resources/playerimages/181297.png
-639	Inigo Lekue	1993-05-04	179	ESP	5	3500000	Left Back	https://images.fotmob.com/image_resources/playerimages/616544.png
-640	Yeray Álvarez	1995-01-24	183	ESP	6	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/639450.png
-641	Unai Nunez	1997-01-30	186	ESP	7	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/805352.png
-642	Andoni Gorosabel	1996-08-04	174	ESP	3	5500000	Right Back	https://images.fotmob.com/image_resources/playerimages/839893.png
-643	Daniel Vivian	1999-07-05	183	ESP	12	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/940743.png
-644	Aitor Paredes	2000-04-29	186	ESP	11	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1191407.png
-645	Adama Boiro	2002-06-22	182	ESP	3	500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1331249.png
-646	Inigo Ruiz de Galarreta	1993-08-06	174	ESP	10	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/282462.png
-647	Mikel Vesga	1993-04-08	191	ESP	16	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/616545.png
-648	Oihan Sancet	2000-04-25	188	ESP	50	40000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/950545.png
-649	Benat Prados	2001-02-08	180	ESP	10	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1229176.png
-650	Unai Gomez	2003-05-25	183	ESP	11	6500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1436270.png
-651	Mikel Jauregizar	2003-11-13	177	ESP	6	850000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1553099.png
-652	Alex Berenguer	1995-07-04	175	ESP	48	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/574629.png
-653	Inaki Williams	1994-06-15	186	GHA	135	30000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/604105.png
-654	Gorka Guruzeta	1996-09-12	188	ESP	76	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/711231.png
-655	Nico Williams	2002-07-12	181	ESP	44	74000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1202110.png
-656	Alvaro Djalo	1999-08-16	176	ESP	39	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1355668.png
-657	Maroan Sannadi	2001-02-01	192	ESP	49	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/1425206.png
-658	Diego Conde	1998-10-28	185	ESP	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1022354.png
-659	Iker Álvarez	2001-07-25	190	AND	0	230000	Keeper	https://images.fotmob.com/image_resources/playerimages/1101270.png
-660	Luiz Junior	2001-01-14	194	BRA	0	10900000	Keeper	https://images.fotmob.com/image_resources/playerimages/1187044.png
-661	Raul Albiol	1985-09-04	190	ESP	19	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/34029.png
-662	Kiko	1991-02-02	171	ESP	17	1800000	Right Back	https://images.fotmob.com/image_resources/playerimages/175311.png
-663	Eric Bailly	1994-04-12	187	CIV	5	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/574200.png
-664	Alfonso Pedraza	1996-04-09	182	ESP	35	6000000	Left Back	https://images.fotmob.com/image_resources/playerimages/629594.png
-665	Juan Foyth	1998-01-12	179	ARG	6	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/833219.png
-666	Logan Costa	2001-04-01	188	CPV	9	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/922877.png
-667	Sergi Cardona	1999-07-08	185	ESP	4	6500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1059657.png
-668	Willy Kambwala	2004-08-25	192	FRA	0	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1344550.png
-669	Arnau Solà	2003-04-04	179	ESP	1	450000	Left Back	https://images.fotmob.com/image_resources/playerimages/1389477.png
-670	Pau Navarro	2005-04-25	175	ESP	3	1300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1531887.png
-671	Daniel Parejo	1989-04-16	181	ESP	95	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/75307.png
-672	Denis Suárez	1994-01-06	181	ESP	39	1800000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/282281.png
-673	Santi Comesana	1996-10-05	184	ESP	27	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/671865.png
-674	Pape Gueye	1999-01-24	189	SEN	13	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/844544.png
-675	Álex Baena	2001-07-20	174	ESP	38	45000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/942372.png
-676	Tajon Buchanan	1999-02-08	183	CAN	24	9000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1026135.png
-677	Yéremi Pino	2002-10-20	172	ESP	29	35000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1047676.png
-678	Ilias Akhomach	2004-04-16	175	MAR	12	18000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1311915.png
-679	Dani Requena	2004-02-12	186	ESP	3	450000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1481503.png
-680	Gerard Moreno	1992-04-07	180	ESP	190	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/246438.png
-681	Ayoze Pérez	1993-07-29	178	ESP	113	7500000	Striker	https://images.fotmob.com/image_resources/playerimages/479020.png
-682	Nicolas Pépé	1995-05-29	178	CIV	111	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/575735.png
-683	Thierno Barry	2002-10-21	195	FRA	60	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1398392.png
-684	Adrian	1987-01-03	190	ESP	0	600000	Keeper	https://images.fotmob.com/image_resources/playerimages/169756.png
-685	Francisco Vieites	1999-05-07	187	ESP	0	550000	Keeper	https://images.fotmob.com/image_resources/playerimages/930288.png
-686	Guilherme Fernandes	2001-03-28	191	POR	0	250000	keeper	https://images.fotmob.com/image_resources/playerimages/1532197.png
-687	Ricardo Rodriguez	1992-08-25	180	SUI	42	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/115591.png
-688	Marc Bartra	1991-01-15	184	ESP	31	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/195305.png
-689	Diego Llorente	1993-08-16	185	ESP	23	7200000	Center Back	https://images.fotmob.com/image_resources/playerimages/420568.png
-690	Hector Bellerin	1995-03-19	178	ESP	10	4500000	Right Back	https://images.fotmob.com/image_resources/playerimages/427438.png
-691	Youssouf Sabaly	1993-03-05	174	SEN	6	2800000	Right Back	https://images.fotmob.com/image_resources/playerimages/467689.png
-692	Aitor Ruibal	1996-03-22	176	ESP	37	4000000	Right Back	https://images.fotmob.com/image_resources/playerimages/676533.png
-693	Romain Perraud	1997-09-22	173	FRA	24	5500000	Left Back	https://images.fotmob.com/image_resources/playerimages/815465.png
-694	Natan	2001-02-06	188	BRA	6	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1188375.png
-695	Lucas Alcázar	2002-07-11	181	ESP	1	150000	defender	https://images.fotmob.com/image_resources/playerimages/1324100.png
-696	Isco	1992-04-21	176	ESP	122	9000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/191315.png
-697	William Carvalho	1992-04-07	190	POR	36	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/257865.png
-698	Giovani Lo Celso	1996-04-09	177	ARG	49	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/604126.png
-699	Marc Roca	1996-11-26	184	ESP	17	11000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/640220.png
-700	Pablo Fornals	1996-02-22	178	ESP	46	17000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/683450.png
-701	Johnny Cardoso	2001-09-20	182	USA	11	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1173678.png
-702	Sergi Altimira	2001-08-25	188	ESP	3	10000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1310480.png
-703	Mateo Flores	2004-04-07	175	ESP	0	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1664552.png
-704	Carlos Guirao	2003-04-27	175	ESP	4	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1669636.png
-705	Cédric Bakambu	1991-04-11	183	COD	217	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/201939.png
-706	Ezequiel Ávila	1994-02-06	179	ARG	60	2800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/361724.png
-707	Juan Hernández	1999-04-20	176	COL	126	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/852071.png
-708	Antony	2000-02-24	174	BRA	52	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/967622.png
-709	Abdessamad Ezzalzouli	2001-12-17	177	MAR	34	10000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1209399.png
-710	Jesus Rodriguez	2005-11-21	175	ESP	11	11300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1624039.png
-711	Pablo Garcia	2006-08-15	175	ESP	4	90000	forward	https://images.fotmob.com/image_resources/playerimages/1662379.png
-712	Vicente Guaita	1987-01-10	190	ESP	0	1000000	Keeper	https://images.fotmob.com/image_resources/playerimages/109222.png
-713	Iván Villar	1997-07-09	183	ESP	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/786630.png
-714	César Fernández	2004-01-28	181	ESP	0	300000	keeper	https://images.fotmob.com/image_resources/playerimages/1344612.png
-715	Marcos Alonso	1990-12-28	188	ESP	45	2100000	Center Back	https://images.fotmob.com/image_resources/playerimages/196169.png
-716	Javier Manquillo	1994-05-05	178	ESP	2	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/299984.png
-717	Carl Starfelt	1995-06-01	185	SWE	11	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/497662.png
-718	Jailson	1995-09-07	187	BRA	9	1900000	Center Back	https://images.fotmob.com/image_resources/playerimages/637726.png
-719	Carlos Dominguez	2001-02-11	187	ESP	2	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1254217.png
-720	Martin Conde	2003-03-25	167	ESP	6	0	defender	https://images.fotmob.com/image_resources/playerimages/1419315.png
-721	Javi Rodriguez	2003-06-26	175	ESP	10	300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1435439.png
-722	Franco Cervi	1994-05-26	165	ARG	36	2000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/541588.png
-723	Mihailo Ristic	1995-10-31	183	SRB	12	1300000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/588562.png
-724	Fran Beltrán	1999-02-03	170	ESP	9	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/785511.png
-725	Oscar Mingueza	1999-05-13	184	ESP	7	21000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/952095.png
-726	Iker Losada	2001-08-01	192	ESP	27	1500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1082930.png
-727	Sergio Carreira	2000-10-13	170	ESP	4	1600000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1106742.png
-728	Ilaix Moriba	2003-01-19	185	GUI	7	3200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1109046.png
-729	Hugo Sotelo	2003-12-19	180	ESP	2	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1254218.png
-730	Hugo Álvarez	2003-07-02	185	ESP	13	2000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1308414.png
-731	Damian Rodriguez	2003-03-17	180	ESP	5	600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1367987.png
-732	Iago Aspas	1987-08-01	176	ESP	228	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/174472.png
-733	Borja Iglesias	1993-01-17	187	ESP	178	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/609505.png
-734	Alfon González	1999-05-04	172	ESP	43	350000	Right Winger	https://images.fotmob.com/image_resources/playerimages/926643.png
-735	Williot Swedberg	2004-02-01	185	SWE	23	5500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1272740.png
-736	Pablo Durán	2001-05-25	176	ESP	29	400000	Striker	https://images.fotmob.com/image_resources/playerimages/1322858.png
-737	Jones El-Abdellaoui	2006-01-12	184	NOR	32	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1379196.png
-738	Fer Lopez	2004-05-24	175	ESP	15	300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1573122.png
-739	Iván Cuéllar	1984-05-27	185	ESP	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/33630.png
-740	Dominik Greif	1997-04-06	197	SVK	1	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/651910.png
-741	Pere Garcia	2002-03-22	193	ESP	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/1169369.png
-742	Leo Román	2000-07-06	189	ESP	0	1000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1187702.png
-743	Johan Mojica	1992-08-21	185	COL	15	2500000	Left Back	https://images.fotmob.com/image_resources/playerimages/474673.png
-744	Martin Valjent	1995-12-11	180	SVK	9	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/521846.png
-745	Antonio Raillo	1991-10-08	186	ESP	24	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/640231.png
-746	Pablo Maffeo	1997-07-12	173	ARG	6	5500000	Right Back	https://images.fotmob.com/image_resources/playerimages/673356.png
-747	Toni Lato	1997-11-21	173	ESP	4	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/674518.png
-748	Mateu Morey	2000-03-02	173	ESP	3	900000	Right Back	https://images.fotmob.com/image_resources/playerimages/844478.png
-749	José Copete	1999-10-10	190	ESP	3	3300000	Center Back	https://images.fotmob.com/image_resources/playerimages/896402.png
-750	David Lopez	2003-02-03	195	ESP	3	130000	Center Back	https://images.fotmob.com/image_resources/playerimages/1552991.png
-751	Daniel Rodriguez	1988-06-06	177	ESP	60	1500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/213516.png
-752	Sergi Darder	1993-12-22	180	ESP	39	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/282472.png
-753	Omar Mascarell	1993-02-02	181	EQG	13	1300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/359191.png
-754	Manu Morlanes	1999-01-12	178	ESP	9	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/784241.png
-755	Valery Fernández	1999-11-23	179	ESP	13	2000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/977760.png
-756	Robert Navarro	2002-04-12	178	ESP	30	6000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1011117.png
-757	Antonio Sánchez	1997-04-22	179	ESP	12	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1055327.png
-758	Samu	2000-11-27	183	POR	5	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1130583.png
-759	Jan Salas	2005-08-10	182	ESP	11	35000	midfielder	https://images.fotmob.com/image_resources/playerimages/1673117.png
-760	Abdon Prats	1992-12-07	178	ESP	116	1800000	Striker	https://images.fotmob.com/image_resources/playerimages/245311.png
-761	Takuma Asano	1994-11-10	173	JPN	92	5000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/430856.png
-762	Vedat Muriqi	1994-04-24	194	KVX	149	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/517052.png
-763	Cyle Larin	1995-04-17	187	CAN	144	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/544312.png
-764	Chiquinho	2000-02-05	179	POR	11	2700000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1127007.png
-765	Marc Hidalgo	2006-12-01	175	ESP	6	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1675933.png
-766	Alex Remiro	1995-03-24	192	ESP	0	22000000	Keeper	https://images.fotmob.com/image_resources/playerimages/616539.png
-767	Unai Marrero	2001-10-09	189	ESP	0	400000	Keeper	https://images.fotmob.com/image_resources/playerimages/1217043.png
-768	Hamari Traoré	1992-01-27	175	MLI	14	8000000	Right Back	https://images.fotmob.com/image_resources/playerimages/426892.png
-769	Aritz Elustondo	1994-03-28	178	ESP	18	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/607148.png
-770	Nayef Aguerd	1996-03-30	190	MAR	18	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/617310.png
-771	Álvaro Odriozola	1995-12-14	178	ESP	9	5100000	Right Back	https://images.fotmob.com/image_resources/playerimages/636570.png
-772	Igor Zubeldia	1997-03-30	180	ESP	7	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/698653.png
-773	Aihen Munoz	1997-08-16	175	ESP	1	7000000	Left Back	https://images.fotmob.com/image_resources/playerimages/999159.png
-774	Jon Pacheco	2001-01-08	184	ESP	2	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1112072.png
-775	Javi Lopez	2002-03-25	183	ESP	1	7500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1159181.png
-776	Jon Aramburu	2002-07-23	174	VEN	6	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1249284.png
-777	Jon Martin	2006-04-23	187	ESP	3	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1523234.png
-778	Brais Méndez	1997-01-07	187	ESP	58	35000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/640122.png
-779	Luka Sucic	2002-09-08	185	CRO	33	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/959597.png
-780	Martin Zubimendi	1999-02-02	180	ESP	15	55000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1031325.png
-781	Jon Olasagasti	2000-08-16	176	ESP	20	1500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1131957.png
-782	Arsen Zakharyan	2003-05-26	180	RUS	31	14000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1175610.png
-783	Benat Turrientes	2002-01-31	181	ESP	6	29000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1210647.png
-784	Pablo Marin	2003-07-03	178	ESP	15	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1293912.png
-785	Sheraldo Becker	1995-02-09	180	SUR	58	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/495222.png
-786	Mikel Oyarzabal	1997-04-21	180	ESP	140	55000000	Striker	https://images.fotmob.com/image_resources/playerimages/678234.png
-787	Sergio Gomez	2000-09-04	171	ESP	34	13000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/844477.png
-788	Takefusa Kubo	2001-06-04	174	JPN	52	55000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/848289.png
-789	Ander Barrenetxea	2001-12-27	178	ESP	28	23000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1002618.png
-790	Orri Oskarsson	2004-08-29	186	ISL	55	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/1097229.png
-791	Mikel Goti	2002-05-23	183	ESP	27	0	forward	https://images.fotmob.com/image_resources/playerimages/1340594.png
-792	Dani Diaz	2006-06-22	167	ESP	2	0	forward	https://images.fotmob.com/image_resources/playerimages/1712125.png
-793	Alex Marchal	2007-09-17	175	ESP	0	250000	forward	https://images.fotmob.com/image_resources/playerimages/1721611.png
-794	Augusto Batalla	1996-04-30	186	ARG	0	6500000	Keeper	https://images.fotmob.com/image_resources/playerimages/621415.png
-795	Dani Cárdenas	1997-03-28	185	ESP	0	2200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1041445.png
-796	Florian Lejeune	1991-05-20	189	FRA	25	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/184521.png
-797	Aridane Hernández	1989-03-23	186	EQG	9	1000000	Center Back	https://images.fotmob.com/image_resources/playerimages/231821.png
-798	Iván Balliu	1992-01-01	175	ALB	4	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/264885.png
-799	Alfonso Espino	1992-01-05	171	URU	9	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/526968.png
-800	Abdul Mumin	1998-06-06	188	GHA	4	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/776591.png
-801	Andrei Ratiu	1998-06-20	183	ROU	8	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/970578.png
-802	Pep Chavarria	1998-04-10	174	ESP	5	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/988805.png
-803	Pelayo Fernandez	2003-04-29	193	ESP	1	200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1411818.png
-804	Oscar Trejo	1988-04-26	180	ARG	76	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/21414.png
-805	Gerard Gumbau	1994-12-18	188	ESP	20	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/522234.png
-806	Unai Lopez	1995-10-30	169	ESP	21	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/571615.png
-807	Jonathan Montiel	1998-09-03	173	ESP	21	1700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/710807.png
-808	Pedro Diaz	1998-06-05	189	ESP	32	2600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/715069.png
-809	Pathé Ciss	1994-03-16	183	SEN	21	3000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/872396.png
-810	Oscar Valentin	1994-08-20	177	ESP	5	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/956622.png
-811	Marco de las Sias	2005-12-29	175	ESP	5	20000	midfielder	https://images.fotmob.com/image_resources/playerimages/1662963.png
-812	Raul de Tomas	1994-10-17	178	ESP	138	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/359196.png
-813	Álvaro Garcia	1992-10-27	168	ESP	70	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/474658.png
-814	Adrián Embarba	1992-05-07	177	ESP	53	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/482331.png
-815	Isi Palazon	1994-12-27	169	ESP	55	9000000	Striker	https://images.fotmob.com/image_resources/playerimages/638010.png
-816	Sergi Guardiola	1991-05-29	180	ESP	90	600000	Striker	https://images.fotmob.com/image_resources/playerimages/638120.png
-817	Jorge de Frutos	1997-02-20	173	ESP	40	5000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/797901.png
-818	Randy Nteka	1997-12-06	189	ANG	33	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/915264.png
-819	Sergio Camello	2001-02-10	177	ESP	50	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/980422.png
-820	Etienne Eto'o Pineda	2002-08-18	189	CMR	44	0	forward	https://images.fotmob.com/image_resources/playerimages/1670225.png
-821	David Soria	1993-04-04	192	ESP	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/581919.png
-822	Jiri Letacek	1999-01-09	196	CZE	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/1178641.png
-823	Jorge Benito	2006-06-06	182	ESP	0	40000	keeper	https://images.fotmob.com/image_resources/playerimages/1526855.png
-824	Djordjije Medenica	2006-11-17	175	CZE	0	15000	keeper	https://images.fotmob.com/image_resources/playerimages/1605815.png
-825	Diego Ferrer	2007-04-17	175	ESP	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1669215.png
-826	Allan Nyom	1988-05-10	188	CMR	9	850000	Right Back	https://images.fotmob.com/image_resources/playerimages/213809.png
-827	Djené	1991-12-31	176	TOG	2	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/421365.png
-828	Diego Rico	1993-02-23	183	ESP	11	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/488718.png
-829	Domingos Duarte	1995-03-10	190	POR	15	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/566425.png
-830	Omar Alderete	1996-12-26	188	PAR	14	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/751998.png
-831	Juan Berrocal	1999-02-05	184	ESP	4	1000000	Center Back	https://images.fotmob.com/image_resources/playerimages/873838.png
-832	Juan Iglesias	1998-07-03	185	ESP	1	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1102289.png
-833	David Argüelles	2002-01-10	175	ESP	4	65000	Left Back	https://images.fotmob.com/image_resources/playerimages/1187730.png
-834	Guillem Trilla Cortinas	2003-02-04	175	ESP	7	0	defender	https://images.fotmob.com/image_resources/playerimages/1679974.png
-835	Ismael Bekhoucha	2004-11-20	175	MAR	0	15000	defender	https://images.fotmob.com/image_resources/playerimages/1705340.png
-836	Luca Lohr	2002-08-19	175	ESP	2	90000	defender	https://images.fotmob.com/image_resources/playerimages/1705349.png
-837	Juan Bernat	1993-03-01	172	ESP	24	2500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/282691.png
-838	Mauro Arambarri	1995-09-30	174	URU	19	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/625340.png
-839	Luis Milla	1994-10-07	175	ESP	25	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/638090.png
-840	Carles Pérez	1998-02-16	173	ESP	34	2500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/873297.png
-841	Alex Sola	1999-06-09	178	ESP	5	3500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/895953.png
-842	Ramon Terrats	2000-10-18	181	ESP	7	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1202587.png
-843	Peter González	2002-07-25	180	DOM	14	3500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1229280.png
-844	Jesus Santiago	2004-05-25	192	ESP	2	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1358337.png
-845	Alberto Risco	2005-08-30	159	ESP	0	50000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1637438.png
-846	Coba da Costa	2002-07-26	175	ESP	12	3000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1676905.png
-847	Juanmi	1993-05-20	169	ESP	93	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/191873.png
-848	Borja Mayoral	1997-04-05	181	ESP	115	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/635772.png
-849	Bertug Yildirim	2002-07-12	186	TUR	21	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1282765.png
-850	Álvaro Rodriguez	2004-07-14	193	URU	30	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/1327406.png
-851	Chrisantus Uche	2003-05-19	190	NGA	3	400000	Striker	https://images.fotmob.com/image_resources/playerimages/1580704.png
-852	Martin Cuellar	2007-03-26	175	ESP	0	15000	forward	https://images.fotmob.com/image_resources/playerimages/1705373.png
-853	Aitor Fernández	1991-05-03	182	ESP	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/213471.png
-854	Sergio Herrera	1993-06-05	192	ESP	0	7000000	Keeper	https://images.fotmob.com/image_resources/playerimages/683762.png
-855	Juan Cruz	1992-07-28	180	ESP	8	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/243419.png
-856	Unai Garcia	1992-02-03	186	ESP	18	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/451941.png
-857	Alejandro Catena	1994-10-28	194	ESP	15	5000000	Center Back	https://images.fotmob.com/image_resources/playerimages/814663.png
-858	Jesus Areso	1999-07-02	182	ESP	1	7000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1037537.png
-859	Jorge Herrando	2001-02-28	190	ESP	10	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1098365.png
-860	Flavien Boyomo	2001-10-07	184	CMR	5	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1187734.png
-861	Diego Moreno	2001-06-21	177	ESP	3	700000	Right Back	https://images.fotmob.com/image_resources/playerimages/1231098.png
-862	Abel Bretones	2000-08-21	188	ESP	8	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1323398.png
-863	Ismael Sierra	2003-03-17	192	ESP	1	180000	Center Back	https://images.fotmob.com/image_resources/playerimages/1433007.png
-864	Moi Gomez	1994-06-23	174	ESP	40	4000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/262592.png
-865	Lucas Torro	1994-07-19	188	ESP	12	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/303879.png
-866	Jon Moncayola	1998-05-13	189	ESP	13	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/921825.png
-867	Aimar Oroz	2001-11-27	177	ESP	25	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1054786.png
-868	Pablo Ibánez	1998-09-20	179	ESP	17	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1238154.png
-869	Iker Munoz	2002-11-05	179	ESP	7	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1323863.png
-870	Ante Budimir	1991-07-22	190	CRO	154	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/251269.png
-871	Rubén Pena	1991-07-18	170	ESP	21	3000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/364239.png
-872	Rubén Garcia	1993-07-14	171	ESP	46	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/384413.png
-873	Enrique Barja	1997-04-01	178	ESP	28	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/574624.png
-874	José Arnáiz	1995-04-15	176	ESP	62	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/639133.png
-875	Raul Garcia	2000-11-03	191	ESP	83	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/1094778.png
-876	Bryan Zaragoza	2001-09-09	164	ESP	21	12000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1202525.png
-877	Stole Dimitrievski	1993-12-23	190	MKD	0	4500000	Keeper	https://images.fotmob.com/image_resources/playerimages/254241.png
-878	Jaume Domenech	1990-11-05	186	ESP	0	850000	Keeper	https://images.fotmob.com/image_resources/playerimages/489240.png
-879	Giorgi Mamardashvili	2000-09-29	197	GEO	0	45000000	Keeper	https://images.fotmob.com/image_resources/playerimages/948800.png
-880	Dimitri Foulquier	1993-03-23	183	FRA	8	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/261609.png
-881	José Gayà	1995-05-25	172	ESP	19	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/391058.png
-882	Mouctar Diakhaby	1996-12-19	189	GUI	30	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/561198.png
-883	Max Aarons	2000-01-04	178	ENG	6	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/956621.png
-884	Thierry Correia	1999-03-09	179	POR	3	8000000	Right Back	https://images.fotmob.com/image_resources/playerimages/992052.png
-885	Jesus Vázquez	2003-01-02	182	ESP	2	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1220187.png
-886	Cristhian Mosquera	2004-06-27	191	ESP	1	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1298907.png
-887	César Tárrega	2002-02-26	193	ESP	7	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1311985.png
-888	Rodrigo Abajas	2003-05-12	175	ESP	2	130000	Left Back	https://images.fotmob.com/image_resources/playerimages/1443858.png
-889	Yarek Gasiorowski	2005-01-12	190	ESP	7	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1506480.png
-890	Luis Rioja	1993-10-16	173	ESP	44	4000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/638070.png
-891	Pepelu	1998-08-11	185	ESP	29	21000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/673689.png
-892	Sergi Canos	1997-02-02	176	ESP	47	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/673937.png
-893	André Almeida	2000-05-30	172	POR	9	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/777028.png
-894	Hugo Guillamon	2000-01-31	178	ESP	11	10000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1120936.png
-895	Javier Guerra	2003-05-13	187	ESP	8	23000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1284429.png
-896	Fran Pérez	2002-09-09	176	ESP	18	10000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1284430.png
-897	Diego Lopez	2002-05-13	172	ESP	31	18000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1284434.png
-898	Enzo Barrenechea	2001-05-22	186	ARG	8	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1352923.png
-899	Warren Madrigal	2004-07-24	175	CRC	26	350000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1431651.png
-900	Umar Sadiq	1997-02-02	192	NGA	90	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/590494.png
-901	Rafa Mir	1997-06-18	189	ESP	90	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/640492.png
-902	Hugo Duro	1999-11-10	180	ESP	72	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/929838.png
-903	Ivan Jaime	2000-09-26	180	ESP	30	7500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1009832.png
-904	Hamza Bellari	2003-03-11	175	ESP	9	130000	forward	https://images.fotmob.com/image_resources/playerimages/1607524.png
-905	Ørjan Håskjold Nyland	1990-09-10	192	NOR	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/73409.png
-906	Álvaro Fernández	1998-04-13	185	ESP	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/796781.png
-907	Matias Árbol	2002-09-12	184	ESP	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1417831.png
-908	Marcao	1996-06-05	185	BRA	8	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/753593.png
-909	Adrià Pedrosa	1998-05-13	172	ESP	14	5000000	Left Back	https://images.fotmob.com/image_resources/playerimages/927646.png
-910	Tanguy Nianzou	2002-06-07	187	FRA	11	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1070617.png
-911	Loic Badé	2000-04-11	191	FRA	8	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1119461.png
-912	José Ángel Carmona	2002-01-29	183	ESP	4	5500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1281461.png
-913	Kike Salas	2002-04-23	186	ESP	7	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1327489.png
-914	Nemanja Gudelj	1991-11-16	187	SRB	49	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/178753.png
-915	Suso	1993-11-19	176	ESP	45	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/280276.png
-916	Saul Niguez	1994-11-21	183	ESP	71	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/309334.png
-917	Djibril Sow	1997-02-06	184	SUI	22	8000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/707970.png
-918	Ruben Vargas	1998-08-05	174	SUI	46	7100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/860752.png
-919	Albert Sambi Lokonga	1999-10-22	183	BEL	6	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/901495.png
-920	Lucien Agoume	2002-02-09	185	FRA	5	6300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/971790.png
-921	Gerard Fernandez	2002-10-04	172	ESP	28	0	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1132607.png
-922	Juanlu Sánchez	2003-08-15	186	ESP	16	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1158512.png
-923	Manu Bueno	2004-07-27	178	ESP	4	400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1428849.png
-924	Dodi Lukebakio	1997-09-24	187	BEL	72	15000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/688876.png
-925	Chidera Ejuke	1998-01-02	176	NGA	43	5400000	Left Winger	https://images.fotmob.com/image_resources/playerimages/837270.png
-926	Akor Adams	2000-01-29	190	NGA	54	14000000	Striker	https://images.fotmob.com/image_resources/playerimages/958640.png
-927	Isaac Romero	2000-05-18	183	ESP	42	23000000	Striker	https://images.fotmob.com/image_resources/playerimages/1130991.png
-928	Leandro Antonetti	2003-01-13	175	PUR	30	0	Striker	https://images.fotmob.com/image_resources/playerimages/1362632.png
-929	Stanis Idumbo Muzambo	2005-06-29	170	BEL	8	900000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1366936.png
-930	Fernando Pacheco	1992-05-18	187	ESP	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/241059.png
-931	Joan Garcia	2001-05-04	191	ESP	0	21000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1167220.png
-932	Ángel Fortuno	2001-10-05	183	ESP	0	350000	keeper	https://images.fotmob.com/image_resources/playerimages/1184772.png
-933	Pol Tristan	2002-03-18	188	ESP	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1559812.png
-934	Leandro Cabrera	1991-06-17	187	URU	19	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/169586.png
-935	Sergi Gomez	1992-03-28	185	ESP	7	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/358148.png
-936	Brian Oliván	1994-04-01	179	ESP	8	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/527556.png
-937	Pere Milla	1992-09-23	179	ESP	77	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/593129.png
-938	Álvaro Tejero	1996-07-20	172	ESP	14	1900000	Right Back	https://images.fotmob.com/image_resources/playerimages/671685.png
-939	Fernando Calero	1995-09-14	183	ESP	9	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/839232.png
-940	Marash Kumbulla	2000-02-08	185	ALB	7	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/872362.png
-941	Pablo Ramon	2001-06-30	186	ESP	3	250000	Center Back	https://images.fotmob.com/image_resources/playerimages/982734.png
-942	Omar El Hilali	2003-09-12	183	MAR	0	3300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1208708.png
-943	Carlos Romero	2001-10-29	177	ESP	2	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1395964.png
-944	Pol Lozano	1999-10-06	177	ESP	2	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/750031.png
-945	Álvaro Aguado	1996-05-01	174	ESP	14	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/795309.png
-946	Alex Kral	1998-05-19	185	CZE	7	4800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/836797.png
-947	Edu Exposito	1996-08-01	179	ESP	23	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/837089.png
-948	José Gragera	2000-05-14	186	ESP	7	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/970550.png
-949	Jofre Carreras	2001-06-17	173	ESP	14	2500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1184777.png
-950	Urko González	2001-03-20	189	ESP	0	1200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1187767.png
-951	Antoniu Roca	2002-09-05	175	ESP	3	300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1323403.png
-952	Rafel Bauza	2005-01-30	183	ESP	1	200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1609364.png
-953	Roger Hinojo	2005-02-21	175	ESP	1	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1727689.png
-954	Javier Puado	1998-05-25	177	ESP	65	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/846966.png
-955	Walid Cheddira	1998-01-22	187	MAR	47	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/1078113.png
-956	Alejo Veliz	2003-09-19	187	ARG	27	9000000	Striker	https://images.fotmob.com/image_resources/playerimages/1250658.png
-957	Roberto Fernández	2002-07-03	183	ESP	39	3660000	Striker	https://images.fotmob.com/image_resources/playerimages/1252373.png
-958	Omar Sadik	2004-03-22	175	MAR	13	350000	Striker	https://images.fotmob.com/image_resources/playerimages/1541976.png
-959	Juan Carlos	1988-01-20	185	ESP	1	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/246422.png
-960	Paulo Gazzaniga	1992-01-02	196	ARG	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/278285.png
-961	Vladyslav Krapyvtsov	2005-06-25	188	UKR	0	50000	keeper	https://images.fotmob.com/image_resources/playerimages/1526728.png
-962	Aleksandar Andreev	2006-03-25	190	BUL	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1692204.png
-963	Daley Blind	1990-03-09	180	NED	25	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/161012.png
-964	Juanpe	1991-04-30	189	ESP	20	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/174862.png
-965	David Lopez	1989-10-09	185	ESP	30	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/215584.png
-966	Ladislav Krejci	1999-04-20	187	CZE	59	15500000	Center Back	https://images.fotmob.com/image_resources/playerimages/798029.png
-967	Miguel Gutiérrez	2001-07-27	180	ESP	13	22000000	Left Back	https://images.fotmob.com/image_resources/playerimages/942379.png
-968	Alejandro Francés	2002-08-01	180	ESP	5	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1112511.png
-969	Arnau Martinez	2003-04-25	182	ESP	11	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1194892.png
-970	Antal Yaakobishvili	2004-07-12	193	HUN	3	50000	Center Back	https://images.fotmob.com/image_resources/playerimages/1600978.png
-971	Ferran Ruiz	2003-04-26	172	ESP	1	15000	defender	https://images.fotmob.com/image_resources/playerimages/1692219.png
-972	Oriol Romeu	1991-09-24	183	ESP	13	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/212470.png
-973	Donny van de Beek	1997-04-18	181	NED	64	5000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/612836.png
-974	Arthur	1996-08-12	171	BRA	14	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/654044.png
-975	Yangel Herrera	1998-01-07	182	VEN	34	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/730901.png
-976	Iván Martin	1999-02-14	178	ESP	13	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/967871.png
-977	Ricard Artero	2003-02-05	181	ESP	5	220000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1287821.png
-978	Jhon Solis	2004-10-03	186	COL	1	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1433032.png
-979	Enric Garcia	2006-01-01	175	ESP	8	20000	midfielder	https://images.fotmob.com/image_resources/playerimages/1682180.png
-980	Cristhian Stuani	1986-10-12	186	URU	236	2200000	Striker	https://images.fotmob.com/image_resources/playerimages/58294.png
-981	Cristian Portu	1992-05-21	167	ESP	71	4000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/282692.png
-982	Viktor Tsigankov	1997-11-15	175	UKR	122	35000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/564847.png
-983	Arnaut Danjuma	1997-01-31	179	NED	71	13000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/704151.png
-984	Abel Ruiz	2000-01-28	180	ESP	91	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/748380.png
-985	Bojan Miovski	1999-06-24	189	MKD	85	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/846970.png
-986	Bryan Gil	2001-02-11	175	ESP	23	14000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/970692.png
-987	Yaser Asprilla	2003-11-19	185	COL	20	9000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1277380.png
-988	Dawda Camara	2002-11-04	175	MTN	26	100000	forward	https://images.fotmob.com/image_resources/playerimages/1305565.png
-989	Gabriel Misehouy	2005-07-18	173	NED	14	1100000	Striker	https://images.fotmob.com/image_resources/playerimages/1334575.png
-990	Raul Martinez	2002-02-23	175	ESP	14	20000	forward	https://images.fotmob.com/image_resources/playerimages/1680136.png
-991	Papa Dame Ba	2004-09-12	175	SEN	7	15000	forward	https://images.fotmob.com/image_resources/playerimages/1690793.png
-992	Antonio Sivera	1996-08-11	184	ESP	0	6500000	Keeper	https://images.fotmob.com/image_resources/playerimages/530468.png
-993	Jesus Owono	2001-03-01	182	EQG	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/1088754.png
-994	Gregoire Swiderski	2005-10-05	187	CAN	0	130000	keeper	https://images.fotmob.com/image_resources/playerimages/1467806.png
-995	Aleksandar Sedlar	1991-12-13	178	SRB	17	450000	Center Back	https://images.fotmob.com/image_resources/playerimages/671643.png
-996	Facundo Garces	1999-09-05	188	ARG	3	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/845067.png
-997	Nahuel Tenaglia	1996-02-21	182	ARG	14	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/860314.png
-998	Abdelkabir Abqar	1999-03-10	188	MAR	2	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/956921.png
-999	Manuel Sánchez	2000-08-24	179	ESP	4	8300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1052330.png
-1000	Moussa Diarra	2000-11-10	195	MLI	1	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1054522.png
-1001	Iurie Iovu	2002-07-06	196	MDA	1	350000	Center Back	https://images.fotmob.com/image_resources/playerimages/1313229.png
-1002	Santiago Mourino	2002-02-13	186	URU	1	1400000	Center Back	https://images.fotmob.com/image_resources/playerimages/1407468.png
-1003	Adrian Pica	2002-04-25	190	ESP	3	200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1557193.png
-1004	Joan Jordán	1994-07-06	184	ESP	37	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/574662.png
-1005	Carles Alena	1998-01-05	180	ESP	30	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/637756.png
-1006	Jon Guridi	1995-02-28	179	ESP	22	4500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/678192.png
-1007	Carlos Protesoni	1998-03-30	185	URU	15	1800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/799914.png
-1008	Antonio Blanco	2000-07-23	175	ESP	7	8000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/845998.png
-1009	Ander Guevara	1997-07-07	180	ESP	4	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/873827.png
-1010	Hugo Novoa	2003-01-24	182	ESP	3	2500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1175969.png
-1011	Pau Cabanes	2005-02-17	179	ESP	8	535000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1646375.png
-1012	Kike Garcia	1989-11-25	186	ESP	133	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/183353.png
-1013	Antonio Martinez	1997-06-30	180	ESP	60	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/640123.png
-1014	Asier Villalibre	1997-09-30	183	ESP	69	2600000	Striker	https://images.fotmob.com/image_resources/playerimages/670031.png
-1015	Tomas Conechny	1998-03-30	170	ARG	31	4300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/688827.png
-1016	Carlos Vicente	1999-04-23	179	ESP	47	4400000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1229177.png
-1017	Carlos Martin	2002-04-22	180	ESP	50	4000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1282015.png
-1018	Jasper Cillessen	1989-04-22	185	NED	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/212512.png
-1019	Dinko Horkas	1999-03-10	192	CRO	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/930024.png
-1020	Alex Munoz	1994-07-30	185	ESP	19	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/512040.png
-1021	Scott McKenna	1996-11-12	188	SCO	10	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/551805.png
-1022	Viti	1997-09-16	170	ESP	8	1800000	Right Back	https://images.fotmob.com/image_resources/playerimages/753724.png
-1023	Benito	1995-07-11	175	ESP	14	550000	Left Back	https://images.fotmob.com/image_resources/playerimages/780311.png
-1024	Alex Suárez	1993-03-18	179	ESP	10	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/879609.png
-1025	Andy Pelmard	2000-03-12	180	FRA	0	3550000	Center Back	https://images.fotmob.com/image_resources/playerimages/916916.png
-1026	Marvin Park	2000-07-03	177	ESP	5	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1106895.png
-1027	Mika Mármol	2001-07-01	181	ESP	4	18000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1225450.png
-1028	Juanma Herzog	2004-05-13	186	ESP	3	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1526611.png
-1029	José Campana	1993-05-31	179	ESP	28	2000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/213502.png
-1030	Javier Munoz	1995-02-28	175	ESP	19	3500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/616531.png
-1031	Manuel Fuster	1997-10-22	169	ESP	46	2000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/916546.png
-1032	Kirian Rodriguez	1996-03-05	180	ESP	17	15000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/936206.png
-1033	Enzo Loiodice	2000-11-27	176	FRA	7	4500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/937397.png
-1034	Dario Essugo	2005-03-14	178	POR	2	8300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1239595.png
-1035	Stefan Bajcetic	2004-10-22	185	ESP	2	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1310118.png
-1036	Sergio Viera	2005-05-08	175	ESP	1	15000	midfielder	https://images.fotmob.com/image_resources/playerimages/1705320.png
-1037	Adnan Januzaj	1995-02-05	182	BEL	34	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/449241.png
-1038	Sandro Ramirez	1995-07-09	175	ESP	80	1800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/477615.png
-1039	Oliver McBurnie	1996-06-04	188	SCO	79	4700000	Striker	https://images.fotmob.com/image_resources/playerimages/509151.png
-1040	Jaime Mata	1988-10-24	185	ESP	154	1000000	Striker	https://images.fotmob.com/image_resources/playerimages/573748.png
-1041	Marc Cardona	1995-07-08	183	ESP	45	1600000	Striker	https://images.fotmob.com/image_resources/playerimages/792249.png
-1042	Fabio Silva	2002-07-19	185	POR	57	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/1050158.png
-1043	Alberto Moleiro	2003-09-30	172	ESP	14	18000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1184694.png
-1044	Aboubacar Bassinga	2005-07-13	175	CIV	0	120000	Striker	https://images.fotmob.com/image_resources/playerimages/1664739.png
-1045	Diego Martin	2003-08-13	175	ESP	11	0	forward	https://images.fotmob.com/image_resources/playerimages/1727419.png
-1046	Marko Dmitrovic	1992-01-24	194	SRB	1	1000000	Keeper	https://images.fotmob.com/image_resources/playerimages/280818.png
-1047	Juan Soriano	1997-08-23	185	ESP	0	2000000	Keeper	https://images.fotmob.com/image_resources/playerimages/582878.png
-1048	Alvin	2003-05-12	175	ESP	0	45000	keeper	https://images.fotmob.com/image_resources/playerimages/1526861.png
-1049	Guillermo Ruiz	2003-12-09	175	ESP	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1707890.png
-1050	Matija Nastasic	1993-03-28	187	SRB	10	1400000	Center Back	https://images.fotmob.com/image_resources/playerimages/213485.png
-1051	Borna Barisic	1992-11-10	186	CRO	19	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/462272.png
-1052	Jorge Sáenz	1996-11-17	190	ESP	9	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/573780.png
-1053	Valentin Rosier	1996-08-19	175	FRA	7	5000000	Right Back	https://images.fotmob.com/image_resources/playerimages/763970.png
-1054	Sergio González	1992-04-20	188	ESP	16	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/813771.png
-1055	Javier Hernández	1998-05-02	181	ESP	15	2300000	Left Back	https://images.fotmob.com/image_resources/playerimages/881786.png
-1056	Enric Franquesa	1997-02-26	174	ESP	12	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/917294.png
-1057	Adrià Altimira	2001-03-28	170	ESP	3	2000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1256478.png
-1058	Darko Brasanac	1992-02-12	178	SRB	25	1800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/198235.png
-1059	Renato Tapia	1995-07-28	185	PER	16	5000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/489288.png
-1060	Julian Chicco	1998-01-13	186	ARG	5	1300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/746607.png
-1061	Daniel Raba	1995-10-29	184	ESP	39	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/784246.png
-1062	Yvan Neyou Noupa	1997-01-03	180	CMR	10	2500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/815187.png
-1063	Oscar Rodriguez	1998-06-28	174	ESP	33	2800000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/863168.png
-1064	Roberto Lopez	2000-04-24	178	ESP	39	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/967085.png
-1065	Seydouba Cisse	2001-02-10	178	GUI	13	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1287783.png
-1066	Munir El Haddadi	1995-09-01	175	MAR	94	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/522579.png
-1067	Miguel de la Fuente	1999-09-03	180	ESP	51	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/902901.png
-1068	Duk	2000-02-16	182	CPV	38	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/935033.png
-1069	Juan Cruz	2000-04-25	177	ESP	32	1800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/940608.png
-1070	Diego Garcia	2000-04-18	185	ESP	52	2400000	Striker	https://images.fotmob.com/image_resources/playerimages/1256237.png
-1071	Yan Diomande	2006-11-14	175	CIV	0	0	Striker	https://images.fotmob.com/image_resources/playerimages/1735453.png
-1072	André Ferreira	1996-05-29	193	POR	0	850000	Keeper	https://images.fotmob.com/image_resources/playerimages/540415.png
-1073	Karl Hein	2002-04-13	194	EST	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/982692.png
-1074	Henrique Silva	1994-04-25	173	BRA	2	800000	Left Back	https://images.fotmob.com/image_resources/playerimages/465003.png
-1075	Joseph Aidoo	1995-09-29	184	GHA	10	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/643998.png
-1076	Javi Sánchez	1997-03-14	189	ESP	13	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/683761.png
-1077	Eray Cömert	1998-02-04	183	SUI	12	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/705484.png
-1078	Luis Pérez	1995-02-04	178	ESP	2	1300000	Right Back	https://images.fotmob.com/image_resources/playerimages/766957.png
-1079	Antonio Candela	2000-04-27	185	ITA	7	2500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/814400.png
-1080	Cenk Özkacar	2000-10-06	190	TUR	3	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1107951.png
-1081	David Torres	2003-03-05	182	ESP	0	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1395716.png
-1082	Adam Aznou	2006-06-02	178	MAR	0	3300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1573563.png
-1083	Raul Chasco	2003-09-13	179	ESP	0	100000	Left Back	https://images.fotmob.com/image_resources/playerimages/1670573.png
-1084	Florian Grillitsch	1995-08-07	187	AUT	33	3600000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/617044.png
-1085	Selim Amallah	1996-11-15	186	MAR	55	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/658658.png
-1086	Stanko Juric	1996-08-16	189	CRO	19	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/953065.png
-1087	Tamas Nikitscher	1999-11-03	193	HUN	6	950000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1204394.png
-1088	Mario Martin	2004-03-05	177	ESP	0	300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1321605.png
-1089	Darwin Machis	1993-02-07	170	VEN	98	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/289278.png
-1090	Kenedy	1996-02-08	182	BRA	31	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/467354.png
-1091	Iván Sánchez	1992-09-23	174	ESP	40	1500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/553256.png
-1092	Anuar	1995-01-15	173	MAR	16	850000	Right Winger	https://images.fotmob.com/image_resources/playerimages/580591.png
-1093	Mamadou Sylla	1994-03-20	184	SEN	69	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/629579.png
-1094	Amath Ndiaye	1996-07-16	173	SEN	33	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/737444.png
-1095	Marcos de Sousa	1996-10-20	185	BRA	53	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/821271.png
-1096	Raul Moro	2002-12-05	183	ESP	7	2000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1169596.png
-1097	Juanmi Latasa	2001-03-23	191	ESP	31	2800000	Striker	https://images.fotmob.com/image_resources/playerimages/1231032.png
-1098	Chuki	2004-04-29	175	ESP	16	350000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1315344.png
-1099	Manuel Neuer	1986-03-27	193	GER	0	4100000	Keeper	https://images.fotmob.com/image_resources/playerimages/27299.png
-1100	Sven Ulreich	1988-08-03	192	GER	0	730000	Keeper	https://images.fotmob.com/image_resources/playerimages/94841.png
-1101	Daniel Peretz	2000-07-10	187	ISR	2	3200000	Keeper	https://images.fotmob.com/image_resources/playerimages/949321.png
-1102	Jonas Urbig	2003-08-08	189	GER	0	3200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1285872.png
-1103	Raphaël Guerreiro	1993-12-22	170	POR	67	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/352994.png
-1104	Eric Dier	1994-01-15	188	ENG	19	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/361315.png
-1105	Konrad Laimer	1997-05-27	180	AUT	33	33000000	Right Back	https://images.fotmob.com/image_resources/playerimages/526827.png
-1106	Dayot Upamecano	1998-10-27	185	FRA	13	48000000	Center Back	https://images.fotmob.com/image_resources/playerimages/658554.png
-1107	Alphonso Davies	2000-11-02	183	CAN	43	54000000	Left Back	https://images.fotmob.com/image_resources/playerimages/751202.png
-1108	Min-Jae Kim	1996-11-15	188	KOR	14	46000000	Center Back	https://images.fotmob.com/image_resources/playerimages/828159.png
-1109	Hiroki Ito	1999-05-12	186	JPN	10	31000000	Center Back	https://images.fotmob.com/image_resources/playerimages/851626.png
-1110	Josip Stanisic	2000-04-02	186	CRO	5	30000000	Right Back	https://images.fotmob.com/image_resources/playerimages/950824.png
-1111	Sacha Boey	2000-09-13	178	FRA	6	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1034808.png
-1112	Tarek Buchmann	2005-02-28	188	GER	0	510000	defender	https://images.fotmob.com/image_resources/playerimages/1432341.png
-1113	Thomas Müller	1989-09-13	186	GER	295	10000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/116772.png
-1114	Leon Goretzka	1995-02-06	189	GER	87	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/343748.png
-1115	Joshua Kimmich	1995-02-08	176	GER	56	53000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/460632.png
-1116	Joao Palhinha	1995-07-09	190	POR	23	57000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/524434.png
-1117	Jamal Musiala	2003-02-26	180	GER	76	145000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1156141.png
-1118	Gabriel Vidovic	2003-12-01	180	CRO	36	3700000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1276453.png
-1119	Aleksandar Pavlovic	2004-05-03	188	GER	4	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1473580.png
-1120	Harry Kane	1993-07-28	188	ENG	457	95000000	Striker	https://images.fotmob.com/image_resources/playerimages/194165.png
-1121	Serge Gnabry	1995-07-14	175	GER	148	42000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/385437.png
-1122	Kingsley Coman	1996-06-13	181	FRA	82	52000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/429265.png
-1123	Leroy Sané	1996-01-11	183	GER	133	71000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/530859.png
-1124	Michael Olise	2001-12-12	184	FRA	40	58000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1029063.png
-1125	Lukas Hradecky	1989-11-24	187	FIN	0	2700000	Keeper	https://images.fotmob.com/image_resources/playerimages/66757.png
-1126	Niklas Lomb	1993-07-28	188	GER	0	280000	Keeper	https://images.fotmob.com/image_resources/playerimages/358675.png
-1127	Matej Kovar	2000-05-17	196	CZE	0	7200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1077903.png
-1128	Alejandro Grimaldo	1995-09-20	171	ESP	50	47000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/288406.png
-1129	Jonathan Tah	1996-02-11	194	GER	18	32000000	Center Back	https://images.fotmob.com/image_resources/playerimages/469700.png
-1130	Nordi Mukiele	1997-11-01	185	FRA	15	11000000	Right Back	https://images.fotmob.com/image_resources/playerimages/602304.png
-1131	Mario Hermoso	1995-06-18	184	ESP	16	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/671203.png
-1132	Edmond Tapsoba	1999-02-02	190	BFA	24	46000000	Center Back	https://images.fotmob.com/image_resources/playerimages/789914.png
-1133	Jeremie Frimpong	2000-12-10	171	NED	33	53000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/966018.png
-1134	Piero Hincapié	2002-01-09	183	ECU	10	43000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1137667.png
-1135	Jeanuël Belocian	2005-02-17	186	FRA	0	12000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1329406.png
-1136	Granit Xhaka	1992-09-27	185	SUI	57	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/207236.png
-1137	Jonas Hofmann	1992-07-14	176	GER	91	11000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/331542.png
-1138	Robert Andrich	1994-09-22	185	GER	50	19000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/411851.png
-1139	Emiliano Buendia	1996-12-25	170	ARG	53	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/610184.png
-1140	Aleix Garcia	1997-06-28	173	ESP	19	27000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/642551.png
-1141	Exequiel Palacios	1998-10-05	177	ARG	26	48000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/693599.png
-1142	Martin Terrier	1997-03-04	184	FRA	90	22000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/770136.png
-1143	Nathan Tella	1999-07-05	173	NGA	32	24000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/877700.png
-1144	Amine Adli	2000-05-10	174	MAR	39	32000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1079557.png
-1145	Florian Wirtz	2003-05-03	175	GER	64	145000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1152455.png
-1146	Arthur	2003-03-17	174	BRA	0	5300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1353457.png
-1147	Patrik Schick	1996-01-24	186	CZE	157	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/540097.png
-1148	Victor Okoh Boniface	2000-12-23	191	NGA	70	43000000	Striker	https://images.fotmob.com/image_resources/playerimages/1035208.png
-1149	Ken Izekor	2007-05-24	177	GER	2	40000	forward	https://images.fotmob.com/image_resources/playerimages/1594755.png
-1150	Alejo Sarco	2006-01-31	179	ARG	1	700000	Striker	https://images.fotmob.com/image_resources/playerimages/1617224.png
-1151	Jens Grahl	1988-09-22	193	GER	0	220000	Keeper	https://images.fotmob.com/image_resources/playerimages/97746.png
-1152	Kevin Trapp	1990-07-08	189	GER	0	4200000	Keeper	https://images.fotmob.com/image_resources/playerimages/145550.png
-1153	Kaua	2003-04-11	196	BRA	0	2700000	Keeper	https://images.fotmob.com/image_resources/playerimages/1418816.png
-1154	Amil Siljevic	2007-01-19	188	GER	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1696773.png
-1155	Robin Koch	1996-07-17	187	GER	14	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/628201.png
-1156	Rasmus Kristensen	1997-07-11	176	DEN	35	12000000	Right Back	https://images.fotmob.com/image_resources/playerimages/722207.png
-1157	Tuta	1999-07-04	185	BRA	11	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/982158.png
-1158	Niels Nkounkou	2000-11-01	184	FRA	13	7700000	Left Back	https://images.fotmob.com/image_resources/playerimages/1104441.png
-1159	Arthur Theate	2000-05-25	186	BEL	15	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1173250.png
-1160	Nnamdi Collins	2004-01-10	191	GER	1	1100000	Center Back	https://images.fotmob.com/image_resources/playerimages/1176780.png
-1161	Aurèle Amenda	2003-07-31	194	SUI	1	9800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1257648.png
-1162	Nathaniel Brown	2003-06-16	180	GER	5	8300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1395447.png
-1163	Noah Fenyo	2006-01-30	182	HUN	1	50000	Center Back	https://images.fotmob.com/image_resources/playerimages/1421824.png
-1164	Timothy Chandler	1990-03-29	186	USA	27	520000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/158234.png
-1165	Mario Götze	1992-06-03	176	GER	131	5700000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/177714.png
-1166	Mahmoud Dahoud	1996-01-01	176	SYR	21	6200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/469701.png
-1167	Ellyes Skhiri	1995-05-10	185	TUN	42	12000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/574642.png
-1168	Eric Ebimbe	2000-11-21	177	CMR	21	10000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1040889.png
-1169	Ansgar Knauff	2002-01-10	180	GER	29	11000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1175708.png
-1170	Oscar Højlund	2005-01-04	187	DEN	2	730000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1336529.png
-1171	Hugo Larsson	2004-06-27	187	SWE	11	30000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1339269.png
-1172	Fares Chaibi	2002-11-28	183	ALG	20	20000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1345875.png
-1173	Can Uzun	2005-11-11	186	TUR	31	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1367924.png
-1174	Mehdi Loune	2004-05-14	169	GER	0	330000	midfielder	https://images.fotmob.com/image_resources/playerimages/1382018.png
-1175	Michy Batshuayi	1993-10-02	184	BEL	223	7000000	Striker	https://images.fotmob.com/image_resources/playerimages/248689.png
-1176	Hugo Ekitike	2002-06-20	189	FRA	51	57000000	Striker	https://images.fotmob.com/image_resources/playerimages/1197030.png
-1177	Igor Matanovic	2003-03-31	194	CRO	23	5200000	Striker	https://images.fotmob.com/image_resources/playerimages/1210893.png
-1178	Elye Wahi	2003-01-02	184	FRA	54	27000000	Striker	https://images.fotmob.com/image_resources/playerimages/1213430.png
-1179	Krisztian Lisztes	2005-05-06	183	HUN	21	3300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1364056.png
-1180	Jean Bahoya	2005-05-07	179	FRA	13	7700000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1393672.png
-1181	Péter Gulácsi	1990-05-06	190	HUN	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/151001.png
-1182	Leopold Zingerle	1994-04-10	188	GER	0	420000	Keeper	https://images.fotmob.com/image_resources/playerimages/450972.png
-1183	Maarten Vandevoordt	2002-02-26	189	BEL	0	12000000	Keeper	https://images.fotmob.com/image_resources/playerimages/972200.png
-1184	Willi Orban	1992-11-03	186	HUN	54	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/278856.png
-1185	Lukas Klostermann	1996-06-03	188	GER	17	8200000	Center Back	https://images.fotmob.com/image_resources/playerimages/526657.png
-1186	Benjamin Henrichs	1997-02-23	182	GER	11	22000000	Left Back	https://images.fotmob.com/image_resources/playerimages/681383.png
-1187	David Raum	1998-04-22	180	GER	15	22000000	Left Back	https://images.fotmob.com/image_resources/playerimages/806669.png
-1188	Lutsharel Geertruida	2000-07-18	180	NED	29	33000000	Right Back	https://images.fotmob.com/image_resources/playerimages/881640.png
-1189	El Chadaille Bitshiabu	2005-05-16	196	FRA	0	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1173788.png
-1190	Castello Lukeba	2002-12-17	184	FRA	5	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1253852.png
-1191	Kosta Nedeljkovic	2005-12-16	184	SRB	2	8400000	Right Back	https://images.fotmob.com/image_resources/playerimages/1513910.png
-1192	Kevin Kampl	1990-10-09	178	SVN	57	3800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/185175.png
-1193	Xaver Schlager	1997-09-28	174	AUT	31	30000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/620027.png
-1194	Amadou Haidara	1998-01-31	175	MLI	33	21000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/688830.png
-1195	Christoph Baumgartner	1999-08-01	178	AUT	71	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/747718.png
-1196	Ridle Baku	1998-04-08	176	GER	31	7200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/883087.png
-1197	Nicolas Seiwald	2001-05-04	179	AUT	11	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1024672.png
-1198	Xavi Simons	2003-04-21	179	NED	51	83000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1173787.png
-1199	Antonio Nusa	2005-04-17	180	NOR	23	16000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1248482.png
-1200	Arthur Vermeeren	2005-02-07	176	BEL	4	20000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1387389.png
-1201	Forzan Assan Ouedraogo	2006-05-09	192	GER	4	11000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1486541.png
-1202	Viggo Gebel	2007-11-22	175	GER	0	30000	midfielder	https://images.fotmob.com/image_resources/playerimages/1667986.png
-1203	Yussuf Poulsen	1994-06-15	193	DEN	129	6300000	Striker	https://images.fotmob.com/image_resources/playerimages/266527.png
-1204	Ikoma Lois Openda	2000-02-16	174	BEL	129	62000000	Striker	https://images.fotmob.com/image_resources/playerimages/747767.png
-1205	Benjamin Sesko	2003-05-31	195	SVN	107	63000000	Striker	https://images.fotmob.com/image_resources/playerimages/1073977.png
-1206	Tidiam Gomis	2006-08-08	183	FRA	16	3300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1482733.png
-1207	Daniel Batz	1991-01-12	190	GER	0	360000	Keeper	https://images.fotmob.com/image_resources/playerimages/212873.png
-1208	Robin Zentner	1994-10-28	193	GER	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/556505.png
-1209	Lasse Riess	2001-07-27	191	GER	0	230000	Keeper	https://images.fotmob.com/image_resources/playerimages/1286656.png
-1210	Stefan Bell	1991-08-24	194	GER	20	830000	Center Back	https://images.fotmob.com/image_resources/playerimages/193901.png
-1211	Danny da Costa	1993-07-13	185	GER	10	1400000	Center Back	https://images.fotmob.com/image_resources/playerimages/240537.png
-1212	Silvan Widmer	1993-03-05	182	SUI	39	2800000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/275034.png
-1213	Dominik Kohr	1994-01-31	183	GER	20	3600000	Center Back	https://images.fotmob.com/image_resources/playerimages/303905.png
-1214	Andreas Hanche-Olsen	1997-01-17	185	NOR	13	9100000	Center Back	https://images.fotmob.com/image_resources/playerimages/630286.png
-1215	Maxim Leitsch	1998-05-18	188	GER	3	1700000	Center Back	https://images.fotmob.com/image_resources/playerimages/772005.png
-1216	Moritz Jenz	1999-04-30	190	GER	4	7700000	Center Back	https://images.fotmob.com/image_resources/playerimages/894802.png
-1217	Philipp Mwene	1994-01-29	168	AUT	10	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/423812.png
-1218	Jae-Sung Lee	1992-08-10	180	KOR	91	2600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/523749.png
-1219	Nadiem Amiri	1996-10-27	180	GER	46	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/614449.png
-1220	Anthony Caci	1997-07-01	184	FRA	15	7100000	Center Back	https://images.fotmob.com/image_resources/playerimages/771401.png
-1221	Lennard Maloney	1999-10-08	187	USA	4	5100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/921197.png
-1222	Hyun-Seok Hong	1999-06-16	177	KOR	24	9200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/925345.png
-1223	Kaishu Sano	2000-12-30	176	JPN	9	1800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1033111.png
-1224	Paul Nebel	2002-10-10	169	GER	24	3800000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1175939.png
-1225	David Mamutovic	2000-12-05	189	GER	18	240000	midfielder	https://images.fotmob.com/image_resources/playerimages/1188698.png
-1226	Nikolas Veratschnig	2003-01-24	174	AUT	11	1100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1336754.png
-1227	Arnaud Nordin	1998-06-17	170	FRA	55	7500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/770340.png
-1228	Jonathan Burkardt	2000-07-11	181	GER	54	38000000	Striker	https://images.fotmob.com/image_resources/playerimages/947901.png
-1229	Armindo Sieb	2003-02-17	180	GER	34	4200000	Striker	https://images.fotmob.com/image_resources/playerimages/1191741.png
-1230	Nelson Weiper	2005-03-17	192	GER	11	5300000	Striker	https://images.fotmob.com/image_resources/playerimages/1367614.png
-1231	Jannik Huth	1994-04-15	185	GER	0	430000	Keeper	https://images.fotmob.com/image_resources/playerimages/556503.png
-1232	Florian Müller	1997-11-13	192	GER	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/737365.png
-1233	Noah Atubolu	2002-05-25	190	GER	0	11000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1281100.png
-1234	Manuel Gulde	1991-02-12	184	GER	13	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/178800.png
-1235	Matthias Ginter	1994-01-19	189	GER	34	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/303912.png
-1236	Lukas Kübler	1992-08-30	183	GER	14	2200000	Right Back	https://images.fotmob.com/image_resources/playerimages/307209.png
-1237	Christian Günter	1993-02-28	185	GER	14	5300000	Left Back	https://images.fotmob.com/image_resources/playerimages/355358.png
-1238	Philipp Lienhart	1996-07-11	185	AUT	21	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/643724.png
-1239	Kilian Sildillia	2002-05-16	170	FRA	12	16000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1124533.png
-1240	Max Rosenfelder	2003-02-10	186	GER	4	2700000	Center Back	https://images.fotmob.com/image_resources/playerimages/1281107.png
-1241	Jordy Makengo	2001-08-03	191	FRA	0	3700000	Left Back	https://images.fotmob.com/image_resources/playerimages/1281108.png
-1242	Nicolas Höfler	1990-03-09	181	GER	22	2300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/212865.png
-1243	Maximilian Eggestein	1996-12-08	181	GER	29	11000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/602523.png
-1244	Daniel-Kofi Kyereh	1996-03-08	179	GHA	65	3600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/620577.png
-1245	Florent Muslija	1998-07-06	172	KVX	40	2700000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/848666.png
-1246	Fabian Rüdlin	1997-01-13	176	GER	10	400000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/936644.png
-1247	Patrick Osterhage	2000-02-01	184	GER	4	7300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1075815.png
-1248	Eren Dinkci	2001-12-13	188	TUR	21	11000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1146376.png
-1249	Merlin Röhl	2002-07-05	192	GER	9	14000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1210384.png
-1250	Johan Manzambi	2005-10-14	182	GER	5	270000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1520063.png
-1251	Michael Gregoritsch	1994-04-18	190	AUT	131	8300000	Striker	https://images.fotmob.com/image_resources/playerimages/198316.png
-1252	Vincenzo Grifo	1993-04-07	180	ITA	116	8800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/400625.png
-1253	Maximilian Philipp	1994-03-01	184	GER	60	2100000	Right Winger	https://images.fotmob.com/image_resources/playerimages/532738.png
-1254	Lucas Höler	1994-07-10	184	GER	85	4200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/556524.png
-1255	Ritsu Doan	1998-06-16	172	JPN	77	20000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/629805.png
-1256	Jan-Niklas Beste	1999-01-04	174	GER	34	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/864157.png
-1257	Chukwubuike Adamu	2001-06-06	183	AUT	72	4300000	Striker	https://images.fotmob.com/image_resources/playerimages/882163.png
-1258	Tobias Sippel	1988-03-22	183	GER	0	320000	Keeper	https://images.fotmob.com/image_resources/playerimages/37678.png
-1259	Jonas Omlin	1994-01-10	189	SUI	0	6300000	Keeper	https://images.fotmob.com/image_resources/playerimages/557342.png
-1260	Moritz Nicolas	1997-10-21	193	GER	0	2700000	Keeper	https://images.fotmob.com/image_resources/playerimages/784146.png
-1261	Stefan Lainer	1992-08-27	176	AUT	29	2600000	Right Back	https://images.fotmob.com/image_resources/playerimages/195206.png
-1262	Nico Elvedi	1996-09-30	187	SUI	22	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/517346.png
-1263	Marvin Friedrich	1995-12-13	190	GER	14	3600000	Center Back	https://images.fotmob.com/image_resources/playerimages/530858.png
-1264	Ko Itakura	1997-01-27	185	JPN	19	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/620917.png
-1265	Joseph Scally	2002-12-31	178	USA	6	11000000	Right Back	https://images.fotmob.com/image_resources/playerimages/959696.png
-1266	Luca Netz	2003-05-15	180	GER	10	12000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1155130.png
-1267	Fabio Chiarodia	2005-06-05	186	ITA	0	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1276331.png
-1268	Lukas Ullrich	2004-03-16	177	GER	8	3300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1398483.png
-1269	Simon Walde	2005-01-04	186	GER	1	490000	defender	https://images.fotmob.com/image_resources/playerimages/1430152.png
-1270	Kevin Stöger	1993-08-27	175	AUT	41	5300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/276739.png
-1271	Alassane Plea	1993-03-10	180	FRA	138	7300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/294859.png
-1272	Julian Weigl	1995-09-08	186	GER	12	6200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/521421.png
-1273	Florian Neuhaus	1997-03-16	183	GER	37	3600000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/764507.png
-1274	Philipp Sander	1998-02-21	185	GER	13	3100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/951918.png
-1275	Rocco Reitz	2002-05-29	175	GER	12	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1174726.png
-1276	Yvandro Borges Sanches	2004-05-24	175	LUX	5	1100000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1281971.png
-1277	Charles Herrmann	2006-01-21	180	GER	0	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1486535.png
-1278	Niklas Swider	2007-01-05	188	GER	0	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1700302.png
-1279	Tim Kleindienst	1995-08-31	194	GER	123	6400000	Striker	https://images.fotmob.com/image_resources/playerimages/442728.png
-1280	Franck Honorat	1996-08-11	180	FRA	52	14000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/501543.png
-1281	Robin Hack	1998-08-27	176	GER	51	8200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/884919.png
-1282	Tomas Cvancara	2000-08-13	190	CZE	56	8200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/928696.png
-1283	Nathan N'Goumou	2000-03-14	182	CMR	29	5100000	Right Winger	https://images.fotmob.com/image_resources/playerimages/979759.png
-1284	Shio Fukuda	2004-04-08	178	JPN	12	280000	forward	https://images.fotmob.com/image_resources/playerimages/1477956.png
-1285	Noah Pesch	2005-05-18	183	CRO	19	350000	forward	https://images.fotmob.com/image_resources/playerimages/1664686.png
-1286	Yannick Michaelis	2006-08-01	188	GER	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1694469.png
-1287	Alexander Meyer	1991-04-13	196	GER	0	830000	Keeper	https://images.fotmob.com/image_resources/playerimages/743381.png
-1288	Gregor Kobel	1997-12-06	193	SUI	0	42000000	Keeper	https://images.fotmob.com/image_resources/playerimages/764018.png
-1289	Emre Can	1994-01-12	184	GER	52	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/307021.png
-1290	Niklas Süle	1995-09-03	195	GER	21	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/447084.png
-1291	Ramy Bensebaini	1995-04-16	186	ALG	43	7200000	Left Back	https://images.fotmob.com/image_resources/playerimages/559065.png
-1292	Julian Ryerson	1997-11-17	183	NOR	18	22000000	Right Back	https://images.fotmob.com/image_resources/playerimages/659272.png
-1293	Waldemar Anton	1996-07-20	189	GER	12	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/664970.png
-1294	Nico Schlotterbeck	1999-12-01	191	GER	16	42000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1002058.png
-1295	Yan Couto	2002-06-03	168	BRA	6	26000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1109171.png
-1296	Daniel Svensson	2002-02-12	183	SWE	10	5800000	Left Back	https://images.fotmob.com/image_resources/playerimages/1209228.png
-1297	Almugera Kabar	2006-02-06	186	GER	3	1100000	Left Back	https://images.fotmob.com/image_resources/playerimages/1479919.png
-1298	Filippo Mane	2005-03-08	188	ITA	0	410000	Center Back	https://images.fotmob.com/image_resources/playerimages/1663094.png
-1299	Pascal Gross	1991-06-15	181	GER	60	8300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/167008.png
-1300	Marcel Sabitzer	1994-03-17	177	AUT	152	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/215151.png
-1301	Julian Brandt	1996-05-02	183	GER	98	42000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/516846.png
-1302	Salih Özcan	1998-01-11	180	TUR	15	11000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/738064.png
-1303	Felix Nmecha	2000-10-10	190	GER	10	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/966019.png
-1304	Giovanni Reyna	2002-11-13	183	USA	36	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1071179.png
-1305	Carney Chukwuemeka	2003-10-20	182	ENG	10	16000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1089685.png
-1306	Kjell Wätjen	2006-02-16	183	GER	7	2200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1482728.png
-1307	Serhou Guirassy	1996-03-12	187	GUI	167	43000000	Striker	https://images.fotmob.com/image_resources/playerimages/448540.png
-1308	Karim Adeyemi	2002-01-18	176	GER	80	35000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/959594.png
-1309	Maximilian Beier	2002-10-17	183	GER	56	33000000	Striker	https://images.fotmob.com/image_resources/playerimages/1047667.png
-1310	Jamie Gittens	2004-08-08	175	ENG	19	52000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1113692.png
-1311	Julian Hettwer	2003-01-15	184	GER	26	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1206523.png
-1312	Cole Campbell	2006-02-20	175	USA	7	1700000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1288195.png
-1313	Julien Duranville	2006-05-05	170	BEL	3	8800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1368304.png
-1314	Markus Kolke	1990-08-18	187	GER	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/276769.png
-1315	Michael Zetterer	1995-07-12	187	GER	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/432435.png
-1316	Mio Backhaus	2004-04-16	194	GER	0	2200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1352996.png
-1317	Anthony Jung	1991-11-03	184	GER	18	1200000	Center Back	https://images.fotmob.com/image_resources/playerimages/343766.png
-1318	Niklas Stark	1995-04-14	188	GER	18	5700000	Center Back	https://images.fotmob.com/image_resources/playerimages/425962.png
-1319	Milos Veljkovic	1995-09-26	188	SRB	9	4400000	Center Back	https://images.fotmob.com/image_resources/playerimages/515333.png
-1320	Amos Pieper	1998-01-17	192	GER	4	4300000	Center Back	https://images.fotmob.com/image_resources/playerimages/765998.png
-1321	Marco Friedl	1998-03-16	187	AUT	11	9500000	Center Back	https://images.fotmob.com/image_resources/playerimages/767789.png
-1322	Derrick Köhn	1999-02-04	180	GER	16	6300000	Left Back	https://images.fotmob.com/image_resources/playerimages/860260.png
-1323	Issa Kaboré	2001-05-12	180	BFA	2	6300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1099974.png
-1324	Julian Malatini	2001-05-31	191	ARG	3	2800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1201408.png
-1325	Karim Coulibaly	2007-05-23	175	GER	0	30000	defender	https://images.fotmob.com/image_resources/playerimages/1643851.png
-1326	Mick Schmetgens	2007-09-09	175	GER	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1714103.png
-1327	Leonardo Bittencourt	1993-12-19	171	GER	46	2700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/260470.png
-1328	Mitchell Weiser	1994-04-21	176	GER	36	6300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/298823.png
-1329	Jens Stage	1996-11-08	185	DEN	45	7800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/528811.png
-1330	Romano Schmid	2000-01-27	167	AUT	48	15000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/749488.png
-1331	Senne Lynen	1999-02-19	185	BEL	8	7300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/919742.png
-1332	Felix Agu	1999-09-27	180	GER	7	4200000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/937368.png
-1333	Skelly Alvero	2002-05-04	202	FRA	5	4300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1393480.png
-1334	Leon Opitz	2005-04-11	183	GER	14	620000	midfielder	https://images.fotmob.com/image_resources/playerimages/1452488.png
-1335	Patrice Covic	2007-06-25	175	CRO	3	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1646943.png
-1336	Marvin Ducksch	1994-03-07	186	GER	157	7300000	Striker	https://images.fotmob.com/image_resources/playerimages/343757.png
-1337	André Silva	1995-11-06	186	POR	185	5100000	Striker	https://images.fotmob.com/image_resources/playerimages/388523.png
-1338	Oliver Burke	1997-04-07	188	SCO	34	2200000	Striker	https://images.fotmob.com/image_resources/playerimages/609504.png
-1339	Marco Grüll	1998-07-06	182	AUT	135	4100000	Striker	https://images.fotmob.com/image_resources/playerimages/1024292.png
-1340	Justin Njinmah	2000-11-15	182	GER	45	9300000	Striker	https://images.fotmob.com/image_resources/playerimages/1137364.png
-1341	Abdenego Nankishi	2002-07-06	178	GER	9	460000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1198557.png
-1342	Keke Topp	2004-03-25	192	GER	15	3300000	Striker	https://images.fotmob.com/image_resources/playerimages/1319717.png
-1343	Finn Dahmen	1998-03-27	188	GER	1	5300000	Keeper	https://images.fotmob.com/image_resources/playerimages/926445.png
-1344	Daniel Klein	2001-03-13	192	GER	0	180000	Keeper	https://images.fotmob.com/image_resources/playerimages/1185896.png
-1345	Nediljko Labrovic	1999-10-10	194	CRO	0	4800000	Keeper	https://images.fotmob.com/image_resources/playerimages/1284464.png
-1346	Jeffrey Gouweleeuw	1991-07-10	187	NED	22	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/245315.png
-1347	Reece Oxford	1998-12-16	193	ENG	4	1700000	Center Back	https://images.fotmob.com/image_resources/playerimages/575789.png
-1348	Mads Valentin Pedersen	1996-09-01	173	DEN	7	2600000	Right Back	https://images.fotmob.com/image_resources/playerimages/657217.png
-1349	Cedric Zesiger	1998-06-24	191	SUI	8	4200000	Center Back	https://images.fotmob.com/image_resources/playerimages/658240.png
-1350	Keven Schlotterbeck	1997-04-28	189	GER	16	6300000	Center Back	https://images.fotmob.com/image_resources/playerimages/900523.png
-1351	Chrislain Matsima	2002-05-15	190	FRA	3	7300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1178512.png
-1352	Noahkai Banks	2006-12-01	193	USA	2	170000	Center Back	https://images.fotmob.com/image_resources/playerimages/1641063.png
-1353	Felix Meiser	2007-01-16	189	GER	0	30000	defender	https://images.fotmob.com/image_resources/playerimages/1717058.png
-1354	Marius Wolf	1995-05-27	187	GER	25	3500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/556029.png
-1355	Kristijan Jakic	1997-05-14	181	CRO	13	6600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/643448.png
-1356	Dimitrios Giannoulis	1995-10-17	175	GRE	6	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/670009.png
-1357	Alexis Claude	1998-06-06	177	FRA	56	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/689065.png
-1358	Robert Gumny	1998-06-04	177	POL	8	2200000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/731338.png
-1359	Fredrik Jensen	1997-09-09	183	FIN	29	3600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/774625.png
-1360	Arne Maier	1999-01-08	181	GER	16	5200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/822788.png
-1361	Elvis Rexhbecaj	1997-11-01	182	KVX	27	3700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/839038.png
-1362	Frank Onyeka	1998-01-01	183	NGA	19	9500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/856685.png
-1363	Henri Koudossou	1999-09-03	180	GER	8	850000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1195744.png
-1364	Daniel Hausmann	2003-02-12	175	GER	11	150000	midfielder	https://images.fotmob.com/image_resources/playerimages/1229071.png
-1365	Yusuf Kabadayi	2004-02-02	186	GER	20	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/1281558.png
-1366	Mert Kömür	2005-07-17	183	TUR	11	2200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1453218.png
-1367	Mahmut Kücüksahin	2004-04-07	175	TUR	0	120000	midfielder	https://images.fotmob.com/image_resources/playerimages/1645635.png
-1368	Steve Mounie	1994-09-29	190	BEN	101	6200000	Striker	https://images.fotmob.com/image_resources/playerimages/478527.png
-1369	Mergim Berisha	1998-05-11	186	GER	82	7200000	Striker	https://images.fotmob.com/image_resources/playerimages/597737.png
-1370	Phillip Tietz	1997-07-09	186	GER	94	4700000	Striker	https://images.fotmob.com/image_resources/playerimages/686315.png
-1371	Samuel Essende	1998-01-23	192	COD	57	3700000	Striker	https://images.fotmob.com/image_resources/playerimages/958232.png
-1372	Fabian Bredlow	1995-03-02	191	GER	0	1100000	Keeper	https://images.fotmob.com/image_resources/playerimages/522236.png
-1373	Alexander Nübel	1996-09-30	193	GER	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/554534.png
-1374	Stefan Drljaca	1999-04-20	192	GER	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/1175706.png
-1375	Pascal Stenzel	1996-03-20	183	GER	4	2800000	Right Back	https://images.fotmob.com/image_resources/playerimages/513503.png
-1376	Maximilian Mittelstaedt	1997-03-18	180	GER	12	20000000	Left Back	https://images.fotmob.com/image_resources/playerimages/614384.png
-1377	Yannik Keitel	2000-02-15	180	GER	6	5300000	Center Back	https://images.fotmob.com/image_resources/playerimages/844431.png
-1378	Dan-Axel Zagadou	1999-06-03	196	FRA	8	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/852347.png
-1379	Jeff Chabot	1998-02-12	195	GER	8	9300000	Center Back	https://images.fotmob.com/image_resources/playerimages/867080.png
-1380	Josha Vagnoman	2000-12-11	190	GER	16	11000000	Right Back	https://images.fotmob.com/image_resources/playerimages/928454.png
-1381	Leonidas Stergiou	2002-03-03	180	SUI	4	5400000	Right Back	https://images.fotmob.com/image_resources/playerimages/1019947.png
-1382	Ramon Hendriks	2001-07-18	189	NED	0	830000	Center Back	https://images.fotmob.com/image_resources/playerimages/1125187.png
-1383	Luca Jaquez	2003-06-02	187	SUI	4	4700000	Center Back	https://images.fotmob.com/image_resources/playerimages/1270002.png
-1384	Ameen Al Dakhil	2002-03-06	187	BEL	2	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1279764.png
-1385	Finn Jeltsch	2006-07-17	188	GER	2	5200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1487877.png
-1386	Jacob Bruun Larsen	1998-09-19	183	DEN	31	6200000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/655575.png
-1387	Atakan Karazor	1996-10-13	190	TUR	8	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/684983.png
-1388	Enzo Millot	2002-07-17	175	FRA	22	33000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1050859.png
-1389	Angelo Stiller	2001-04-04	183	GER	12	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1071186.png
-1390	Jamie Leweling	2001-02-26	184	GER	21	14000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1074968.png
-1391	Leonhard Münst	2002-01-22	181	GER	11	130000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1250794.png
-1392	Luca Raimund	2005-04-09	188	GER	1	530000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1552927.png
-1393	Deniz Undav	1996-07-19	179	GER	149	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/661519.png
-1394	Ermedin Demirovic	1998-03-25	184	BIH	81	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/840241.png
-1395	Chris Führich	1998-01-09	178	GER	49	30000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/892679.png
-1396	El Bilal Touré	2001-10-03	185	MLI	32	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/1054114.png
-1397	Nick Woltemade	2002-02-14	198	GER	29	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1106563.png
-1398	Wahid Faghir	2003-07-29	190	DEN	39	2200000	Striker	https://images.fotmob.com/image_resources/playerimages/1136392.png
-1399	Fabian Rieder	2002-02-16	181	SUI	28	7200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1161211.png
-1400	Justin Diehl	2004-11-27	174	GER	14	2700000	Striker	https://images.fotmob.com/image_resources/playerimages/1434478.png
-1401	Pavao Pervan	1987-11-13	192	AUT	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/118308.png
-1402	Marius Müller	1993-07-12	192	GER	0	1200000	Keeper	https://images.fotmob.com/image_resources/playerimages/308237.png
-1403	Niklas Klinger	1995-10-13	186	GER	0	120000	keeper	https://images.fotmob.com/image_resources/playerimages/726331.png
-1404	Kamil Grabara	1999-01-08	190	POL	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/760722.png
-1405	Denis Vavro	1996-04-10	190	SVK	29	5100000	Center Back	https://images.fotmob.com/image_resources/playerimages/442602.png
-1406	Joakim Mæhle	1997-05-20	186	DEN	31	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/759097.png
-1407	Mads Roerslev	1999-06-24	180	DEN	3	13000000	Right Back	https://images.fotmob.com/image_resources/playerimages/803343.png
-1408	Rogério	1998-01-13	178	BRA	3	5200000	Left Back	https://images.fotmob.com/image_resources/playerimages/882578.png
-1409	Sebastiaan Bornauw	1999-03-22	191	BEL	14	7200000	Center Back	https://images.fotmob.com/image_resources/playerimages/922892.png
-1410	Kilian Fischer	2000-10-12	182	GER	1	1600000	Right Back	https://images.fotmob.com/image_resources/playerimages/1187389.png
-1411	Konstantinos Koulierakis	2003-11-28	187	GRE	9	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1337884.png
-1412	David Odogu	2006-06-03	190	GER	0	40000	Center Back	https://images.fotmob.com/image_resources/playerimages/1469996.png
-1413	Mathys Angely	2007-04-21	175	FRA	1	60000	Center Back	https://images.fotmob.com/image_resources/playerimages/1635701.png
-1414	Maximilian Arnold	1994-05-27	183	GER	51	7300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/298915.png
-1415	Yannick Gerhardt	1994-03-13	184	GER	29	4300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/450976.png
-1416	Mattias Svanberg	1999-01-05	178	SWE	29	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/647900.png
-1417	Lovro Majer	1998-01-17	179	CRO	66	23000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/762721.png
-1418	Jakub Kaminski	2002-06-05	179	POL	27	6100000	Left Back	https://images.fotmob.com/image_resources/playerimages/1067260.png
-1419	Aster Vranckx	2002-10-04	183	BEL	7	14000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1067754.png
-1420	Patrick Wimmer	2001-05-30	182	AUT	24	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1073498.png
-1421	Bence Dardai	2006-01-24	185	HUN	2	2100000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1482729.png
-1422	Bennit Bröger	2006-07-01	181	GER	0	50000	midfielder	https://images.fotmob.com/image_resources/playerimages/1645636.png
-1423	Kevin Behrens	1991-02-03	184	GER	126	1600000	Striker	https://images.fotmob.com/image_resources/playerimages/614923.png
-1424	Lukas Nmecha	1998-12-14	185	GER	59	5100000	Striker	https://images.fotmob.com/image_resources/playerimages/861197.png
-1425	Andreas Skov Olsen	1999-12-29	180	DEN	95	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/861932.png
-1426	Jonas Wind	1999-02-07	186	DEN	92	23000000	Striker	https://images.fotmob.com/image_resources/playerimages/889785.png
-1427	Bartosz Bialek	2001-11-11	191	POL	25	1100000	Striker	https://images.fotmob.com/image_resources/playerimages/1110703.png
-1428	Mohamed Amoura	2000-05-09	168	ALG	83	35000000	Striker	https://images.fotmob.com/image_resources/playerimages/1134206.png
-1429	Kevin Paredes	2003-05-07	168	USA	13	7600000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1136099.png
-1430	Tiago Tomás	2002-06-16	180	POR	30	6300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1164506.png
-1431	Frederik Rønnow	1992-08-04	188	DEN	0	4600000	Keeper	https://images.fotmob.com/image_resources/playerimages/186557.png
-1432	Alexander Schwolow	1992-06-02	190	GER	0	710000	Keeper	https://images.fotmob.com/image_resources/playerimages/248437.png
-1433	Carl Klaus	1994-01-16	189	GER	0	370000	Keeper	https://images.fotmob.com/image_resources/playerimages/451628.png
-1434	Yannic Stein	2004-09-17	190	GER	0	210000	Keeper	https://images.fotmob.com/image_resources/playerimages/1301106.png
-1435	Christopher Trimmel	1987-02-24	189	AUT	31	620000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/166733.png
-1436	Kevin Vogt	1991-09-23	194	GER	7	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/167589.png
-1437	Jérome Roussillon	1993-01-06	181	GLP	17	2700000	Left Back	https://images.fotmob.com/image_resources/playerimages/244558.png
-1438	Robert Skov	1996-05-20	183	DEN	88	5100000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/447959.png
-1439	Josip Juranovic	1995-08-16	173	CRO	15	7800000	Right Back	https://images.fotmob.com/image_resources/playerimages/622373.png
-1440	Danilho Doekhi	1998-06-30	190	NED	14	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/724196.png
-1441	Diogo Leite	1999-01-23	190	POR	7	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/824635.png
-1442	Leopold Querfeld	2003-12-20	190	AUT	9	5100000	Center Back	https://images.fotmob.com/image_resources/playerimages/1199947.png
-1443	Oluwaseun Ogbemudia	2006-07-18	185	GER	0	70000	defender	https://images.fotmob.com/image_resources/playerimages/1585605.png
-1444	Rani Khedira	1994-01-27	188	GER	12	5100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/304348.png
-1445	Janik Haberer	1994-04-02	187	GER	37	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/304354.png
-1446	Lucas Tousart	1997-04-29	185	FRA	17	7200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/612277.png
-1447	Lászlo Bénes	1997-09-09	181	SVK	37	5300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/629112.png
-1448	András Schäfer	1999-04-13	179	HUN	16	5300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/836726.png
-1449	Woo-Yeong Jeong	1999-09-20	179	KOR	43	4100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/949673.png
-1450	Tom Rothe	2004-10-29	188	GER	7	8100000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1282582.png
-1451	Aljoscha Kemlein	2004-08-02	185	GER	1	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1403332.png
-1452	Kevin Volland	1992-07-30	179	GER	164	4300000	Striker	https://images.fotmob.com/image_resources/playerimages/212893.png
-1453	Ivan Prtajin	1996-05-14	189	CRO	73	1900000	Striker	https://images.fotmob.com/image_resources/playerimages/645697.png
-1454	Tim Skarke	1996-09-07	179	GER	26	3300000	Striker	https://images.fotmob.com/image_resources/playerimages/658440.png
-1455	Andrej Ilic	2000-04-03	189	SRB	68	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1047670.png
-1456	Benedict Hollerbach	2001-05-17	181	GER	34	7800000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1185568.png
-1457	Marin Ljubicic	2002-02-28	183	CRO	53	4200000	Striker	https://images.fotmob.com/image_resources/playerimages/1242198.png
-1458	David Preu	2004-10-26	172	GER	1	40000	forward	https://images.fotmob.com/image_resources/playerimages/1504969.png
-1459	Oliver Baumann	1990-06-02	186	GER	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/178778.png
-1460	Jakob Busk	1993-09-12	189	DEN	0	270000	Keeper	https://images.fotmob.com/image_resources/playerimages/338405.png
-1461	Luca Philipp	2000-11-28	192	GER	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/1175933.png
-1462	Lukas Petersson	2004-02-09	195	ISL	0	170000	Keeper	https://images.fotmob.com/image_resources/playerimages/1567973.png
-1463	Kevin Akpoguma	1995-04-19	190	NGA	10	3200000	Center Back	https://images.fotmob.com/image_resources/playerimages/353519.png
-1464	Christopher Lenz	1994-09-22	180	GER	11	1700000	Left Back	https://images.fotmob.com/image_resources/playerimages/450974.png
-1465	Leo Østigard	1999-11-28	182	NOR	14	7100000	Center Back	https://images.fotmob.com/image_resources/playerimages/740944.png
-1466	Ozan Kabak	2000-03-25	185	TUR	18	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/845990.png
-1467	Stanley N'Soki	1999-04-09	178	FRA	1	2700000	Center Back	https://images.fotmob.com/image_resources/playerimages/907495.png
-1468	Alexander Prass	2001-05-26	180	AUT	26	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1027194.png
-1469	Valentin Gendrey	2000-06-21	179	FRA	5	7300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1077653.png
-1470	Robin Hranac	2000-01-29	190	CZE	6	5300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1225995.png
-1471	David Jurasek	2000-08-07	183	CZE	10	8200000	Left Back	https://images.fotmob.com/image_resources/playerimages/1247323.png
-1472	Arthur Chaves	2001-01-29	188	BRA	6	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1355636.png
-1473	Andrej Kramaric	1991-06-19	177	CRO	272	5500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/173461.png
-1474	Pavel Kaderabek	1992-04-25	182	CZE	38	3200000	Right Back	https://images.fotmob.com/image_resources/playerimages/212156.png
-1475	Grischa Prömel	1995-01-09	182	GER	35	7300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/625175.png
-1476	Diadie Samassékou	1996-01-11	175	MLI	11	2100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/643646.png
-1477	Dennis Geiger	1998-06-10	172	GER	12	3100000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/784495.png
-1478	Anton Stach	1998-11-15	194	GER	17	17000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/881735.png
-1479	Finn Becker	2000-06-08	177	GER	5	2700000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1039779.png
-1480	Tom Bischof	2005-06-28	176	GER	20	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1286183.png
-1481	Umut Tohumcu	2004-08-11	175	GER	9	7300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1366006.png
-1482	David Mokwa	2004-05-03	181	FRA	24	270000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1459758.png
-1483	Haris Tabakovic	1994-06-20	185	BIH	133	2700000	Striker	https://images.fotmob.com/image_resources/playerimages/388903.png
-1484	Ihlas Bebou	1994-04-23	183	TOG	65	3800000	Striker	https://images.fotmob.com/image_resources/playerimages/458630.png
-1485	Marius Bülter	1993-03-29	188	GER	81	2800000	Striker	https://images.fotmob.com/image_resources/playerimages/626890.png
-1486	Adam Hlozek	2002-07-25	185	CZE	72	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/969870.png
-1487	Erencan Yardimci	2002-02-04	188	TUR	23	3100000	Striker	https://images.fotmob.com/image_resources/playerimages/1081707.png
-1488	Gift Orban	2002-07-17	178	NGA	59	11000000	Striker	https://images.fotmob.com/image_resources/playerimages/1368557.png
-1489	Max Moerstedt	2006-01-15	194	GER	14	990000	Striker	https://images.fotmob.com/image_resources/playerimages/1486537.png
-1490	Bazoumana Touré	2006-03-02	175	CIV	8	9200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1624586.png
-1491	Sascha Burchert	1989-10-30	186	GER	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/36181.png
-1492	Nikola Vasilj	1995-12-02	194	BIH	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/466867.png
-1493	Eric Oelschlägel	1995-09-20	193	GER	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/658804.png
-1494	Ben Alexander Voll	2000-12-09	195	GER	0	530000	Keeper	https://images.fotmob.com/image_resources/playerimages/1094045.png
-1495	Sören Ahlers	1997-09-09	194	GER	0	70000	keeper	https://images.fotmob.com/image_resources/playerimages/1213710.png
-1496	Adam Dzwigala	1995-09-25	185	POL	13	620000	Center Back	https://images.fotmob.com/image_resources/playerimages/361712.png
-1497	Hauke Wahl	1994-04-15	185	GER	15	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/458976.png
-1498	Karol Mets	1993-05-16	191	EST	16	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/462863.png
-1499	Eric Smith	1997-01-08	190	SWE	8	4200000	Center Back	https://images.fotmob.com/image_resources/playerimages/531327.png
-1500	Siebe van der Heyden	1998-05-30	185	BEL	5	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/768432.png
-1501	David Nemeth	2001-03-18	191	AUT	4	830000	Center Back	https://images.fotmob.com/image_resources/playerimages/1002668.png
-1502	Fin Stevens	2003-04-10	179	WAL	2	480000	Right Back	https://images.fotmob.com/image_resources/playerimages/1130788.png
-1503	Emil Staugaard	2001-09-20	192	DEN	4	150000	Left Back	https://images.fotmob.com/image_resources/playerimages/1132527.png
-1504	Luca Günther	2001-11-14	175	GER	8	140000	defender	https://images.fotmob.com/image_resources/playerimages/1340066.png
-1505	Julien Yanda	2007-08-28	175	GER	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1696012.png
-1506	Jackson Irvine	1993-03-07	180	AUS	58	2400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/369742.png
-1507	Manolis Saliakas	1996-09-12	175	GRE	20	2600000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/530197.png
-1508	Lars Ritzka	1998-05-07	185	GER	10	950000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/825806.png
-1509	James Sands	2000-07-06	186	USA	3	3200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/880095.png
-1510	Conor Metcalfe	1999-11-05	178	AUS	18	2600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/885870.png
-1511	Erik Ahlstrand	2001-10-14	182	SWE	9	720000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1005370.png
-1512	Carlo Boukhalfa	1999-05-03	186	GER	15	420000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1093255.png
-1513	Philipp Treu	2000-12-03	173	GER	1	2200000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1281090.png
-1514	Robert Wagner	2003-07-14	181	GER	8	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1281111.png
-1515	Marwin Schmitz	2007-01-07	175	GER	0	220000	midfielder	https://images.fotmob.com/image_resources/playerimages/1663983.png
-1516	Andreas Albers	1990-03-23	192	DEN	132	350000	Left Winger	https://images.fotmob.com/image_resources/playerimages/179877.png
-1517	Simon Zoller	1991-06-26	179	GER	101	370000	Striker	https://images.fotmob.com/image_resources/playerimages/238438.png
-1518	Johannes Eggestein	1998-05-08	182	GER	58	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/638127.png
-1519	Danel Sinani	1997-04-05	185	LUX	83	520000	Striker	https://images.fotmob.com/image_resources/playerimages/675023.png
-1520	Oladapo Afolayan	1998-02-12	182	ENG	54	3300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/823592.png
-1521	Scott Banks	2001-09-26	183	SCO	7	330000	Striker	https://images.fotmob.com/image_resources/playerimages/1022849.png
-1522	Morgan Guilavogui	1998-03-10	188	GUI	58	3500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1092680.png
-1523	Noah Weisshaupt	2001-09-20	180	GER	11	3700000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1231555.png
-1524	Elias Saad	1999-12-27	185	TUN	35	3100000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1285773.png
-1525	Romeo Aigbekaen	2004-06-22	186	GER	9	0	forward	https://images.fotmob.com/image_resources/playerimages/1612698.png
-1526	Abdoulie Ceesay	2004-01-05	175	GAM	18	0	Striker	https://images.fotmob.com/image_resources/playerimages/1659893.png
-1527	Vitus Eicher	1990-11-05	190	GER	1	260000	Keeper	https://images.fotmob.com/image_resources/playerimages/212886.png
-1528	Kevin Müller	1991-03-15	189	GER	0	1200000	Keeper	https://images.fotmob.com/image_resources/playerimages/215159.png
-1529	Paul Tschernuth	2002-01-20	186	AUT	0	120000	keeper	https://images.fotmob.com/image_resources/playerimages/1138311.png
-1530	Frank Feller	2004-01-07	183	GER	0	230000	Keeper	https://images.fotmob.com/image_resources/playerimages/1330848.png
-1531	Norman Theuerkauf	1987-01-24	183	GER	20	330000	Left Back	https://images.fotmob.com/image_resources/playerimages/36326.png
-1532	Patrick Mainka	1994-11-06	194	GER	32	2600000	Center Back	https://images.fotmob.com/image_resources/playerimages/423624.png
-1533	Marnon-Thomas Busch	1994-12-08	182	GER	6	1500000	Right Back	https://images.fotmob.com/image_resources/playerimages/571379.png
-1534	Jonas Föhrenbach	1996-01-26	185	GER	8	2200000	Left Back	https://images.fotmob.com/image_resources/playerimages/642534.png
-1535	Benedikt Gimber	1997-02-19	185	GER	8	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/667788.png
-1536	Omar Traoré	1998-02-04	187	GER	6	2400000	Right Back	https://images.fotmob.com/image_resources/playerimages/1080917.png
-1537	Tim Siersleben	2000-03-09	187	GER	2	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/1173779.png
-1538	Niklas Dorsch	1998-01-15	175	GER	19	4200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/674499.png
-1539	Adrian Beck	1997-06-09	186	GER	32	1400000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/794393.png
-1540	Thomas Leon Keller	1999-08-05	187	GER	8	330000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/980288.png
-1541	Jan Schöppner	1999-06-12	181	GER	16	4700000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1002673.png
-1542	Julian Niehues	2001-04-17	195	GER	10	1600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1193815.png
-1543	Luca Kerber	2002-03-10	180	GER	13	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1222166.png
-1544	Paul Wanner	2005-12-23	185	GER	18	0	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1327149.png
-1545	Frans Krätzig	2003-01-14	177	GER	6	1600000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/1459265.png
-1546	Luka Janes	2004-01-19	183	GER	0	220000	midfielder	https://images.fotmob.com/image_resources/playerimages/1525380.png
-1547	Mathias Honsak	1996-12-20	188	AUT	50	1400000	Left Winger	https://images.fotmob.com/image_resources/playerimages/557805.png
-1548	Sirlord Conteh	1996-07-09	178	SLE	50	980000	Right Winger	https://images.fotmob.com/image_resources/playerimages/673432.png
-1549	Budu Zivzivadze	1994-03-10	189	GEO	202	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/674242.png
-1550	Stefan Schimmer	1994-04-28	185	GER	62	530000	Striker	https://images.fotmob.com/image_resources/playerimages/767730.png
-1551	Maximilian Breunig	2000-08-14	195	GER	34	820000	Striker	https://images.fotmob.com/image_resources/playerimages/939409.png
-1552	Marvin Pieringer	1999-10-04	191	GER	56	3100000	Striker	https://images.fotmob.com/image_resources/playerimages/956913.png
-1553	Leo Scienza	1998-09-13	175	BRA	32	2700000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1202769.png
-1554	Christopher Negele	2005-04-11	172	GER	0	50000	forward	https://images.fotmob.com/image_resources/playerimages/1417573.png
-1555	Timo Horn	1993-05-12	190	GER	0	830000	Keeper	https://images.fotmob.com/image_resources/playerimages/212815.png
-1556	Patrick Drewes	1993-02-04	193	GER	0	630000	Keeper	https://images.fotmob.com/image_resources/playerimages/359203.png
-1557	Paul Grave	2001-04-10	193	GER	0	70000	keeper	https://images.fotmob.com/image_resources/playerimages/1073474.png
-1558	Hugo Rölleke	2005-05-06	204	GER	0	50000	keeper	https://images.fotmob.com/image_resources/playerimages/1617094.png
-1559	Cristian Gamboa	1989-10-24	175	CRC	7	520000	Right Back	https://images.fotmob.com/image_resources/playerimages/114076.png
-1560	Ivan Ordets	1992-07-08	191	UKR	15	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/433859.png
-1561	Maximilian Wittek	1995-08-21	172	GER	18	2300000	Left Back	https://images.fotmob.com/image_resources/playerimages/556027.png
-1562	Bernardo	1995-05-14	186	BRA	8	5700000	Center Back	https://images.fotmob.com/image_resources/playerimages/637716.png
-1563	Felix Passlack	1998-05-29	170	GER	19	2000000	Right Back	https://images.fotmob.com/image_resources/playerimages/637753.png
-1564	Erhan Masovic	1998-11-22	189	SRB	6	5400000	Center Back	https://images.fotmob.com/image_resources/playerimages/763313.png
-1565	Jakov Medic	1998-09-07	191	CRO	17	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/824717.png
-1566	Tim Oermann	2003-10-06	187	GER	0	4200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1381853.png
-1567	Mohammed Tolba	2004-07-19	185	GER	0	230000	defender	https://images.fotmob.com/image_resources/playerimages/1388931.png
-1568	Anthony Losilla	1986-03-10	185	FRA	32	510000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/210420.png
-1569	Matus Bero	1995-09-06	181	SVK	68	3600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/464981.png
-1570	Ibrahima Sissoko	1997-10-27	193	MLI	11	6200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/660327.png
-1571	Dani de Wit	1998-01-28	183	NED	78	5200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/813428.png
-1572	Tom Krauss	2001-06-22	182	GER	14	4200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/992060.png
-1573	Niklas Jahn	2004-07-26	168	GER	2	230000	midfielder	https://images.fotmob.com/image_resources/playerimages/1382669.png
-1574	Mats Pannewig	2004-10-28	195	GER	4	150000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1525304.png
-1575	Lennart Koerdt	2005-01-07	187	GER	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1668516.png
-1576	Philipp Hofmann	1993-03-30	195	GER	140	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/290201.png
-1577	Giorgos Masouras	1994-01-01	184	GRE	92	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/575227.png
-1578	Koji Miyoshi	1997-03-26	167	JPN	38	2200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/620914.png
-1579	Gerrit Holtmann	1995-03-25	183	PHI	35	1200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/625091.png
-1580	Myron Boadu	2001-01-14	180	NED	78	5200000	Striker	https://images.fotmob.com/image_resources/playerimages/866517.png
-1581	Moritz Broschinski	2000-09-23	190	GER	15	3200000	Striker	https://images.fotmob.com/image_resources/playerimages/936618.png
-1582	Samuel Bamba	2004-02-13	179	GER	1	820000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1422964.png
-1583	Thomas Dähne	1994-01-04	193	GER	1	420000	Keeper	https://images.fotmob.com/image_resources/playerimages/314960.png
-1584	Marcel Engelhardt	1993-04-05	191	GER	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/657654.png
-1585	Timon Weiner	1999-01-18	191	GER	0	1600000	Keeper	https://images.fotmob.com/image_resources/playerimages/951919.png
-1586	Lio Rothenhagen	2006-08-31	187	GER	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1577605.png
-1587	Tyler Dogan	2005-11-18	187	TUR	0	100000	keeper	https://images.fotmob.com/image_resources/playerimages/1607481.png
-1588	Carl Johansson	1994-05-23	185	SWE	16	730000	Center Back	https://images.fotmob.com/image_resources/playerimages/484640.png
-1589	Marvin Schulz	1995-01-15	186	GER	23	750000	Center Back	https://images.fotmob.com/image_resources/playerimages/553555.png
-1590	Marco Komenda	1996-11-26	184	GER	6	930000	Center Back	https://images.fotmob.com/image_resources/playerimages/560990.png
-1591	Patrick Erras	1995-01-21	195	GER	15	1200000	Center Back	https://images.fotmob.com/image_resources/playerimages/673377.png
-1592	Timo Becker	1997-03-25	186	GER	19	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/785739.png
-1593	David Zec	2000-01-05	190	SVN	20	730000	Center Back	https://images.fotmob.com/image_resources/playerimages/861541.png
-1594	Ivan Nekic	2000-12-24	175	CRO	1	460000	Center Back	https://images.fotmob.com/image_resources/playerimages/874272.png
-1595	John Tolkin	2002-07-31	170	USA	9	4300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1136403.png
-1596	Max Geschwill	2001-07-07	185	GER	6	350000	Center Back	https://images.fotmob.com/image_resources/playerimages/1222134.png
-1597	Colin Kleine-Bekel	2003-01-24	191	GER	1	3300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1282581.png
-1598	Marko Ivezic	2001-12-02	191	SRB	4	3200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1320446.png
-1599	Lewis Holtby	1990-09-18	174	GER	68	530000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/128827.png
-1600	Finn Porath	1997-02-23	179	GER	24	990000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/721091.png
-1601	Magnus Knudsen	2001-06-15	175	NOR	8	2300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1025560.png
-1602	Armin Gigovic	2002-04-06	187	BIH	13	2300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1057426.png
-1603	Dominik Javorcek	2002-11-02	183	SVK	7	570000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1176587.png
-1604	Nicolai Remberg	2000-06-19	185	GER	16	1900000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1188890.png
-1605	Andu Yobel Kelati	2002-08-13	181	GER	22	330000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1253909.png
-1606	Lasse Rosenboom	2002-01-19	190	GER	7	520000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1368049.png
-1607	Aurel Wagbe	2004-02-04	191	GER	1	130000	midfielder	https://images.fotmob.com/image_resources/playerimages/1516009.png
-1608	Steven Skrzybski	1992-11-18	173	GER	89	1400000	Striker	https://images.fotmob.com/image_resources/playerimages/212982.png
-1609	Benedikt Pichler	1997-07-20	184	AUT	65	1800000	Striker	https://images.fotmob.com/image_resources/playerimages/803163.png
-1610	Jann-Fiete Arp	2000-01-06	174	GER	42	820000	Striker	https://images.fotmob.com/image_resources/playerimages/844432.png
-1611	Shuto Machino	1999-09-30	184	JPN	59	2200000	Striker	https://images.fotmob.com/image_resources/playerimages/915111.png
-1612	Alexander Bernhardsson	1998-09-08	185	SWE	34	1400000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1014688.png
-1613	Phil Harres	2002-05-25	193	GER	53	550000	Striker	https://images.fotmob.com/image_resources/playerimages/1275291.png
-1614	Gianluigi Donnarumma	1999-02-25	196	ITA	0	50000000	Keeper	https://images.fotmob.com/image_resources/playerimages/618878.png
-1615	Matvey Safonov	1999-02-25	192	RUS	0	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/800880.png
-1616	Arnau Tenas	2001-05-30	185	ESP	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/942375.png
-1617	Marquinhos	1994-05-14	183	BRA	49	55000000	Center Back	https://images.fotmob.com/image_resources/playerimages/267365.png
-1618	Lucas Hernández	1996-02-14	183	FRA	6	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/504606.png
-1619	Presnel Kimpembe	1995-08-13	182	FRA	4	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/562035.png
-1620	Achraf Hakimi	1998-11-04	181	MAR	53	65000000	Right Back	https://images.fotmob.com/image_resources/playerimages/770881.png
-1621	Willian Pacho	2001-10-16	188	ECU	2	37000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1137670.png
-1622	Nuno Mendes	2002-06-19	184	POR	8	60000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1158945.png
-1623	Lucas Beraldo	2003-11-24	186	BRA	4	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1255209.png
-1624	Yoram Zague	2006-05-15	168	FRA	1	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1417079.png
-1625	Axel Tape-Kobrissa	2007-08-10	175	FRA	0	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1695701.png
-1626	Naoufel El Hannach	2006-12-07	183	FRA	0	0	Left Back	https://images.fotmob.com/image_resources/playerimages/1697720.png
-1627	Fabián Ruiz	1996-04-03	189	ESP	48	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/605654.png
-1628	Vitinha	2000-02-13	172	POR	34	50000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1061249.png
-1629	Joao Neves	2004-09-27	174	POR	11	57000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1342757.png
-1630	Warren Zaire-Emery	2006-03-08	178	FRA	11	65000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1367615.png
-1631	Senny Mayulu	2006-05-17	183	FRA	5	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1574189.png
-1632	Ousmane Dembélé	1997-05-15	178	FRA	124	55000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/692984.png
-1633	Khvicha Kvaratskhelia	2001-02-12	183	GEO	80	90000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/900433.png
-1634	Goncalo Ramos	2001-06-20	185	POR	114	45000000	Striker	https://images.fotmob.com/image_resources/playerimages/940087.png
-1635	Kang-In Lee	2001-02-19	173	KOR	42	30000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/940976.png
-1636	Bradley Barcola	2002-09-02	182	FRA	41	45000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1297165.png
-1637	Désiré Doué	2005-06-03	178	FRA	29	35000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1339208.png
-1638	Ayman Kari	2004-11-19	182	FRA	1	4500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1402285.png
-1639	Ibrahim Mbaye	2008-01-24	175	FRA	2	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1593857.png
-1640	Radoslaw Majecki	1999-11-16	191	POL	0	6000000	Keeper	https://images.fotmob.com/image_resources/playerimages/724909.png
-1641	Philipp Köhn	1998-04-02	191	SUI	0	7000000	Keeper	https://images.fotmob.com/image_resources/playerimages/872934.png
-1642	Yann Lienard	2003-03-16	192	FRA	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/1291293.png
-1643	Jules Stawiecki	2007-04-10	175	FRA	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1668517.png
-1644	Thilo Kehrer	1996-09-21	186	GER	15	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/604088.png
-1645	Caio Henrique	1997-07-31	179	BRA	5	23000000	Left Back	https://images.fotmob.com/image_resources/playerimages/769525.png
-1646	Krepin Diatta	1999-02-25	173	SEN	39	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/837061.png
-1647	Jordan Teze	1999-09-30	183	NED	10	17000000	Right Back	https://images.fotmob.com/image_resources/playerimages/890263.png
-1648	Mohammed Salisu	1999-04-17	191	GHA	9	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/938247.png
-1649	Wilfried Singo	2000-12-25	190	CIV	11	28000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1027472.png
-1650	Vanderson	2001-06-21	180	BRA	13	17000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1207992.png
-1651	Kassoum Ouattara	2004-10-14	176	FRA	2	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1387194.png
-1652	Christian Mawissa	2005-04-18	180	FRA	2	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1406428.png
-1653	Samuel Nibombe	2007-08-15	198	BEL	1	40000	defender	https://images.fotmob.com/image_resources/playerimages/1692036.png
-1654	Bradel Kiwa	2006-02-05	175	FRA	0	50000	defender	https://images.fotmob.com/image_resources/playerimages/1695680.png
-1655	Takumi Minamino	1995-01-16	174	JPN	144	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/408943.png
-1656	Aleksandr Golovin	1996-05-30	178	RUS	56	35000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/586388.png
-1657	Denis Zakaria	1996-11-20	189	SUI	31	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/598355.png
-1658	Moatasem Al Musrati	1996-04-06	189	LBY	22	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/649945.png
-1659	Soungoutou Magassa	2003-10-08	188	FRA	2	8500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1385894.png
-1660	Edan Diop	2004-08-28	173	FRA	5	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1385897.png
-1661	Eliesse Ben Seghir	2005-02-16	178	MAR	22	18000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1393439.png
-1662	Lamine Camara	2004-01-01	175	SEN	12	22000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1436305.png
-1663	Aladji Bamba	2006-07-14	175	FRA	1	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1695681.png
-1664	Breel Embolo	1997-02-14	184	SUI	105	17000000	Striker	https://images.fotmob.com/image_resources/playerimages/527103.png
-1665	Folarin Balogun	2001-07-03	179	USA	54	35000000	Striker	https://images.fotmob.com/image_resources/playerimages/982677.png
-1666	Mika Biereth	2003-02-08	187	DEN	45	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1113809.png
-1667	Maghnes Akliouche	2002-02-25	175	FRA	26	42000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1305618.png
-1668	George Ilenikhena	2006-08-16	185	FRA	28	9500000	Striker	https://images.fotmob.com/image_resources/playerimages/1431516.png
-1669	Geronimo Rulli	1992-05-20	189	ARG	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/245555.png
-1670	Rubén Blanco	1995-07-25	188	ESP	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/396526.png
-1671	Jeffrey De Lange	1998-04-01	191	NED	0	3200000	Keeper	https://images.fotmob.com/image_resources/playerimages/687868.png
-1672	Chancel Mbemba	1994-08-08	182	COD	35	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/277761.png
-1673	Ulisses Garcia	1996-01-11	185	SUI	15	5000000	Left Back	https://images.fotmob.com/image_resources/playerimages/520979.png
-1674	Michael Murillo	1996-02-11	183	PAN	34	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/643635.png
-1675	Luiz Felipe	1997-03-22	187	ITA	3	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/672840.png
-1676	Pol Lirola	1997-08-13	175	ESP	11	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/769335.png
-1677	Derek Cornelius	1997-11-25	187	CAN	10	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/847629.png
-1678	Amar Dedic	2002-08-18	180	BIH	15	14000000	Right Back	https://images.fotmob.com/image_resources/playerimages/958010.png
-1679	Leonardo Balerdi	1999-01-26	187	ARG	6	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/958464.png
-1680	Yakine Said M'Madi	2004-03-11	183	COM	6	130000	defender	https://images.fotmob.com/image_resources/playerimages/1354468.png
-1681	Rony Baheng	2005-04-22	188	CMR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1695837.png
-1682	Geoffrey Kondogbia	1993-02-15	188	CTA	25	15000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/214972.png
-1683	Pierre-Emile Højbjerg	1995-08-05	185	DEN	51	17000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/266523.png
-1684	Adrien Rabiot	1995-04-03	188	FRA	66	33000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/352879.png
-1685	Valentin Rongier	1994-12-07	172	FRA	18	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/562719.png
-1686	Stéphane Sparagna	1995-02-17	186	FRA	7	80000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/562995.png
-1687	Ismael Bennacer	1997-12-01	175	ALG	14	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/609624.png
-1688	Ismail Benettayeb	1989-03-12	175	ALG	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/652865.png
-1689	Amine Harit	1997-06-18	179	MAR	27	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/780815.png
-1690	Luis Henrique	2001-12-14	181	BRA	19	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1114635.png
-1691	Quentin Merlin	2002-05-16	173	FRA	5	9500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1233931.png
-1692	Bilal Nadir	2003-11-28	172	MAR	5	600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1283407.png
-1693	Raimane Daou	2004-11-20	182	COM	2	200000	midfielder	https://images.fotmob.com/image_resources/playerimages/1404985.png
-1694	Gaël Lafont	2006-06-07	175	FRA	1	40000	midfielder	https://images.fotmob.com/image_resources/playerimages/1418665.png
-1695	Keyliane Abdallah	2006-04-05	185	FRA	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1638922.png
-1696	Darryl Bakola	2007-11-30	175	FRA	0	75000	midfielder	https://images.fotmob.com/image_resources/playerimages/1641041.png
-1697	Neal Maupay	1996-08-14	171	FRA	121	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/391064.png
-1698	Amine Gouiri	2000-02-16	180	ALG	119	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/844437.png
-1699	Sofiane Sidi Ali	1995-07-14	175	FRA	52	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/913332.png
-1700	Mason Greenwood	2001-10-01	181	ENG	63	40000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/950473.png
-1701	Faris Moumbagna	2000-07-01	183	CMR	51	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/952325.png
-1702	Jonathan Rowe	2003-04-30	173	ENG	16	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1113694.png
-1703	Lucas Perri	1997-12-10	196	BRA	0	7000000	Keeper	https://images.fotmob.com/image_resources/playerimages/637656.png
-1704	Rémy Descamps	1996-06-25	194	FRA	0	1400000	Keeper	https://images.fotmob.com/image_resources/playerimages/767014.png
-1705	Nicolás Tagliafico	1992-08-31	169	ARG	31	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/195750.png
-1706	Clinton Mata	1992-11-07	180	ANG	9	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/266105.png
-1707	Duje Caleta-Car	1996-09-17	186	CRO	20	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/557799.png
-1708	Moussa Niakhaté	1996-03-08	180	SEN	11	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/592102.png
-1709	Ainsley Maitland-Niles	1997-08-29	177	ENG	9	10000000	Right Back	https://images.fotmob.com/image_resources/playerimages/604089.png
-1710	Abner	2000-05-27	181	BRA	8	7500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1060604.png
-1711	Warmed Omari	2000-04-23	185	COM	2	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1202595.png
-1712	Saël Kumbedi	2005-03-26	175	FRA	2	8000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1327298.png
-1713	Nemanja Matic	1988-08-01	194	SRB	27	4000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/115067.png
-1714	Jordan Veretout	1993-03-01	176	FRA	70	14000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/261313.png
-1715	Corentin Tolisso	1994-08-03	180	FRA	67	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/473852.png
-1716	Paul Akouokou	1997-12-20	190	CIV	5	2000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/797132.png
-1717	Thiago Almada	2001-04-26	171	ARG	66	28000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/955271.png
-1718	Tanner Tessmann	2001-09-24	191	USA	11	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1057433.png
-1719	Mathys de Carvalho	2005-05-01	175	FRA	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1739906.png
-1720	Alexandre Lacazette	1991-05-28	175	FRA	289	9500000	Striker	https://images.fotmob.com/image_resources/playerimages/169193.png
-1721	Said Benrahma	1995-08-10	172	ALG	95	16000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/491883.png
-1722	Rayan Cherki	2003-08-17	177	FRA	43	30000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1104053.png
-1723	Georges Mikautadze	2000-10-31	175	GEO	118	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/1117069.png
-1724	Ernest Nuamah	2003-11-01	178	GHA	35	17000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1338390.png
-1725	Malick Fofana	2005-03-31	175	BEL	28	12000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1364069.png
-1726	Enzo Molebe	2007-09-18	175	FRA	6	0	forward	https://images.fotmob.com/image_resources/playerimages/1647188.png
-1727	Vito Mannone	1988-03-02	188	ITA	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/37233.png
-1728	Marc-Aurèle Caillard	1994-05-12	191	FRA	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/293477.png
-1729	Lucas Chevalier	2001-11-06	189	FRA	0	28000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1177131.png
-1730	Lisandru Olmeta	2005-07-21	190	FRA	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1592418.png
-1731	Ismaily	1990-01-11	176	BRA	25	2300000	Left Back	https://images.fotmob.com/image_resources/playerimages/185949.png
-1732	Samuel Umtiti	1993-11-14	183	FRA	13	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/210117.png
-1733	Aissa Mandi	1991-10-22	186	ALG	32	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/210683.png
-1734	Thomas Meunier	1991-09-12	190	BEL	57	2300000	Right Back	https://images.fotmob.com/image_resources/playerimages/277771.png
-1735	Gabriel Gudmundsson	1999-04-29	181	SWE	23	4500000	Left Back	https://images.fotmob.com/image_resources/playerimages/744494.png
-1736	Bafodé Diakité	2001-01-06	182	FRA	24	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/979752.png
-1737	Alexsandro Ribeiro	1999-08-09	192	BRA	10	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1186553.png
-1738	Tiago Santos	2002-07-23	175	POR	3	18000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1397857.png
-1739	Benjamin André	1990-08-03	180	FRA	32	10000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/148830.png
-1740	André Gomes	1993-07-30	188	POR	34	11000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/361770.png
-1741	Nabil Bentaleb	1994-11-24	187	ALG	31	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/500520.png
-1742	Angel Gomes	2000-08-31	168	ENG	19	28000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/848667.png
-1743	Hákon Arnar Haraldsson	2003-04-10	180	ISL	27	9300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1044470.png
-1744	Ethan Mbappé	2006-12-29	176	FRA	0	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1426809.png
-1745	Ngal Ayel Mukau	2004-11-03	188	COD	2	2800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1428153.png
-1746	Ayyoub Bouaddi	2007-10-02	185	FRA	0	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1561552.png
-1747	Rémy Cabella	1990-03-08	171	FRA	93	4000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/199834.png
-1748	Chuba Akpom	1995-10-09	183	ENG	112	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/413158.png
-1749	Edon Zhegrova	1999-03-31	174	KVX	46	28000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/862616.png
-1750	Mitchel Bakker	2000-06-20	178	NED	10	7000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/891870.png
-1751	Jonathan David	2000-01-14	175	CAN	178	50000000	Striker	https://images.fotmob.com/image_resources/playerimages/939569.png
-1752	Osame Sahraoui	2001-06-11	164	MAR	27	8200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/988160.png
-1753	Mathias Fernandez-Pardo	2005-02-03	183	BEL	20	3200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1444231.png
-1754	Karl-Johan Johnsson	1990-01-28	187	SWE	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/150021.png
-1755	Djordje Petrovic	1999-10-08	194	SRB	0	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1067256.png
-1756	Alaa Bellaarouch	2002-02-01	188	MAR	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1327488.png
-1757	Eduard Sobol	1995-04-20	186	UKR	11	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/340940.png
-1758	Andrew Omobamidele	2002-06-23	188	IRL	5	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1050822.png
-1759	Ismaël Doukouré	2003-07-24	183	FRA	3	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1178332.png
-1760	Abakar Sylla	2002-12-25	192	CIV	5	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1359613.png
-1761	Guéla Doué	2002-10-17	186	CIV	2	8000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1395704.png
-1762	Mamadou Sarr	2005-08-29	194	FRA	1	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1426170.png
-1763	Oscar Perea	2005-09-27	174	COL	10	2200000	Left Back	https://images.fotmob.com/image_resources/playerimages/1433034.png
-1764	Sacha Lung	2008-05-10	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1727393.png
-1765	Thomas Delaine	1992-03-24	180	FRA	15	1300000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/267000.png
-1766	Dilane Bakwa	2002-08-26	177	FRA	17	16000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1079539.png
-1767	Sebastian Nanasi	2002-05-16	178	SWE	45	8500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1156569.png
-1768	Valentin Barco	2004-07-23	170	ARG	2	7000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1272440.png
-1769	Félix Lemaréchal	2003-08-07	181	FRA	8	5500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1284071.png
-1770	Habib Diarra	2004-01-03	179	SEN	15	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1285866.png
-1771	Diego Moreira	2004-08-06	179	POR	6	3500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1342754.png
-1772	Andrey Santos	2004-05-03	180	BRA	28	16000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1372921.png
-1773	Yoni Gomis	2005-09-23	186	FRA	4	1000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1515498.png
-1774	Pape Diong	2006-06-15	193	SEN	1	0	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1536974.png
-1775	Samir El Mourabet	2005-10-06	175	FRA	2	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1598170.png
-1776	Rayane Messi	2007-05-23	175	FRA	9	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1635507.png
-1777	Sékou Mara	2002-07-30	183	FRA	29	7000000	Striker	https://images.fotmob.com/image_resources/playerimages/1177312.png
-1778	Emanuel Emegha	2003-02-03	195	NED	42	16000000	Striker	https://images.fotmob.com/image_resources/playerimages/1183148.png
-1779	Dion Sahi	2001-12-20	175	MLI	28	2500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1243913.png
-1780	Abdoul Ouattara	2005-10-22	175	FRA	4	0	Right Winger	https://images.fotmob.com/image_resources/playerimages/1343053.png
-1781	Zoumana Diallo	2005-02-02	175	FRA	9	0	forward	https://images.fotmob.com/image_resources/playerimages/1366618.png
-1782	Samuel Amo-Ameyaw	2006-07-18	166	ENG	7	350000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1418073.png
-1783	Tidiane Diallo	2006-05-28	176	FRA	0	50000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1487963.png
-1784	Maxime Dupé	1993-03-04	186	FRA	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/263511.png
-1785	Marcin Bulka	1999-10-04	196	POL	0	23000000	Keeper	https://images.fotmob.com/image_resources/playerimages/863455.png
-1786	Teddy Boulhendi	2001-04-09	185	ALG	0	150000	keeper	https://images.fotmob.com/image_resources/playerimages/1210649.png
-1787	Dante	1983-10-18	187	BRA	27	700000	Center Back	https://images.fotmob.com/image_resources/playerimages/38432.png
-1788	Ali Abdi	1993-12-20	177	TUN	44	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/566187.png
-1789	Youssouf Ndayishimiye	1998-10-27	183	BDI	16	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1057703.png
-1790	Melvin Bard	2000-11-06	173	FRA	6	13000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1092403.png
-1791	Mohamed Abdelmonem	1999-02-01	183	EGY	13	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1179331.png
-1792	Antoine Mendy	2004-05-27	187	SEN	2	850000	Center Back	https://images.fotmob.com/image_resources/playerimages/1254147.png
-1793	Moise Bombito	2000-03-30	191	CAN	2	4300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1440009.png
-1794	Tom Louchet	2003-05-04	176	FRA	8	4000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1463448.png
-1795	Amidou Doumbouya	2007-08-05	182	FRA	0	400000	Center Back	https://images.fotmob.com/image_resources/playerimages/1610087.png
-1796	Iliesse Salhi	2007-07-27	175	FRA	0	50000	defender	https://images.fotmob.com/image_resources/playerimages/1669929.png
-1797	Yael Nandjou	2005-07-06	185	FRA	0	60000	Left Back	https://images.fotmob.com/image_resources/playerimages/1669933.png
-1798	Laurenzo Monteiro	2004-05-28	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1696774.png
-1799	Mousslim Youssouf	2006-01-09	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1709061.png
-1800	Morgan Sanson	1994-08-18	182	FRA	55	7500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/355901.png
-1801	Baptiste Santamaria	1995-03-09	183	FRA	25	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/478105.png
-1802	Jeremie Boga	1997-01-03	173	CIV	41	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/643229.png
-1803	Pablo Rosario	1997-01-07	188	NED	18	7500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/664226.png
-1804	Jonathan Clauss	1992-09-25	185	FRA	32	18000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/715301.png
-1805	Tanguy Ndombélé	1996-12-28	181	FRA	22	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/773189.png
-1806	Hicham Boudaoui	1999-09-23	173	ALG	14	10000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1033099.png
-1807	Badredine Bouanani	2004-12-08	172	ALG	11	6000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1388070.png
-1808	Everton	2007-04-12	175	FRA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1696775.png
-1809	Gaëtan Laborde	1994-05-03	181	FRA	143	9000000	Striker	https://images.fotmob.com/image_resources/playerimages/492158.png
-1810	Terem Moffi	1999-05-25	188	NGA	85	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/885005.png
-1811	Sofiane Diop	2000-06-09	175	MAR	34	13000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/953812.png
-1812	Evann Guessand	2001-07-01	185	CIV	42	9000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1087966.png
-1813	Youssoufa Moukoko	2004-11-20	179	GER	32	23000000	Striker	https://images.fotmob.com/image_resources/playerimages/1174708.png
-1814	Mohamed-Ali Cho	2004-01-19	182	FRA	15	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1180718.png
-1815	Victor Orakpo	2006-01-14	194	NGA	0	75000	forward	https://images.fotmob.com/image_resources/playerimages/1669931.png
-1816	Fares Bousnina	2006-02-13	175	FRA	0	0	Striker	https://images.fotmob.com/image_resources/playerimages/1696776.png
-1817	Marco Bizot	1991-03-10	184	NED	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/195782.png
-1818	Grégoire Coudert	1999-04-03	191	FRA	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/864145.png
-1819	Noah Jauny	2004-08-26	194	IRL	0	75000	keeper	https://images.fotmob.com/image_resources/playerimages/1667660.png
-1820	Massadio Haidara	1992-12-02	179	MLI	7	2500000	Left Back	https://images.fotmob.com/image_resources/playerimages/240236.png
-1821	Kenny Lala	1991-10-03	180	FRA	22	3500000	Right Back	https://images.fotmob.com/image_resources/playerimages/279461.png
-1822	Brendan Chardonnet	1994-12-22	181	FRA	17	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/448865.png
-1823	Jordan Amavi	1994-03-09	180	FRA	11	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/473853.png
-1824	Julien Le Cardinal	1997-08-03	182	FRA	13	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/912342.png
-1825	Abdoulaye N'Diaye	2002-04-10	185	SEN	2	2400000	Center Back	https://images.fotmob.com/image_resources/playerimages/1053676.png
-1826	Soumaila Coulibaly	2003-10-14	190	FRA	0	5900000	Center Back	https://images.fotmob.com/image_resources/playerimages/1282000.png
-1827	Bradley Locko	2002-05-06	180	FRA	1	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1285784.png
-1828	Luck Zogbe	2005-03-24	178	CIV	0	150000	Right Back	https://images.fotmob.com/image_resources/playerimages/1592417.png
-1829	Justin Bourgault	2005-09-14	185	FRA	4	200000	Left Back	https://images.fotmob.com/image_resources/playerimages/1668289.png
-1830	Paris Irie	2006-04-10	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1699530.png
-1831	Raphael Le Guen	2006-09-01	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1699556.png
-1832	Jonas Martin	1990-04-09	184	FRA	25	1300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/210142.png
-1833	Edimilson Fernandes	1996-04-15	190	SUI	16	3700000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/451335.png
-1834	Pierre Lees-Melou	1993-05-25	185	FRA	55	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/660462.png
-1835	Mahdi Camara	1998-08-30	178	FRA	36	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/770321.png
-1836	Hugo Magnetti	1998-05-30	173	FRA	13	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/812415.png
-1837	Romain Faivre	1998-07-14	180	FRA	42	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/904021.png
-1838	Kamory Doumbia	2003-02-18	170	MLI	31	5500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1310270.png
-1839	Hamidou Makalou	2006-07-15	164	MLI	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1581744.png
-1840	Ludovic Ajorque	1994-02-25	197	FRA	119	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/471153.png
-1841	Mama Baldé	1995-11-06	176	GNB	51	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/541933.png
-1842	Romain Del Castillo	1996-03-29	172	FRA	37	9000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/696263.png
-1843	Mathias Pereira-Lage	1996-11-30	180	FRA	46	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/725398.png
-1844	Abdallah Sima	2001-06-17	188	SEN	49	7000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1189856.png
-1845	Ibrahim Salah	2001-08-30	185	MAR	17	4500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1387741.png
-1846	Leo Botz	2005-01-11	175	FRA	1	0	forward	https://images.fotmob.com/image_resources/playerimages/1669615.png
-1847	Ibrahim Kante	2007-04-11	175	FRA	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1669616.png
-1848	Saliou Diop	2005-05-12	187	SEN	0	75000	forward	https://images.fotmob.com/image_resources/playerimages/1676711.png
-1849	Denis Petric	1988-05-24	186	SVN	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/79248.png
-1850	Mathew Ryan	1992-04-08	184	AUS	0	2400000	Keeper	https://images.fotmob.com/image_resources/playerimages/185644.png
-1851	Hervé Koffi	1996-10-16	186	BFA	0	2200000	Keeper	https://images.fotmob.com/image_resources/playerimages/695405.png
-1852	Adam Delplace	2006-09-03	175	FRA	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1685512.png
-1853	Jonathan Gradit	1992-11-24	180	FRA	5	5000000	Center Back	https://images.fotmob.com/image_resources/playerimages/513072.png
-1854	Ruben Aguilar	1993-04-26	172	FRA	8	5500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/561046.png
-1855	Malang Sarr	1999-01-23	180	FRA	5	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/782502.png
-1856	Facundo Medina	1999-05-28	184	ARG	10	28000000	Center Back	https://images.fotmob.com/image_resources/playerimages/812652.png
-1857	Juma Bah	2006-04-11	175	SLE	0	1200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1539619.png
-1858	Nidal Celik	2006-07-17	192	BIH	0	1200000	Right Back	https://images.fotmob.com/image_resources/playerimages/1657810.png
-1859	Kyllian Antonio	2008-01-04	175	FRA	0	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1685514.png
-1860	Souleymane Sagnan	2005-05-06	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1727044.png
-1861	Nampalys Mendy	1992-06-23	167	SEN	2	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/210128.png
-1862	Adrien Thomasson	1993-12-10	177	FRA	73	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/317062.png
-1863	Deiver Machado	1993-09-02	172	COL	15	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/578756.png
-1864	Angelo Fulgini	1996-08-20	183	FRA	44	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/611528.png
-1865	Anass Zaroury	2000-11-07	176	MAR	28	10000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1069536.png
-1866	Jhoanner Chavez	2002-04-25	181	ECU	9	2300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1191194.png
-1867	Andy Diouf	2003-05-17	181	FRA	6	12000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1254297.png
-1868	Neil El Aynaoui	2001-07-02	182	FRA	13	8500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1274060.png
-1869	Hamzat Ojediran	2003-11-14	179	NGA	5	450000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1442054.png
-1870	Tom Pouilly	2003-06-18	175	FRA	14	300000	midfielder	https://images.fotmob.com/image_resources/playerimages/1579220.png
-1871	Wesley Said	1995-04-19	171	FRA	65	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/445856.png
-1872	Florian Sotoca	1990-10-25	187	FRA	89	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/612699.png
-1873	M'Bala Nzola	1996-08-18	174	ANG	81	8000000	Striker	https://images.fotmob.com/image_resources/playerimages/613334.png
-1874	Goduine Koyalipou	2000-02-15	184	CTA	70	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/864154.png
-1875	Martin Satriano	2001-02-20	187	URU	11	7000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1197039.png
-1876	Rémy Lascary	2003-03-03	176	MTQ	21	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/1401248.png
-1877	Rayan Fofana	2006-02-12	175	FRA	2	0	forward	https://images.fotmob.com/image_resources/playerimages/1586559.png
-1878	Jeremy Agbonifo	2005-10-24	178	SWE	7	4000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1624587.png
-1879	Herve Boua Die	2005-07-01	175	FRA	0	40000	forward	https://images.fotmob.com/image_resources/playerimages/1701786.png
-1880	Donovan Léon	1992-11-03	186	GUF	0	600000	Keeper	https://images.fotmob.com/image_resources/playerimages/279866.png
-1881	Raphaël Adiceam	1990-07-03	180	FRA	0	80000	keeper	https://images.fotmob.com/image_resources/playerimages/598937.png
-1882	Théo De Percin	2001-02-02	186	MTQ	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/1218841.png
-1883	Tom Negrel	2003-04-13	192	FRA	0	75000	Keeper	https://images.fotmob.com/image_resources/playerimages/1463439.png
-1884	Jubal	1993-08-29	190	BRA	26	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/493731.png
-1885	Gideon Mensah	1998-07-18	178	GHA	0	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/771630.png
-1886	Gabriel Osho	1998-08-14	185	NGA	7	2800000	Center Back	https://images.fotmob.com/image_resources/playerimages/789509.png
-1887	Ki-Jana Hoever	2002-01-18	180	NED	15	4000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1010733.png
-1888	Sinaly Diomandé	2001-04-09	184	CIV	4	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1133081.png
-1889	Fredrik Oppegård	2002-08-07	175	NOR	5	650000	Left Back	https://images.fotmob.com/image_resources/playerimages/1203189.png
-1890	Paul Joly	2000-06-07	182	FRA	3	2300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1274452.png
-1891	Clement Akpa	2001-11-24	183	CIV	1	950000	Center Back	https://images.fotmob.com/image_resources/playerimages/1388678.png
-1892	Ange Loic N'Gatta	2003-12-11	181	FRA	1	200000	Right Back	https://images.fotmob.com/image_resources/playerimages/1526613.png
-1893	Marvyn Muzungu	2007-11-28	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1729332.png
-1894	Assane Dioussé	1997-09-20	183	SEN	4	1000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/612212.png
-1895	Gaëtan Perrin	1996-06-07	169	FRA	60	4000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/708435.png
-1896	Hamed Traorè	2000-02-16	184	CIV	33	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/875672.png
-1897	Elisha Owusu	1997-11-07	182	GHA	4	2000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/883823.png
-1898	Eros Maddy	2001-02-05	177	NED	4	300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/961355.png
-1899	Han-Noah Massengo	2001-07-07	178	FRA	2	3400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/978680.png
-1900	Lasso Coulibaly	2002-10-19	176	CIV	8	2000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1276685.png
-1901	Kévin Danois	2004-06-28	183	FRA	6	130000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1305543.png
-1902	Nathan Buayi-Kiala	2004-02-29	176	FRA	0	250000	midfielder	https://images.fotmob.com/image_resources/playerimages/1391705.png
-1903	Yoann Cisse	2004-12-13	175	FRA	6	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1703570.png
-1904	Neil Glossoa	2004-09-10	175	FRA	1	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1709475.png
-1905	Rudy Matondo	2008-03-13	175	FRA	0	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1738340.png
-1906	Ado Onaiwu	1995-11-08	180	JPN	100	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/628310.png
-1907	Florian Aye	1997-01-19	184	FRA	92	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/660314.png
-1908	Lassine Sinayoko	1999-12-08	185	MLI	45	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/923196.png
-1909	Thelonius Bair	1999-08-27	193	CAN	28	1900000	Striker	https://images.fotmob.com/image_resources/playerimages/942893.png
-1910	Ben Viadere	2005-09-02	176	FRA	1	0	forward	https://images.fotmob.com/image_resources/playerimages/1669910.png
-1911	Aristide Zossou	2005-06-14	175	CIV	6	0	forward	https://images.fotmob.com/image_resources/playerimages/1679978.png
-1912	Steve Mandanda	1985-03-28	187	FRA	0	850000	Keeper	https://images.fotmob.com/image_resources/playerimages/31293.png
-1913	Geoffrey Lembet	1988-09-23	186	CTA	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/120090.png
-1914	Brice Samba	1994-04-25	186	FRA	0	16000000	Keeper	https://images.fotmob.com/image_resources/playerimages/279714.png
-1915	Gauthier Gallon	1993-04-23	186	FRA	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/348409.png
-1916	Dogan Alemdar	2002-10-29	189	TUR	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/958273.png
-1917	Hans Hateboer	1994-01-09	180	NED	19	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/485047.png
-1918	Christopher Wooh	2001-09-18	191	CMR	8	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/987142.png
-1919	Lilian Brassier	1999-11-02	184	FRA	8	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1073941.png
-1920	Anthony Rouault	2001-05-29	186	FRA	8	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1079554.png
-1921	Alidu Seidu	2000-06-04	173	GHA	1	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1177779.png
-1922	Jérémy Jacquet	2005-07-13	188	FRA	7	600000	Center Back	https://images.fotmob.com/image_resources/playerimages/1473534.png
-1923	Mikayil Faye	2004-07-14	186	SEN	6	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1518451.png
-1924	Mahamadou Nagida	2005-06-28	176	CMR	3	700000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1553514.png
-1925	Seko Fofana	1995-05-07	183	CIV	51	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/602211.png
-1926	Ludovic Blas	1997-12-31	180	FRA	73	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/693171.png
-1927	Azor Matusiwa	1998-04-28	173	NED	2	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/797594.png
-1928	Kazeem Olaigbe	2003-01-02	178	BEL	23	1700000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1109486.png
-1929	Adrien Truffert	2001-11-20	173	FRA	10	23000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1177358.png
-1930	Lorenz Assignon	2000-06-22	179	FRA	11	11000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1192406.png
-1931	Naouirou Ahamada	2002-03-29	183	FRA	2	8500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1192854.png
-1932	Ismael Kone	2002-06-16	187	CAN	12	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1288119.png
-1933	Jordan James	2004-07-02	190	WAL	11	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1310975.png
-1934	Ayanda Sishuba	2005-02-02	168	BEL	14	1600000	midfielder	https://images.fotmob.com/image_resources/playerimages/1508735.png
-1935	Djaoui Cisse	2004-01-31	188	FRA	10	5500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1553515.png
-1936	Joel Emmanuel Coulibaly	2007-05-11	175	FRA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1709768.png
-1937	Mousa Tamari	1997-06-10	178	JOR	53	7000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/813055.png
-1938	Kyogo Furuhashi	1995-01-20	170	JPN	159	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/826089.png
-1939	Arnaud Kalimuendo-Muinga	2002-01-20	175	FRA	72	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/1095445.png
-1940	Andres Gomez	2002-09-12	181	COL	30	4500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1353421.png
-1941	Mohamed Meite	2007-10-11	175	FRA	6	25000	Striker	https://images.fotmob.com/image_resources/playerimages/1693546.png
-1942	Kjetil Haug	1998-06-12	187	NOR	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/760747.png
-1943	Mathys Niflore	2007-03-02	175	FRA	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1487879.png
-1944	Guillaume Restes	2005-03-11	188	FRA	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1524210.png
-1945	Justin Lacombe	2003-04-09	192	FRA	0	80000	keeper	https://images.fotmob.com/image_resources/playerimages/1555493.png
-1946	Djibril Sidibé	1992-07-29	184	FRA	22	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/242156.png
-1947	Rasmus Nicolaisen	1997-03-16	190	DEN	14	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/656491.png
-1948	Mark McKenzie	1999-02-25	184	USA	11	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/924485.png
-1949	Warren Kamanzi	2000-11-11	177	NOR	7	1500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1145717.png
-1950	Charlie Cresswell	2002-08-17	183	ENG	10	4200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1186444.png
-1951	Umit Akdag	2003-10-06	192	TUR	4	855000	Center Back	https://images.fotmob.com/image_resources/playerimages/1366373.png
-1952	Ylies Aradj	2005-06-05	179	FRA	0	75000	defender	https://images.fotmob.com/image_resources/playerimages/1428672.png
-1953	Dayann Methalie	2006-02-15	175	FRA	1	0	defender	https://images.fotmob.com/image_resources/playerimages/1664716.png
-1954	Miha Zajc	1994-07-01	180	SVN	65	2400000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/396949.png
-1955	Vincent Sierro	1995-10-08	184	SUI	43	4500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/634310.png
-1956	Niklas Schmidt	1998-03-01	184	GER	29	3500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/637754.png
-1957	Gabriel Suazo	1997-08-09	180	CHI	13	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/659490.png
-1958	Aron Dønnum	1998-04-20	179	NOR	38	4000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/823293.png
-1959	Cristian Casseres Jr.	2000-01-20	176	VEN	22	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/845943.png
-1960	Yann Gboho	2001-01-14	178	CIV	20	4500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/955411.png
-1961	Shavy Babicka	2000-06-01	179	GAB	24	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1586939.png
-1962	Rafik Messali	2003-04-28	175	ALG	0	40000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1640973.png
-1963	Jaydee Canvot	2006-07-29	175	FRA	0	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1664722.png
-1964	Joshua King	1992-01-15	180	NOR	110	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/185236.png
-1965	Zakaria Aboukhlal	2000-02-18	179	MAR	66	13000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/846761.png
-1966	Frank Magri	1999-09-04	178	CMR	54	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1324358.png
-1967	Noah Edjouma	2005-10-04	182	FRA	9	0	forward	https://images.fotmob.com/image_resources/playerimages/1603990.png
-1968	Anthony Lopes	1990-10-01	184	POR	0	2000000	Keeper	https://images.fotmob.com/image_resources/playerimages/167035.png
-1969	Patrik Carlgren	1992-01-08	188	SWE	0	900000	Keeper	https://images.fotmob.com/image_resources/playerimages/271031.png
-1970	Alban Lafont	1999-01-23	191	FRA	0	12000000	Keeper	https://images.fotmob.com/image_resources/playerimages/698273.png
-1971	Hugo Barbet	2001-11-22	189	FRA	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/1274032.png
-1972	Nicolas Pallois	1987-09-19	190	FRA	17	700000	Center Back	https://images.fotmob.com/image_resources/playerimages/198277.png
-1973	Jean-Charles Castelletto	1995-01-26	185	CMR	15	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/439368.png
-1974	Marcus Regis Coco	1996-06-24	180	GLP	15	2000000	Right Back	https://images.fotmob.com/image_resources/playerimages/606491.png
-1975	Fabien Centonze	1996-01-16	182	FRA	11	3500000	Right Back	https://images.fotmob.com/image_resources/playerimages/660887.png
-1976	Kelvin Amian	1998-02-08	179	FRA	8	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/683473.png
-1977	Nicolas Cozza	1999-01-08	178	FRA	6	3400000	Left Back	https://images.fotmob.com/image_resources/playerimages/865010.png
-1978	Saidou Sow	2002-07-04	185	GUI	4	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1180730.png
-1979	Nathan Zeze	2005-06-17	190	FRA	2	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1429120.png
-1980	Mathieu Acapandie	2004-12-14	182	MAD	0	60000	Right Back	https://images.fotmob.com/image_resources/playerimages/1438316.png
-1981	Sekou Doucoure	2005-04-26	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1685496.png
-1982	Francis Coquelin	1991-05-13	178	FRA	9	1200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/159594.png
-1983	Florent Mollet	1991-11-19	174	FRA	62	2500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/319824.png
-1984	Douglas Augusto	1997-01-13	175	BRA	21	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/671961.png
-1985	Pedro Chirivella	1997-05-23	178	ESP	8	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/680031.png
-1986	Johann Lepenant	2002-10-22	176	FRA	3	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1180481.png
-1987	Dehmaine Assoumani	2005-04-17	183	FRA	1	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1607493.png
-1988	Louis Leroux	2006-01-23	175	FRA	2	50000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1622889.png
-1989	Moses Simon	1995-07-12	168	NGA	84	9500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/467486.png
-1990	Tino Kadewere	1996-01-05	183	ZIM	65	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/666860.png
-1991	Meschack Elia	1997-08-06	173	COD	60	5100000	Striker	https://images.fotmob.com/image_resources/playerimages/694060.png
-1992	Sorba Thomas	1999-08-22	185	WAL	16	4500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/812982.png
-1993	Mostafa Mohamed	1997-11-28	185	EGY	102	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/817500.png
-1994	Matthis Abline	2003-03-28	176	FRA	42	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/1250492.png
-1995	Bahereba Guirassy	2006-08-29	177	FRA	3	0	Right Winger	https://images.fotmob.com/image_resources/playerimages/1670132.png
-1996	Yahia Fofana	2000-08-21	194	CIV	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/873566.png
-1997	Melvin Zinga	2002-03-16	187	CGO	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1177482.png
-1998	Abdoulaye Bamba	1990-04-25	182	CIV	3	500000	Center Back	https://images.fotmob.com/image_resources/playerimages/210400.png
-1999	Florent Hanin	1990-02-04	177	FRA	7	400000	Left Back	https://images.fotmob.com/image_resources/playerimages/210423.png
-2000	Cédric Hountondji	1994-01-19	194	BEN	6	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/473858.png
-2001	Jordan Lefort	1993-06-28	183	FRA	7	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/492116.png
-2002	Carlens Arcus	1996-06-28	180	HAI	6	750000	Right Back	https://images.fotmob.com/image_resources/playerimages/634110.png
-2003	Halid Sabanovic	1999-08-22	182	BIH	5	300000	Right Back	https://images.fotmob.com/image_resources/playerimages/949089.png
-2004	Ousmane Camara	2003-03-06	197	FRA	1	650000	Center Back	https://images.fotmob.com/image_resources/playerimages/1178325.png
-2005	Jacques Ekomié	2003-08-19	179	GAB	1	750000	Left Back	https://images.fotmob.com/image_resources/playerimages/1327156.png
-2006	Emmanuel Biumla	2005-05-08	185	FRA	4	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1428420.png
-2007	Lilian Rao-Lisoa	2000-06-16	178	FRA	3	850000	Right Back	https://images.fotmob.com/image_resources/playerimages/1431818.png
-2008	Yacine Gaya	2004-11-15	184	ALG	1	70000	defender	https://images.fotmob.com/image_resources/playerimages/1466571.png
-2009	Marius Courcoul	2007-01-01	182	FRA	0	0	Right Back	https://images.fotmob.com/image_resources/playerimages/1514645.png
-2010	Marius Louar	2007-03-11	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1688980.png
-2011	Pierrick Capelle	1987-04-15	180	FRA	51	300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/310836.png
-2012	Adrien Hunou	1994-01-19	178	FRA	85	800000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/447107.png
-2013	Jean Aholou	1994-03-20	186	CIV	23	900000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/504314.png
-2014	Haris Belkebla	1994-01-28	177	ALG	10	2000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/561869.png
-2015	Himad Abdelli	1999-11-17	185	ALG	29	4500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/956659.png
-2016	Zinédine Ould Khaled	2000-01-14	195	FRA	4	500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1116196.png
-2017	Yassin Belkhdim	2002-02-14	175	FRA	5	130000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1347791.png
-2018	Zinedine Ferhat	1993-03-01	183	ALG	38	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/525565.png
-2019	Ibrahima Niane	1999-03-11	187	SEN	47	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/848563.png
-2020	Farid El Melali	1997-05-05	168	ALG	24	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/884539.png
-2021	Jim Allevinah	1995-02-27	172	GAB	48	2400000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1011026.png
-2022	Ahmadou Bamba Dieng	2000-03-23	178	SEN	27	4400000	Striker	https://images.fotmob.com/image_resources/playerimages/1230848.png
-2023	Esteban Lepaul	2000-04-18	177	FRA	53	900000	Striker	https://images.fotmob.com/image_resources/playerimages/1280225.png
-2024	Justin-Noel Kalumba	2004-12-25	182	FRA	1	900000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1457823.png
-2025	Sidiki Cherif	2006-12-15	185	FRA	2	150000	Striker	https://images.fotmob.com/image_resources/playerimages/1524069.png
-2026	Amine Moussaoui	2006-12-28	175	FRA	2	0	forward	https://images.fotmob.com/image_resources/playerimages/1688984.png
-2027	Ludovic Butelle	1983-04-03	188	ESP	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/34003.png
-2028	Alexandre Olliero	1996-02-15	193	FRA	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/678767.png
-2029	Yehvann Diouf	1999-11-16	190	SEN	0	10000000	Keeper	https://images.fotmob.com/image_resources/playerimages/766574.png
-2030	Sergio Akieme	1997-12-16	175	EQG	9	7500000	Left Back	https://images.fotmob.com/image_resources/playerimages/713924.png
-2031	Joseph Okumu	1997-05-26	193	KEN	7	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/726442.png
-2032	Cedric Kipre	1996-12-09	196	CIV	11	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/760398.png
-2033	Aurelio Buta	1997-02-10	171	POR	15	5300000	Right Back	https://images.fotmob.com/image_resources/playerimages/767716.png
-2034	Malcolm Jeng	2005-03-09	190	SWE	0	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1457824.png
-2035	Nhoa Sangui	2006-02-27	178	FRA	1	75000	Left Back	https://images.fotmob.com/image_resources/playerimages/1487894.png
-2036	Hiroki Sekine	2002-08-11	187	JPN	0	850000	Right Back	https://images.fotmob.com/image_resources/playerimages/1543415.png
-2037	Abdoul Kone	2005-04-22	192	FRA	1	15000	Right Back	https://images.fotmob.com/image_resources/playerimages/1643776.png
-2038	Teddy Teuma	1993-09-30	176	MLT	57	6500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/720733.png
-2039	Mohamed Daramy	2002-01-07	180	DEN	37	13000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/965349.png
-2040	Reda Khadra	2001-07-04	175	GER	11	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1089922.png
-2041	John Patrick	2003-09-24	192	IRL	2	300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1211445.png
-2042	Mory Gbane	2000-12-25	188	CIV	7	2800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1309372.png
-2043	Yaya Fofana	2004-06-12	180	MLI	10	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1401227.png
-2044	Valentin Atangana Edoa	2005-08-25	173	FRA	3	5500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1439625.png
-2045	Gabriel Moscardo	2005-09-28	185	BRA	3	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1503655.png
-2046	Amadou Koné	2005-05-14	175	MLI	1	600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1572809.png
-2047	Ange Martial Tia	2006-11-20	178	MLI	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1584084.png
-2048	Mohamed Ali Diadie	2004-10-22	175	MTN	1	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1695868.png
-2049	Junya Ito	1993-03-09	176	JPN	81	10000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/604044.png
-2050	Jordan Pefok	1996-04-26	190	USA	103	3200000	Striker	https://images.fotmob.com/image_resources/playerimages/613714.png
-2051	Keito Nakamura	2000-07-28	180	JPN	72	9500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/887704.png
-2052	Oumar Diakité	2003-12-20	188	CIV	28	7000000	Striker	https://images.fotmob.com/image_resources/playerimages/1328540.png
-2053	Mamadou Diakhon	2005-09-22	180	FRA	8	750000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1484998.png
-2054	Hafiz Ibrahim	2005-12-20	175	NGA	10	30000	Striker	https://images.fotmob.com/image_resources/playerimages/1703386.png
-2055	Mathieu Gorgelin	1990-08-05	187	FRA	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/186811.png
-2056	Arthur Desmas	1994-04-07	196	FRA	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/660479.png
-2057	Paul Argney	2006-05-23	186	FRA	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/1487859.png
-2058	Alex Teixeira	2007-02-25	175	FRA	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1735851.png
-2059	Loic Nego	1991-01-15	181	HUN	44	1000000	Right Back	https://images.fotmob.com/image_resources/playerimages/179873.png
-2060	Gautier Lloris	1995-07-18	185	FRA	13	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/420731.png
-2061	Oualid El Hajjam	1991-02-19	180	MAR	9	900000	Left Back	https://images.fotmob.com/image_resources/playerimages/465946.png
-2062	Fodé Ballo	1997-01-03	177	SEN	2	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/800520.png
-2063	Yanis Zouaoui	1998-04-28	183	FRA	10	500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1098243.png
-2064	Timothée Pembélé	2002-09-09	182	FRA	7	2700000	Center Back	https://images.fotmob.com/image_resources/playerimages/1108603.png
-2065	Arouna Sangante	2002-04-12	189	SEN	6	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1244272.png
-2066	Mathéo Bodmer	2004-05-06	179	FRA	1	100000	Center Back	https://images.fotmob.com/image_resources/playerimages/1256209.png
-2067	Étienne Youté Kinkoué	2002-01-14	196	FRA	0	8000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1337979.png
-2068	Stephan Zagadou	2008-10-24	175	FRA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1729826.png
-2069	Abdoulaye Touré	1994-03-03	187	GUI	26	3500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/439366.png
-2070	Daler Kuzyaev	1993-01-15	182	RUS	30	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/524423.png
-2071	Alois Confais	1996-09-07	174	FRA	3	300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/634113.png
-2072	Rassoul Ndiaye	2001-12-11	179	FRA	11	3200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1073905.png
-2073	Yassine Kechta	2002-02-25	174	MAR	9	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1255855.png
-2074	Junior Mwanga	2003-05-11	184	FRA	7	6500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1362622.png
-2075	Ismail Bouneb	2006-06-07	182	FRA	7	75000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1487952.png
-2076	Mahamadou Diawara	2005-02-17	187	FRA	1	2700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1514450.png
-2077	Guy Zohouri	2007-02-10	175	FRA	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1667648.png
-2078	Daren Mosengo	2006-08-11	175	FRA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1667649.png
-2079	André Ayew	1989-12-17	175	GHA	188	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/95955.png
-2080	Ahmed Hassan Koka	1993-03-05	191	EGY	137	1000000	Striker	https://images.fotmob.com/image_resources/playerimages/403003.png
-2081	Yann Kitala	1998-04-09	186	FRA	35	800000	Striker	https://images.fotmob.com/image_resources/playerimages/1074982.png
-2082	Issa Soumaré	2000-10-10	182	SEN	21	900000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1103837.png
-2083	Josué Casimir	2001-09-24	178	GLP	12	4000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1199382.png
-2084	Ilyes Housni	2005-05-14	176	FRA	3	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/1404397.png
-2085	Antoine Joujou	2003-03-12	189	FRA	10	1500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1432421.png
-2086	Andy Logbo	2004-05-06	188	FRA	1	550000	Striker	https://images.fotmob.com/image_resources/playerimages/1482303.png
-2087	Ruben Londja	2006-06-10	175	SUI	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1666469.png
-2088	Noam Jacquet	2006-03-15	175	FRA	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1667650.png
-2089	Ben Bamba	2005-09-16	175	FRA	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1667651.png
-2090	Enzo Kana-Biyik	2007-01-08	175	FRA	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1714514.png
-2091	Hernani Mendes Vaz	2004-09-17	175	POR	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1717608.png
-2092	Brice Maubleu	1989-12-01	191	FRA	0	630000	Keeper	https://images.fotmob.com/image_resources/playerimages/186806.png
-2093	Gautier Larsonneur	1997-02-23	181	FRA	0	5000000	Keeper	https://images.fotmob.com/image_resources/playerimages/673050.png
-2094	Boubacar Fall	2001-02-03	198	SEN	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/1205215.png
-2095	Dennis Appiah	1992-06-09	179	FRA	1	1400000	Right Back	https://images.fotmob.com/image_resources/playerimages/210126.png
-2096	Yunis Abdelhamid	1987-09-28	190	MAR	26	750000	Center Back	https://images.fotmob.com/image_resources/playerimages/289001.png
-2097	Anthony Briancon	1994-11-28	174	FRA	20	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/542775.png
-2098	Léo Pétrot	1997-04-15	188	FRA	7	950000	Left Back	https://images.fotmob.com/image_resources/playerimages/708457.png
-2099	Dylan Batubinsika	1996-02-15	184	COD	12	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/751762.png
-2100	Mickael Nade	1999-03-04	186	FRA	8	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/770271.png
-2101	Maxime Bernauer	1998-07-01	186	FRA	5	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/938542.png
-2102	Pierre Cornud	1996-12-12	177	FRA	2	1300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1050156.png
-2103	Yvann Macon	1998-10-01	176	FRA	8	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1131254.png
-2104	Marwann N'Zuzi	2004-05-16	175	FRA	0	75000	Left Back	https://images.fotmob.com/image_resources/playerimages/1669648.png
-2105	Florian Tardieu	1992-04-22	184	FRA	26	1300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/319305.png
-2106	Lamine Fomba	1998-01-26	175	FRA	11	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/764775.png
-2107	Pierre Ekwah	2002-01-15	189	FRA	6	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1113784.png
-2108	Aimen Moueffek	2001-04-09	179	FRA	5	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1124453.png
-2109	Benjamin Bouchouari	2001-11-13	165	MAR	5	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1174002.png
-2110	Benjamin Old	2002-08-13	173	NZL	14	350000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1257745.png
-2111	Louis Mouton	2002-06-03	180	FRA	8	650000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1329255.png
-2112	Igor Miladinovic	2003-06-08	178	SRB	15	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1392758.png
-2113	Antoine Gauthier	2004-07-01	175	FRA	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1400913.png
-2114	Ibrahima Wadji	1995-05-05	175	SEN	62	1500000	Striker	https://images.fotmob.com/image_resources/playerimages/643663.png
-2115	Ibrahim Sissoko	1995-11-27	192	MLI	76	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/715610.png
-2116	Irvin Cardona	1997-08-08	180	FRA	66	2200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/769931.png
-2117	Zuriko Davitashvili	2001-02-15	175	GEO	55	3500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/966146.png
-2118	Augustine Boakye	2000-11-03	173	GHA	23	2800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1211610.png
-2119	Lucas Stassin	2004-11-29	183	BEL	38	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1398377.png
-2120	Benjamin Lecomte	1991-04-26	184	FRA	0	4000000	Keeper	https://images.fotmob.com/image_resources/playerimages/210114.png
-2121	Dimitry Bertaud	1998-06-06	179	COD	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/634776.png
-2122	Belmin Dizdarevic	2001-08-09	189	BIH	0	250000	keeper	https://images.fotmob.com/image_resources/playerimages/1065634.png
-2123	Nikola Maksimovic	1991-11-25	193	SRB	4	500000	Center Back	https://images.fotmob.com/image_resources/playerimages/253088.png
-2124	Christopher Jullien	1993-03-22	195	FRA	39	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/314437.png
-2125	Issiaga Sylla	1994-01-01	180	GUI	18	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/409193.png
-2126	Falaye Sacko	1995-05-01	178	MLI	2	3500000	Right Back	https://images.fotmob.com/image_resources/playerimages/643652.png
-2127	Kiki Kouyaté	1997-04-15	192	MLI	10	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/789318.png
-2128	Théo Sainte-Luce	1998-10-20	181	FRA	5	2000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/880618.png
-2129	Modibo Sagnan	1999-04-14	187	MLI	10	2400000	Center Back	https://images.fotmob.com/image_resources/playerimages/884272.png
-2130	Becir Omeragic	2002-01-20	187	SUI	1	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/949647.png
-2131	Bamo Meité	2001-06-20	183	CIV	1	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1287489.png
-2132	Enzo Tchato	2002-11-23	182	CMR	2	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1332850.png
-2133	Lucas Mincarelli Davin	2004-01-05	179	FRA	6	1300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1526773.png
-2134	Yael Mouanga	2005-07-23	175	FRA	0	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1643774.png
-2135	Stefan Dzodic	2005-03-15	175	SRB	0	50000	Center Back	https://images.fotmob.com/image_resources/playerimages/1670188.png
-2136	Wilfried Ndollo Bille	2005-04-15	175	CMR	0	0	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1727021.png
-2137	Téji Savanier	1991-12-22	171	FRA	75	10000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/179515.png
-2138	Jordan Ferri	1992-03-12	172	FRA	30	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/210119.png
-2139	Joris Chotard	2001-09-24	179	FRA	3	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1079548.png
-2140	Khalil Fayad	2004-06-09	172	FRA	4	6000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1388749.png
-2141	Rabby Nzingoula	2005-11-25	183	CGO	4	350000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1609064.png
-2142	Nicolas Pays	2003-07-07	175	FRA	12	150000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1610103.png
-2143	Wahbi Khazri	1991-02-08	182	TUN	130	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/166019.png
-2144	Andy Delort	1991-10-09	182	ALG	161	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/183530.png
-2145	Tanguy Coulibaly	2001-02-18	175	FRA	9	2500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1072913.png
-2146	Axel Gueguin	2005-03-24	170	FRA	5	750000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1366624.png
-2147	Othmane Maamma	2005-10-06	180	MAR	10	400000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1579894.png
-2148	Junior Ndiaye	2005-03-29	180	UAE	15	80000	forward	https://images.fotmob.com/image_resources/playerimages/1609215.png
-2149	Glenn Ngosso	2004-01-12	175	CMR	6	0	forward	https://images.fotmob.com/image_resources/playerimages/1667972.png
-2150	Simon Cara	2005-03-31	175	FRA	14	0	forward	https://images.fotmob.com/image_resources/playerimages/1683396.png
-2151	Yann Sommer	1988-12-17	183	SUI	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/41618.png
-2152	Raffaele Di Gennaro	1993-10-03	185	ITA	0	400000	keeper	https://images.fotmob.com/image_resources/playerimages/417743.png
-2153	Josep Martinez	1998-05-27	191	ESP	0	8500000	Keeper	https://images.fotmob.com/image_resources/playerimages/772168.png
-2154	Francesco Acerbi	1988-02-10	190	ITA	29	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/73024.png
-2155	Stefan de Vrij	1992-02-05	189	NED	33	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/188555.png
-2156	Benjamin Pavard	1996-03-28	186	FRA	20	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/611223.png
-2157	Alessandro Bastoni	1999-04-13	190	ITA	8	77000000	Center Back	https://images.fotmob.com/image_resources/playerimages/805451.png
-2158	Yann Aurel Bisseck	2000-11-29	196	GER	16	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/889535.png
-2159	Mike Aidoo	2005-05-30	175	ITA	0	200000	defender	https://images.fotmob.com/image_resources/playerimages/1661190.png
-2160	Matteo Darmian	1989-12-02	182	ITA	24	4500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/46820.png
-2161	Henrikh Mkhitaryan	1989-01-21	177	ARM	210	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/73167.png
-2162	Hakan Calhanoglu	1994-02-08	176	TUR	151	50000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/304733.png
-2163	Piotr Zielinski	1994-05-20	177	POL	75	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/362212.png
-2164	Nicolo Barella	1997-02-07	172	ITA	43	83000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/541820.png
-2165	Denzel Dumfries	1996-04-18	189	NED	51	30000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/593118.png
-2166	Federico Dimarco	1997-11-10	174	ITA	33	62000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/605224.png
-2167	Davide Frattesi	1999-09-22	178	ITA	50	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/815431.png
-2168	Carlos Augusto	1999-01-07	184	BRA	17	20000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/940829.png
-2169	Nicola Zalewski	2002-01-23	175	POL	8	10000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1053714.png
-2170	Kristjan Asllani	2002-03-09	175	ALB	6	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1208969.png
-2171	Valentin Carboni	2005-03-05	178	ARG	5	13000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1347567.png
-2172	Marko Arnautovic	1989-04-19	192	AUT	178	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/110148.png
-2173	Joaquin Correa	1994-08-13	189	ARG	68	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/319631.png
-2174	Mehdi Taremi	1992-07-18	185	IRN	247	10000000	Striker	https://images.fotmob.com/image_resources/playerimages/619506.png
-2175	Marcus Thuram	1997-08-06	188	FRA	109	60000000	Striker	https://images.fotmob.com/image_resources/playerimages/621562.png
-2176	Lautaro Martinez	1997-08-22	174	ARG	215	103000000	Striker	https://images.fotmob.com/image_resources/playerimages/690230.png
-2177	Simone Scuffet	1996-05-31	193	ITA	0	2300000	Keeper	https://images.fotmob.com/image_resources/playerimages/423223.png
-2178	Nikita Contini	1996-05-21	190	ITA	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/517068.png
-2179	Alex Meret	1997-03-22	191	ITA	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/577912.png
-2180	Juan Jesus	1991-06-10	185	BRA	7	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/197352.png
-2181	Leonardo Spinazzola	1993-03-25	185	ITA	11	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/215242.png
-2182	Giovanni Di Lorenzo	1993-08-04	183	ITA	33	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/414906.png
-2183	Amir Rrahmani	1994-02-24	192	KVX	28	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/544693.png
-2184	Pasquale Mazzocchi	1995-07-27	183	ITA	6	4000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/675327.png
-2185	Mathias Olivera	1997-10-31	185	URU	10	25000000	Left Back	https://images.fotmob.com/image_resources/playerimages/729093.png
-2186	Alessandro Buongiorno	1999-06-06	191	ITA	5	40000000	Center Back	https://images.fotmob.com/image_resources/playerimages/823018.png
-2187	Rafa Marin	2002-05-19	191	ESP	4	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1313884.png
-2188	Mattia Esposito	2006-02-12	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1735913.png
-2189	Stanislav Lobotka	1994-11-25	170	SVK	15	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/308517.png
-2190	Philip Billing	1996-06-11	193	DEN	39	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/532743.png
-2191	Andre-Frank Zambo Anguissa	1995-11-16	184	CMR	19	30000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/612863.png
-2192	Scott McTominay	1996-12-08	193	SCO	48	33000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/843099.png
-2193	Billy Gilmour	2001-06-11	170	SCO	8	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/942549.png
-2194	Romelu Lukaku	1993-05-13	190	BEL	401	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/181276.png
-2195	Matteo Politano	1993-08-03	171	ITA	89	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/415539.png
-2196	Giovanni Simeone	1995-07-05	180	ARG	112	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/469615.png
-2197	David Neres	1997-03-03	175	BRA	74	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/793066.png
-2198	Noah Okafor	2000-05-24	185	SUI	56	16000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/915797.png
-2199	Giacomo Raspadori	2000-02-18	172	ITA	49	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/951743.png
-2200	Cyril Ngonge	2000-05-26	179	BEL	37	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/994403.png
-2201	Luis Hasa	2004-01-06	172	ITA	4	1000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1402924.png
-2202	Rui Patricio	1988-02-15	190	POR	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/40604.png
-2203	Francesco Rossi	1991-04-27	193	ITA	1	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/181644.png
-2204	Marco Carnesecchi	2000-07-01	193	ITA	0	20000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1013021.png
-2205	Matevz Dajcar	2002-02-05	190	SVN	0	160000	keeper	https://images.fotmob.com/image_resources/playerimages/1337192.png
-2206	Paolo Vismara	2003-03-28	195	ITA	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/1594898.png
-2207	Rafael Toloi	1990-10-10	185	ITA	37	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/127374.png
-2208	Juan Cuadrado	1988-05-26	179	COL	66	1200000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/155066.png
-2209	Davide Zappacosta	1992-06-11	185	ITA	27	7000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/244811.png
-2210	Berat Djimsiti	1993-02-19	190	ALB	17	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/260964.png
-2211	Sead Kolasinac	1993-06-20	183	BIH	18	9500000	Center Back	https://images.fotmob.com/image_resources/playerimages/304345.png
-2212	Stefan Posch	1997-05-14	190	AUT	22	16000000	Right Back	https://images.fotmob.com/image_resources/playerimages/557325.png
-2213	Raoul Bellanova	2000-05-17	185	ITA	3	16000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/902651.png
-2214	Isak Hien	1999-01-13	191	SWE	6	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/939780.png
-2215	Odilon Kossounou	2001-01-04	188	CIV	2	36000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1014496.png
-2216	Giorgio Scalvini	2003-12-11	194	ITA	5	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1202358.png
-2217	Marco Palestra	2005-03-03	186	ITA	4	1300000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1473806.png
-2218	Tommaso Del Lungo	2003-11-21	186	ITA	4	300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1489556.png
-2219	Relja Obric	2006-04-11	177	SVN	2	500000	defender	https://images.fotmob.com/image_resources/playerimages/1692456.png
-2220	Marten de Roon	1991-03-29	185	NED	36	7300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/198559.png
-2221	Mario Pasalic	1995-02-09	186	CRO	106	16000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/446266.png
-2222	Marco Brescianini	2000-01-20	188	ITA	14	3300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/950596.png
-2223	Éderson	1999-07-07	183	BRA	23	44000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/957203.png
-2224	Lazar Samardzic	2002-02-24	184	SRB	25	23000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1050178.png
-2225	Matteo Ruggeri	2002-07-11	179	ITA	2	23000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1051097.png
-2226	Daniel Maldini	2001-10-11	188	ITA	12	6500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1072054.png
-2227	Ibrahim Sulemana	2003-05-22	179	GHA	2	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1396375.png
-2228	Alberto Manzoni	2005-06-25	178	ITA	0	250000	midfielder	https://images.fotmob.com/image_resources/playerimages/1591993.png
-2229	Federico Steffanoni	2008-09-04	180	ITA	0	25000	midfielder	https://images.fotmob.com/image_resources/playerimages/1682106.png
-2230	Ademola Lookman	1997-10-20	174	NGA	95	58000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/690516.png
-2231	Gianluca Scamacca	1999-01-01	195	ITA	88	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/721089.png
-2232	Mateo Retegui	1999-04-29	186	ITA	88	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/905546.png
-2233	Charles De Ketelaere	2001-03-10	192	BEL	56	40000000	Striker	https://images.fotmob.com/image_resources/playerimages/1095432.png
-2234	Mattia Perin	1992-11-10	188	ITA	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/181910.png
-2235	Carlo Pinsoglio	1990-03-16	192	ITA	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/196074.png
-2236	Michele Di Gregorio	1997-07-27	187	ITA	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/766062.png
-2237	Lloyd Kelly	1998-10-06	190	ENG	5	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/819215.png
-2238	Gleison Bremer	1997-03-18	188	BRA	22	55000000	Center Back	https://images.fotmob.com/image_resources/playerimages/857269.png
-2239	Andrea Cambiaso	2000-02-20	182	ITA	8	40000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1078846.png
-2240	Juan Cabal	2001-01-08	186	COL	1	8500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1083562.png
-2241	Pierre Kalulu	2000-06-05	182	FRA	6	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1131217.png
-2242	Federico Gatti	1998-06-24	190	ITA	13	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1189288.png
-2243	Renato Veiga	2003-07-29	188	POR	9	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1343750.png
-2244	Alberto Costa	2003-09-29	186	POR	4	12000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1387439.png
-2245	Jonas Rouhi	2004-01-07	183	SWE	2	400000	Left Back	https://images.fotmob.com/image_resources/playerimages/1427017.png
-2246	Nicolo Savona	2003-03-19	192	ITA	4	7300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1622290.png
-2247	Niccolo Rizzo	2007-07-19	192	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1698703.png
-2248	Manuel Locatelli	1998-01-08	186	ITA	20	35000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/624166.png
-2249	Douglas Luiz	1998-05-09	175	BRA	28	47000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/787350.png
-2250	Weston McKennie	1998-08-28	185	USA	34	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/848266.png
-2251	Teun Koopmeiners	1998-02-28	186	NED	86	55000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/866516.png
-2252	Khéphren Thuram-Ulien	2001-03-26	191	FRA	16	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/980793.png
-2253	Vasilije Adzic	2006-05-12	185	MNE	23	650000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1382375.png
-2254	Filippo Pagnucco	2006-02-09	180	ITA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1697407.png
-2255	Arkadiusz Milik	1994-02-28	186	POL	192	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/277460.png
-2256	Dusan Vlahovic	2000-01-28	190	SRB	127	62000000	Striker	https://images.fotmob.com/image_resources/playerimages/737857.png
-2257	Randal Kolo Muani	1998-12-05	187	FRA	94	32000000	Striker	https://images.fotmob.com/image_resources/playerimages/823825.png
-2258	Nicolás González	1998-04-06	180	ARG	81	40000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/841672.png
-2259	Timothy Weah	2000-02-22	185	USA	40	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/889536.png
-2260	Chico Conceicao	2002-12-14	170	POR	33	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1185336.png
-2261	Samuel Mbangula	2004-01-16	171	BEL	8	250000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1402900.png
-2262	Kenan Yildiz	2005-05-04	185	TUR	19	45000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1412132.png
-2263	Diego Pugno	2006-07-07	174	ITA	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1697406.png
-2264	Lukasz Skorupski	1991-05-05	187	POL	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/178732.png
-2265	Federico Ravaglia	1999-11-11	190	ITA	0	900000	Keeper	https://images.fotmob.com/image_resources/playerimages/793041.png
-2266	Nicola Bagnolini	2004-03-14	193	ITA	0	220000	keeper	https://images.fotmob.com/image_resources/playerimages/1301935.png
-2267	Massimo Pessina	2007-12-25	175	ITA	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1696050.png
-2268	Lorenzo De Silvestri	1988-05-23	185	ITA	33	450000	Right Back	https://images.fotmob.com/image_resources/playerimages/25587.png
-2269	Charalambos Lykogiannis	1993-10-22	186	GRE	17	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/395914.png
-2270	Davide Calabria	1996-12-06	176	ITA	10	17000000	Right Back	https://images.fotmob.com/image_resources/playerimages/612755.png
-2271	Martin Erlic	1998-01-24	192	CRO	9	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/616170.png
-2272	Nicolo Casale	1998-02-14	191	ITA	2	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/814398.png
-2273	Jhon Lucumi	1998-06-26	185	COL	4	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/860913.png
-2274	Sam Beukema	1998-11-17	188	NED	19	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/873573.png
-2275	Juan Miranda	2000-01-19	185	ESP	21	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/873956.png
-2276	Emil Holm	2000-05-13	191	SWE	17	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1014630.png
-2277	Oussama El Azzouzi	2001-05-29	189	MAR	5	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1283469.png
-2278	Remo Freuler	1992-04-15	181	SUI	55	7000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/201704.png
-2279	Nikola Moro	1998-03-12	183	CRO	39	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/641595.png
-2280	Jens Odgaard	1999-03-31	188	DEN	58	4200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/689680.png
-2281	Tommaso Pobega	1999-07-15	188	ITA	29	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/790732.png
-2282	Michel Aebischer	1997-01-06	185	SUI	17	10000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/792756.png
-2283	Lewis Ferguson	1999-08-24	181	SCO	51	28000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/888921.png
-2284	Andri Fannar Baldursson	2002-01-10	178	ISL	4	2300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/937034.png
-2285	Nicolo Cambiaghi	2000-12-28	173	ITA	17	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1044029.png
-2286	Giovanni Fabbian	2003-01-14	186	ITA	21	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1276505.png
-2287	Riccardo Orsolini	1997-01-24	183	ITA	84	20000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/661761.png
-2288	Thijs Dallinga	2000-08-03	190	NED	79	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/885085.png
-2289	Dan Ndoye	2000-10-25	181	SUI	47	28000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1022649.png
-2290	Santiago Castro	2004-09-18	175	ARG	23	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/1282008.png
-2291	Benjamin Dominguez	2003-09-19	172	ARG	14	5300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1316088.png
-2292	Estanis Pedrola	2003-08-24	185	ESP	12	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1321603.png
-2293	Ivan Provedel	1994-03-17	192	ITA	2	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/364822.png
-2294	Christos Mandas	2001-09-17	185	GRE	0	5000000	Keeper	https://images.fotmob.com/image_resources/playerimages/915156.png
-2295	Alessio Furlanetto	2002-02-07	191	ITA	0	55000	keeper	https://images.fotmob.com/image_resources/playerimages/1050325.png
-2296	Davide Renzetti	2006-06-09	194	ITA	0	65000	keeper	https://images.fotmob.com/image_resources/playerimages/1444195.png
-2297	Elseid Hysaj	1994-02-02	182	ALB	6	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/293160.png
-2298	Patric	1993-04-17	184	ESP	10	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/358149.png
-2299	Alessio Romagnoli	1995-01-12	185	ITA	23	19000000	Center Back	https://images.fotmob.com/image_resources/playerimages/362195.png
-2300	Samuel Gigot	1993-10-12	187	FRA	30	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/478112.png
-2301	Adam Marusic	1992-10-17	185	MNE	43	4500000	Right Back	https://images.fotmob.com/image_resources/playerimages/478447.png
-2302	Manuel Lazzari	1993-11-29	174	ITA	10	5000000	Right Back	https://images.fotmob.com/image_resources/playerimages/662205.png
-2303	Luca Pellegrini	1999-03-07	178	ITA	1	4500000	Left Back	https://images.fotmob.com/image_resources/playerimages/807148.png
-2304	Nuno Tavares	2000-01-26	183	POR	10	12000000	Left Back	https://images.fotmob.com/image_resources/playerimages/957118.png
-2305	Mario Gila	2000-08-29	189	ESP	7	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1106074.png
-2306	Oliver Provstgaard	2003-06-04	194	DEN	5	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1333331.png
-2307	Filipe Bordon	2005-06-24	192	BRA	0	300000	defender	https://images.fotmob.com/image_resources/playerimages/1574191.png
-2308	Alessandro Milani	2005-06-14	175	VEN	0	200000	defender	https://images.fotmob.com/image_resources/playerimages/1667740.png
-2309	Matteo Zazza	2005-07-08	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1709057.png
-2310	Pedro Rodriguez	1987-07-28	169	ESP	195	1500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/150250.png
-2311	Matias Vecino	1991-08-24	189	URU	48	3000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/206322.png
-2312	Toma Basic	1996-11-25	189	CRO	24	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/651435.png
-2313	Matteo Guendouzi	1999-04-14	185	FRA	20	28000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/800609.png
-2314	Boulaye Dia	1996-11-16	180	SEN	89	12000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/972120.png
-2315	Nicolo Rovella	2001-12-04	179	ITA	4	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1020963.png
-2316	Fisayo Dele-Bashiru	2001-02-06	176	NGA	22	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1091907.png
-2317	Arijon Ibrahimovic	2005-12-11	179	GER	12	4100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1327150.png
-2318	Reda Belahyane	2004-06-01	169	MAR	3	10000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1388071.png
-2319	Cristo Munoz	2005-02-01	175	ESP	0	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1680548.png
-2320	Mattia Zaccagni	1995-06-16	176	ITA	50	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/541555.png
-2321	Valentin Castellanos	1998-10-03	178	ARG	96	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/823658.png
-2322	André Anderson	1999-09-23	180	BRA	7	600000	Left Winger	https://images.fotmob.com/image_resources/playerimages/957984.png
-2323	Gustav Isaksen	2001-04-19	178	DEN	52	17000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1016093.png
-2324	Tijjani Noslin	1999-07-07	180	NED	20	13000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1282285.png
-2325	Loum Tchaouna	2003-09-08	180	FRA	30	7500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1283034.png
-2326	Mahamadou Balde	2004-01-01	183	ESP	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1709058.png
-2327	Pierluigi Gollini	1995-03-18	193	ITA	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/553849.png
-2328	Mile Svilar	1999-08-27	189	SRB	0	17000000	Keeper	https://images.fotmob.com/image_resources/playerimages/768474.png
-2329	Renato Marin	2006-07-10	193	ITA	0	550000	keeper	https://images.fotmob.com/image_resources/playerimages/1602252.png
-2330	Mats Hummels	1988-12-16	192	GER	62	5300000	Center Back	https://images.fotmob.com/image_resources/playerimages/36388.png
-2331	Gianluca Mancini	1996-04-17	190	ITA	25	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/588687.png
-2332	Victor Nelsson	1998-10-14	185	DEN	8	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/776594.png
-2333	Evan N'Dicka	1999-08-20	192	CIV	13	28000000	Center Back	https://images.fotmob.com/image_resources/playerimages/787242.png
-2334	Mehmet Zeki Celik	1997-02-17	180	TUR	14	7000000	Right Back	https://images.fotmob.com/image_resources/playerimages/867225.png
-2335	Saud Abdulhamid	1999-07-18	171	KSA	11	4000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1002617.png
-2336	Anass Salah-Eddine	2002-01-18	179	NED	5	5200000	Left Back	https://images.fotmob.com/image_resources/playerimages/1050838.png
-2337	Devyne Rensch	2003-01-18	179	NED	15	11500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1180321.png
-2338	Buba Sangare	2007-08-06	172	ESP	0	1300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1583872.png
-2339	Leandro Paredes	1994-06-29	180	ARG	39	5300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/237606.png
-2340	Bryan Cristante	1995-03-03	186	ITA	38	15000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/299799.png
-2341	Paulo Dybala	1993-11-15	177	ARG	199	10000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/325916.png
-2342	Lorenzo Pellegrini	1996-06-19	186	ITA	75	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/540307.png
-2343	Angelino	1997-01-04	170	ESP	22	5000000	Left Back	https://images.fotmob.com/image_resources/playerimages/603537.png
-2344	Kouadio Koné	2001-05-17	180	FRA	15	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1016132.png
-2345	Lucas Gourna-Douath	2003-08-05	185	FRA	4	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1137106.png
-2346	Tommaso Baldanzi	2003-03-23	170	ITA	16	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1200591.png
-2347	Matias Soulé	2003-04-15	176	ARG	19	26000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1280082.png
-2348	Niccolo Pisilli	2004-09-23	180	ITA	7	14000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1451196.png
-2349	Stephan El Shaarawy	1992-10-27	178	ITA	117	5500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/161328.png
-2350	Eldor Shomurodov	1995-06-29	190	UZB	96	6000000	Striker	https://images.fotmob.com/image_resources/playerimages/619513.png
-2351	Artem Dovbyk	1997-06-21	189	UKR	133	36000000	Striker	https://images.fotmob.com/image_resources/playerimages/655696.png
-2352	Alexis Saelemaekers	1999-06-27	180	BEL	24	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/921341.png
-2353	David De Gea	1990-11-07	192	ESP	0	5300000	Keeper	https://images.fotmob.com/image_resources/playerimages/182917.png
-2354	Pietro Terracciano	1990-03-08	192	ITA	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/281762.png
-2355	Tommaso Martinelli	2006-01-06	194	ITA	0	1300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1420260.png
-2356	Pablo Mari	1993-08-31	191	ESP	21	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/299981.png
-2357	Robin Gosens	1994-07-05	181	GER	56	12000000	Left Back	https://images.fotmob.com/image_resources/playerimages/518346.png
-2358	Dodo	1998-11-17	166	BRA	8	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/750734.png
-2359	Marin Pongracic	1997-09-11	189	CRO	3	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/831474.png
-2360	Luca Ranieri	1999-04-23	185	ITA	9	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/935406.png
-2361	Fabiano Parisi	2000-11-09	178	ITA	9	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1093285.png
-2362	Pietro Comuzzo	2005-02-20	183	ITA	0	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1529222.png
-2363	Matias Moreno	2003-09-24	193	ARG	0	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1605748.png
-2364	Leonardo Baroncelli	2005-08-13	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1669633.png
-2365	Eddy Kouadio	2006-05-07	191	CIV	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1676901.png
-2366	Danilo Cataldi	1994-08-06	180	ITA	19	6500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/362120.png
-2367	Rolando Mandragora	1997-06-29	183	ITA	27	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/577911.png
-2368	Albert Gudmundsson	1997-06-15	177	ISL	113	30000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/665188.png
-2369	Michael Folorunsho	1998-02-07	180	ITA	33	9000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/822440.png
-2370	Yacine Adli	2000-07-29	186	FRA	22	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/846002.png
-2371	Nicolo Fagioli	2001-02-12	178	ITA	11	22000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/951712.png
-2372	Lucas Beltran	2001-03-29	176	ARG	44	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/974755.png
-2373	Edoardo Bove	2002-05-16	179	ITA	6	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1212866.png
-2374	Cher Ndour	2004-07-27	190	ITA	11	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1246009.png
-2375	Amir Richardson	2002-01-24	195	MAR	9	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1255860.png
-2376	Moise Kean	2000-02-28	182	ITA	89	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/747926.png
-2377	Nicolo Zaniolo	1999-07-02	190	ITA	40	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/818893.png
-2378	Andrea Colpani	1999-05-11	184	ITA	21	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/937462.png
-2379	Maat Caprini	2006-02-11	175	ITA	0	60000	forward	https://images.fotmob.com/image_resources/playerimages/1639457.png
-2380	Marco Sportiello	1992-05-10	181	ITA	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/212630.png
-2381	Mike Maignan	1995-07-03	187	FRA	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/466439.png
-2382	Lorenzo Torriani	2005-01-31	197	ITA	0	10000	Keeper	https://images.fotmob.com/image_resources/playerimages/1642393.png
-2383	Kyle Walker	1990-05-28	178	ENG	13	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/159833.png
-2384	Alessandro Florenzi	1991-03-11	173	ITA	49	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/264842.png
-2385	Theo Hernández	1997-10-06	184	FRA	39	52000000	Left Back	https://images.fotmob.com/image_resources/playerimages/724371.png
-2386	Fikayo Tomori	1997-12-19	185	ENG	11	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/749662.png
-2387	Emerson Royal	1999-01-14	183	BRA	11	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/797908.png
-2388	Matteo Gabbia	1999-10-21	185	ITA	10	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/844996.png
-2389	Strahinja Pavlovic	2001-05-24	194	SRB	15	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1048023.png
-2390	Malick Thiaw	2001-08-08	191	GER	6	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1137407.png
-2391	Filippo Terracciano	2003-02-08	181	ITA	0	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1163501.png
-2392	Ruben Loftus-Cheek	1996-01-23	191	ENG	37	30000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/604982.png
-2393	Joao Félix	1999-11-10	180	POR	96	33000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/794427.png
-2394	Tijjani Reijnders	1998-07-29	185	NED	55	50000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/868344.png
-2395	Youssouf Fofana	1999-01-10	185	FRA	20	28000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/954621.png
-2396	Yunus Musah	2002-11-29	183	USA	10	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1137272.png
-2397	Warren Bondo	2003-09-15	177	FRA	4	7000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1209987.png
-2398	Luka Jovic	1997-12-23	181	SRB	117	6000000	Striker	https://images.fotmob.com/image_resources/playerimages/463291.png
-2399	Christian Pulisic	1998-09-18	178	USA	109	52000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/688295.png
-2400	Samuel Chukwueze	1999-05-22	182	NGA	58	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/688300.png
-2401	Tammy Abraham	1997-10-02	190	ENG	151	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/749661.png
-2402	Rafael Leao	1999-06-10	188	POR	94	85000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/848844.png
-2403	Riccardo Sottil	1999-06-03	180	ITA	23	6000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/933817.png
-2404	Santiago Gimenez	2001-04-18	183	MEX	93	38000000	Striker	https://images.fotmob.com/image_resources/playerimages/954092.png
-2405	Alex Jimenez	2005-05-08	177	ESP	0	0	Right Winger	https://images.fotmob.com/image_resources/playerimages/1526689.png
-2406	Francesco Camarda	2008-03-10	175	ITA	17	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1554575.png
-2407	Antonio Donnarumma	1990-07-07	192	ITA	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/212772.png
-2408	Alberto Paleari	1992-08-29	193	ITA	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/415137.png
-2409	Vanja Milinkovic-Savic	1997-02-20	202	SRB	0	8500000	Keeper	https://images.fotmob.com/image_resources/playerimages/543021.png
-2410	Cristiano Biraghi	1992-09-01	186	ITA	20	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/239350.png
-2411	Guillermo Maripan	1994-05-06	185	CHI	21	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/402830.png
-2412	Adam Masina	1994-01-02	189	MAR	10	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/500502.png
-2413	Perr Schuurs	1999-11-26	193	NED	22	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/726127.png
-2414	Sebastian Walukiewicz	2000-04-05	188	POL	3	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/860592.png
-2415	Saul Coco	1999-02-09	188	EQG	8	8000000	Center Back	https://images.fotmob.com/image_resources/playerimages/941953.png
-2416	Ali Dembélé	2004-01-05	184	FRA	1	350000	Right Back	https://images.fotmob.com/image_resources/playerimages/1429871.png
-2417	Cornelius Olsson	2006-02-27	190	DEN	1	0	defender	https://images.fotmob.com/image_resources/playerimages/1436878.png
-2418	Valentino Lazaro	1996-03-24	180	AUT	28	4000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/321140.png
-2419	Karol Linetty	1995-02-02	176	POL	31	4000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/361403.png
-2420	Adrien Tamèze	1994-02-04	180	FRA	11	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/426393.png
-2421	Nikola Vlasic	1997-10-04	178	CRO	76	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/557677.png
-2422	Borna Sosa	1998-01-21	186	CRO	8	8000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/622091.png
-2423	Marcus Holmgren Pedersen	2000-07-16	183	NOR	4	5200000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/935622.png
-2424	Samuele Ricci	2001-08-21	174	ITA	10	25000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/941656.png
-2425	Ivan Ilic	2001-03-17	182	SRB	21	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1036182.png
-2426	Cesare Casadei	2003-01-10	192	ITA	16	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1339372.png
-2427	Senan Mullen	2005-02-28	175	IRL	0	25000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1345315.png
-2428	Gvidas Gineitis	2004-04-15	187	LTU	6	1950000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1421505.png
-2429	Duvan Zapata	1991-04-01	186	COL	178	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/116555.png
-2430	Antonio Sanabria	1996-03-04	180	PAR	87	9000000	Striker	https://images.fotmob.com/image_resources/playerimages/474448.png
-2431	Che Adams	1996-07-13	178	SCO	117	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/599353.png
-2432	Yann Karamoh	1998-07-08	185	FRA	36	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/686102.png
-2433	Eljif Elmas	1999-09-24	182	MKD	51	14000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/741049.png
-2434	Emirhan Ilkhan	2004-06-01	175	TUR	3	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1301633.png
-2435	Amine Salama	2000-07-18	192	FRA	5	2000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1332549.png
-2436	Zanos Savva	2005-11-26	191	CYP	3	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/1357400.png
-2437	Alieu Njie	2005-05-14	185	SWE	1	350000	Striker	https://images.fotmob.com/image_resources/playerimages/1607014.png
-2438	Alessio Raballo	2006-09-09	186	ITA	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1702418.png
-2439	Daniele Padelli	1985-10-25	191	ITA	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/42692.png
-2440	Maduka Okoye	1999-08-28	197	NGA	0	4500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1091193.png
-2441	Razvan Sava	2002-06-21	194	ROU	0	2000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1132319.png
-2442	Edoardo Piana	2003-09-29	197	ITA	0	55000	Keeper	https://images.fotmob.com/image_resources/playerimages/1146636.png
-2443	Christian Kabasele	1991-02-24	188	BEL	31	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/149219.png
-2444	Lautaro Gianetti	1993-11-13	184	ARG	5	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/315235.png
-2445	Jaka Bijol	1999-02-05	190	SVN	16	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/861805.png
-2446	Oumar Solet	2000-02-07	192	FRA	7	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/866708.png
-2447	Souleymane Touré	2003-03-28	206	FRA	5	7200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1180547.png
-2448	Thomas Kristensen	2002-01-17	198	DEN	3	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1190029.png
-2449	Matteo Palma	2008-03-13	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1645922.png
-2450	Jesper Karlström	1995-06-21	182	SWE	23	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/322003.png
-2451	Hassane Kamara	1994-03-05	168	CIV	30	5000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/488415.png
-2452	Sandi Lovric	1998-03-28	180	SVN	40	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/557346.png
-2453	Kingsley Ehizibue	1995-05-25	187	NED	12	3000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/586474.png
-2454	Martin Payero	1998-09-11	183	ARG	12	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/874621.png
-2455	Jurgen Ekkelenkamp	2000-04-05	184	NED	48	4600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/934156.png
-2456	Jordan Zemura	1999-11-14	173	ZIM	5	6500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/982633.png
-2457	Oier Zarraga	1999-01-04	175	ESP	16	2500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1106916.png
-2458	Rui Modesto	1999-10-07	180	ANG	27	1800000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1188665.png
-2459	Simone Pafundi	2006-03-14	166	ITA	11	8500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1366034.png
-2460	Arthur Atta	2003-01-14	189	FRA	7	950000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1428426.png
-2461	David Pejicic	2007-06-14	182	SVN	4	950000	midfielder	https://images.fotmob.com/image_resources/playerimages/1480713.png
-2462	Alexis Sánchez	1988-12-19	169	CHI	261	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/50047.png
-2463	Florian Thauvin	1993-01-26	180	FRA	130	3600000	Striker	https://images.fotmob.com/image_resources/playerimages/254308.png
-2464	Keinan Davis	1998-02-13	191	ENG	22	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/724368.png
-2465	Brenner da Silva	2000-01-16	175	BRA	59	8000000	Striker	https://images.fotmob.com/image_resources/playerimages/856464.png
-2466	Lorenzo Lucca	2000-09-10	201	ITA	51	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/1212630.png
-2467	Iker Bravo	2005-01-13	184	ESP	10	510000	Striker	https://images.fotmob.com/image_resources/playerimages/1308892.png
-2468	Damian Pizarro	2005-03-28	187	CHI	13	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/1335154.png
-2469	Nicola Leali	1993-02-17	188	ITA	0	700000	Keeper	https://images.fotmob.com/image_resources/playerimages/213299.png
-2470	Benjamin Siegrist	1992-01-31	194	SUI	0	600000	Keeper	https://images.fotmob.com/image_resources/playerimages/265006.png
-2471	Daniele Sommariva	1997-07-18	186	ITA	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/577914.png
-2472	Stefano Sabelli	1993-01-13	180	ITA	6	1300000	Right Back	https://images.fotmob.com/image_resources/playerimages/364104.png
-2473	Mattia Bani	1993-12-10	188	ITA	11	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/415017.png
-2474	Aaron Martin Caricol	1997-04-22	180	ESP	9	6000000	Left Back	https://images.fotmob.com/image_resources/playerimages/684981.png
-2475	Johan Vásquez	1998-10-22	185	MEX	13	0	Center Back	https://images.fotmob.com/image_resources/playerimages/914103.png
-2476	Koni De Winter	2002-06-12	188	BEL	5	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1200630.png
-2477	Brooke Norton-Cuffy	2004-01-12	181	ENG	5	4500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1214915.png
-2478	Sebastian Otoa	2004-05-13	198	DEN	2	600000	Center Back	https://images.fotmob.com/image_resources/playerimages/1404077.png
-2479	Alan Matturro	2004-10-11	189	URU	3	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1412942.png
-2480	Matteo Barbini	2006-12-11	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1729335.png
-2481	Milan Badelj	1989-02-25	186	CRO	51	850000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/141699.png
-2482	Morten Thorsby	1996-05-05	186	NOR	32	3700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/439148.png
-2483	Ruslan Malinovsky	1993-05-04	180	UKR	93	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/459658.png
-2484	Morten Frendrup	2001-04-07	178	DEN	10	18000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/921543.png
-2485	Junior Messias	1991-05-13	174	BRA	34	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/1003368.png
-2486	Jean Onana	2000-01-08	189	CMR	6	3200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1027740.png
-2487	Patrizio Masini	2001-01-27	182	ITA	13	650000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1189223.png
-2488	Lysandros Papastylianou	2005-11-29	187	CYP	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1394618.png
-2489	Hugo Cuenca	2005-01-08	183	PAR	0	130000	midfielder	https://images.fotmob.com/image_resources/playerimages/1515132.png
-2490	Lior Kasa	2005-09-27	185	ISR	0	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1618922.png
-2491	Honest Ahanor	2008-02-23	184	ITA	0	0	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1669629.png
-2492	Filippo Carbone	2006-12-29	175	ITA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1729333.png
-2493	Mario Balotelli	1990-08-12	189	ITA	200	600000	Striker	https://images.fotmob.com/image_resources/playerimages/108808.png
-2494	Caleb Ekuban	1994-03-23	188	GHA	73	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/424614.png
-2495	Maxwel Cornet	1996-09-27	179	CIV	84	8000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/426880.png
-2496	Andrea Pinamonti	1999-05-19	186	ITA	65	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/750030.png
-2497	Alessandro Zanoli	2000-10-03	188	ITA	4	5000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/916710.png
-2498	Vitor Oliveira	2000-03-15	178	POR	52	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1215057.png
-2499	Fabio Miretti	2003-08-03	179	ITA	15	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1280080.png
-2500	Ifenna Dorgu	2006-08-23	175	DEN	6	0	Striker	https://images.fotmob.com/image_resources/playerimages/1523821.png
-2501	Jeff Ekhator	2006-11-11	175	ITA	4	850000	Striker	https://images.fotmob.com/image_resources/playerimages/1669628.png
-2502	Joi Xheto Nuredini	2007-08-05	175	ALB	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1729334.png
-2503	Pepe Reina	1982-08-31	188	ESP	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/30660.png
-2504	Mauro Vigorito	1990-05-22	187	ITA	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/111741.png
-2505	Jean Butez	1995-06-08	188	FRA	1	4200000	Keeper	https://images.fotmob.com/image_resources/playerimages/560939.png
-2506	Pierre Bolchini	1999-02-27	200	ITA	0	55000	keeper	https://images.fotmob.com/image_resources/playerimages/1289626.png
-2507	Alberto Moreno	1992-07-05	171	ESP	20	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/314605.png
-2508	Marc-Oliver Kempf	1995-01-28	186	GER	25	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/355356.png
-2509	Edoardo Goldaniga	1993-11-02	188	ITA	15	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/362121.png
-2510	Mergim Vojvoda	1995-02-01	187	KVX	9	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/560945.png
-2511	Alessio Iovine	1991-02-01	174	ITA	23	300000	Right Back	https://images.fotmob.com/image_resources/playerimages/566789.png
-2512	Alberto Dossena	1998-10-13	188	ITA	7	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/822789.png
-2513	Ignace Van Der Brempt	2002-04-01	187	BEL	6	3700000	Right Back	https://images.fotmob.com/image_resources/playerimages/1082597.png
-2514	Ivan Smolcic	2000-08-17	181	CRO	8	2000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1353289.png
-2515	Álex Valle	2004-04-25	178	ESP	0	2900000	Left Back	https://images.fotmob.com/image_resources/playerimages/1384881.png
-2516	Sven Lesjak	2006-08-23	190	CRO	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1606869.png
-2517	William Feola	2006-01-04	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1648615.png
-2518	Fellipe Jack	2006-01-12	187	BRA	0	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1677221.png
-2519	Alessio Chiesa	2006-06-18	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1695978.png
-2520	Sergi Roberto	1992-02-07	178	ESP	33	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/212472.png
-2521	Dele Alli	1996-04-11	188	ENG	97	2400000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/363333.png
-2522	Maxence Caqueret	2000-02-15	174	FRA	19	23000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/846000.png
-2523	Matthias Braunöder	2002-03-27	173	AUT	9	2300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1073496.png
-2524	Lucas Da Cunha	2001-06-09	174	FRA	27	7000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1076647.png
-2525	Yannik Engelhardt	2001-02-07	184	GER	8	2600000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1269497.png
-2526	Maximo Perrone	2003-01-07	178	ARG	5	9500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1336582.png
-2527	Nico Paz	2004-09-08	176	ARG	20	23000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1347574.png
-2528	Naj Razi	2006-10-28	175	IRL	4	350000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1469649.png
-2529	Giuseppe Mazzaglia	2006-04-20	180	ITA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1599671.png
-2530	Francesco Andrealli	2007-08-05	175	ITA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1692655.png
-2531	Alessandro Gabrielloni	1994-07-10	178	ITA	41	950000	Striker	https://images.fotmob.com/image_resources/playerimages/566776.png
-2532	Jonathan Ikoné	1998-05-02	175	FRA	58	8000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/637745.png
-2533	Patrick Cutrone	1998-01-03	184	ITA	85	6000000	Striker	https://images.fotmob.com/image_resources/playerimages/639671.png
-2534	Gabriel Strefezza	1997-04-18	170	BRA	41	6500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/836436.png
-2535	Anastasios Douvikas	1999-08-02	184	GRE	77	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/873270.png
-2536	Alieu Fadera	2001-11-03	179	GAM	19	2400000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1159233.png
-2537	Iván Azon	2002-12-24	181	ESP	27	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1203946.png
-2538	Assane Diao	2005-09-07	185	SEN	18	27000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1434889.png
-2539	Federico Chinetti	2005-11-04	175	ITA	0	70000	forward	https://images.fotmob.com/image_resources/playerimages/1592431.png
-2540	Alessandro Berardi	1991-01-16	185	ITA	0	75000	Keeper	https://images.fotmob.com/image_resources/playerimages/213330.png
-2541	Simone Perilli	1995-01-07	184	ITA	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/364515.png
-2542	Lorenzo Montipo	1996-02-20	191	ITA	0	4500000	Keeper	https://images.fotmob.com/image_resources/playerimages/491784.png
-2543	Federico Magro	2005-01-10	189	ITA	0	300000	keeper	https://images.fotmob.com/image_resources/playerimages/1398126.png
-2544	Marco Davide Faraoni	1991-10-25	180	ITA	28	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/109338.png
-2545	Pawel Dawidowicz	1995-05-20	188	POL	8	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/406505.png
-2546	Martin Frese	1998-01-04	179	DEN	13	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/824623.png
-2547	Domagoj Bradaric	1999-12-10	178	CRO	7	5000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/921594.png
-2548	Flavius Daniliuc	2001-04-27	186	AUT	2	7500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1072472.png
-2549	Daniel Oyegoke	2003-01-03	178	ENG	2	350000	Right Back	https://images.fotmob.com/image_resources/playerimages/1098817.png
-2550	Luan Patrick	2002-01-20	190	BRA	0	1000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1118195.png
-2551	Jackson Tchatchoua	2001-09-14	186	CMR	4	4000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1210943.png
-2552	Nicolas Valentini	2001-04-06	184	ARG	3	4300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1249665.png
-2553	Yllan Okou	2002-12-23	184	FRA	6	930000	Center Back	https://images.fotmob.com/image_resources/playerimages/1320866.png
-2554	Diego Coppola	2003-12-28	192	ITA	3	8000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1321562.png
-2555	Tobias Slotsager	2006-01-01	175	DEN	2	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1367915.png
-2556	Daniele Ghilardi	2003-01-06	181	ITA	4	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1386006.png
-2557	Karlson Nwanege	2005-04-28	175	SWE	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1667734.png
-2558	Ondrej Duda	1994-12-05	181	SVK	69	4500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/350634.png
-2559	Grigoris Kastanos	1998-01-30	176	CYP	19	1900000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/625797.png
-2560	Suat Serdar	1997-04-11	183	GER	27	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/667790.png
-2561	Antoine Bernede	1999-05-26	177	FRA	9	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/767013.png
-2562	Abdou Harroui	1998-01-13	181	NED	37	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/909030.png
-2563	Cheikh Niasse	2000-01-19	188	SEN	4	1400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1011022.png
-2564	Tomas Suslov	2002-06-07	173	SVK	16	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1127054.png
-2565	Joselito	2004-02-09	184	ESP	1	90000	midfielder	https://images.fotmob.com/image_resources/playerimages/1434430.png
-2566	Alphadjo Cissè	2006-10-22	175	ITA	0	1800000	midfielder	https://images.fotmob.com/image_resources/playerimages/1445650.png
-2567	Darko Lazovic	1990-09-15	181	SRB	58	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/119014.png
-2568	Casper Tengstedt	2000-06-01	184	DEN	52	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/1102240.png
-2569	Daniel Mosquera	1999-10-20	180	COL	31	800000	Striker	https://images.fotmob.com/image_resources/playerimages/1130732.png
-2570	Amin Sarr	2001-03-11	188	SWE	29	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/1156568.png
-2571	Dailon Rocha Livramento	2001-05-04	185	CPV	25	500000	Striker	https://images.fotmob.com/image_resources/playerimages/1309634.png
-2572	Mathis Lambourde	2006-01-09	179	FRA	12	550000	Striker	https://images.fotmob.com/image_resources/playerimages/1485169.png
-2573	Luca Monticelli	2005-02-12	175	BEL	4	550000	forward	https://images.fotmob.com/image_resources/playerimages/1503304.png
-2574	Junior Ajayi	2004-10-11	185	CIV	0	200000	forward	https://images.fotmob.com/image_resources/playerimages/1646353.png
-2575	Elia Caprile	2001-08-25	191	ITA	0	6500000	Keeper	https://images.fotmob.com/image_resources/playerimages/958422.png
-2576	Giuseppe Ciocci	2002-01-24	196	ITA	0	150000	keeper	https://images.fotmob.com/image_resources/playerimages/1116589.png
-2577	Alen Sherri	1997-12-15	196	ALB	0	400000	Keeper	https://images.fotmob.com/image_resources/playerimages/1178779.png
-2578	Velizar Iliya Iliev	2005-07-20	194	BUL	0	130000	keeper	https://images.fotmob.com/image_resources/playerimages/1434461.png
-2579	Henrijs Auseklis	2006-12-19	175	LVA	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1714761.png
-2580	José Luis Palomino	1990-01-05	186	ARG	16	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/185625.png
-2581	Yerry Mina	1994-09-23	195	COL	40	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/496042.png
-2582	Sebastiano Luperto	1996-09-06	191	ITA	6	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/604330.png
-2583	Gabriele Zappa	1999-12-22	186	ITA	11	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/949731.png
-2584	Adam Obert	2002-08-23	186	SVK	1	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1289961.png
-2585	Nicola Pintus	2005-05-25	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1735643.png
-2586	Nicolas Viola	1989-10-12	181	ITA	56	850000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/68404.png
-2587	Alessandro Deiola	1995-08-01	183	ITA	19	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/449283.png
-2588	Razvan Marin	1996-05-23	177	ROU	48	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/574844.png
-2589	Jakub Jankto	1996-01-19	180	CZE	33	1500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/601591.png
-2590	Tommaso Augello	1994-08-30	180	ITA	8	2500000	Left Back	https://images.fotmob.com/image_resources/playerimages/693160.png
-2591	Antoine Makoumbou	1998-07-18	187	CGO	4	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/915238.png
-2592	Michel Ndary Adopo	2000-07-19	187	FRA	4	1000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/936164.png
-2593	Gianluca Gaetano	2000-05-05	183	ITA	26	6000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1012842.png
-2594	Mattia Felici	2001-04-17	179	ITA	10	550000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1021302.png
-2595	Nadir Zortea	1999-06-19	175	ITA	10	3000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1080669.png
-2596	Matteo Prati	2003-12-28	185	ITA	5	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1396089.png
-2597	Leonardo Pavoletti	1988-11-26	188	ITA	129	850000	Striker	https://images.fotmob.com/image_resources/playerimages/231176.png
-2598	Florinel Coman	1998-04-10	182	ROU	85	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/770166.png
-2599	Roberto Piccoli	2001-01-27	187	ITA	27	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/1017401.png
-2600	Zito Luvumbo	2002-03-09	171	ANG	12	8000000	Striker	https://images.fotmob.com/image_resources/playerimages/1089744.png
-2601	Kingstone Mutandwa	2003-01-05	180	ZAM	2	1300000	forward	https://images.fotmob.com/image_resources/playerimages/1498718.png
-2602	Richard Gabriel Marcone	1993-01-21	184	ITA	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/215724.png
-2603	Zion Suzuki	2002-08-21	189	JPN	0	9300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1053679.png
-2604	Edoardo Corvi	2001-03-23	183	ITA	0	400000	Keeper	https://images.fotmob.com/image_resources/playerimages/1117310.png
-2605	Manuel Moretta	2006-01-15	175	ITA	0	50000	keeper	https://images.fotmob.com/image_resources/playerimages/1680346.png
-2606	Yordan Osorio	1994-05-10	189	VEN	10	1700000	Center Back	https://images.fotmob.com/image_resources/playerimages/617622.png
-2607	Emanuele Valeri	1998-12-07	180	ITA	11	2700000	Left Back	https://images.fotmob.com/image_resources/playerimages/867789.png
-2608	Enrico Del Prato	1999-11-10	186	ITA	12	5000000	Right Back	https://images.fotmob.com/image_resources/playerimages/935380.png
-2609	Alessandro Vogliacco	1998-09-14	188	ITA	2	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/958401.png
-2610	Lautaro Valenti	1999-01-14	188	ARG	5	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/968029.png
-2611	Botond Balogh	2002-06-06	189	HUN	1	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1117306.png
-2612	Antoine Hainaut	2002-02-18	176	FRA	2	400000	Right Back	https://images.fotmob.com/image_resources/playerimages/1290968.png
-2613	Alessandro Circati	2003-10-10	190	AUS	1	9500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1318686.png
-2614	Giovanni Leoni	2006-12-21	193	ITA	2	4700000	Center Back	https://images.fotmob.com/image_resources/playerimages/1609209.png
-2615	Nicolas Trabucchi	2007-08-17	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1700516.png
-2616	Hernani	1994-03-27	188	BRA	45	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/267374.png
-2617	Nahuel Estévez	1995-11-14	181	ARG	17	3000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/815366.png
-2618	Adrián Bernabé	2001-05-26	170	ESP	16	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/951714.png
-2619	Simon Sohm	2001-04-11	188	SUI	10	3000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/975242.png
-2620	Mathias Fjørtoft Løvik	2003-12-06	183	NOR	6	5500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1130733.png
-2621	Mandela Keita	2002-05-10	180	BEL	1	12500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1239749.png
-2622	Anas Haj Mohamed	2005-03-26	174	TUN	1	300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1529687.png
-2623	Elia Plicco	2007-02-01	175	ITA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1701756.png
-2624	Milan Djuric	1990-05-22	198	BIH	107	1500000	Striker	https://images.fotmob.com/image_resources/playerimages/108381.png
-2625	Dennis Man	1998-08-26	182	ROU	108	10000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/805767.png
-2626	Pontus Almqvist	1999-07-10	177	SWE	23	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/822589.png
-2627	Valentin Mihaila	2000-02-02	180	ROU	41	2500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/890266.png
-2628	Adrian Benedyczak	2000-11-24	190	POL	42	6500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/920861.png
-2629	Drissa Camara	2002-02-18	179	CIV	7	1500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/967759.png
-2630	Gabriel Charpentier	1999-05-17	188	CGO	27	1900000	Striker	https://images.fotmob.com/image_resources/playerimages/1059459.png
-2631	Jacob Ondrejka	2002-09-02	180	SWE	36	7100000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1109476.png
-2632	Matteo Cancellieri	2002-02-12	180	ITA	13	4800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1146500.png
-2633	Ange-Yoan Bonny	2003-10-25	188	FRA	18	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/1199383.png
-2634	Mateo Pellegrino	2001-10-22	190	ARG	18	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/1224237.png
-2635	Mateusz Kowalski	2005-07-21	195	POL	2	350000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1367997.png
-2636	Wladimiro Falcone	1995-04-12	195	ITA	0	6000000	Keeper	https://images.fotmob.com/image_resources/playerimages/362200.png
-2637	Christian Früchtl	2000-01-28	193	GER	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/820133.png
-2638	Jasper Samooja	2003-07-21	189	FIN	0	100000	keeper	https://images.fotmob.com/image_resources/playerimages/1103947.png
-2639	Frédéric Guilbert	1994-12-24	178	FRA	9	3800000	Right Back	https://images.fotmob.com/image_resources/playerimages/612747.png
-2640	Federico Baschirotto	1996-09-20	184	ITA	14	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/799230.png
-2641	Marco Sala	1999-06-04	182	ITA	3	1000000	Left Back	https://images.fotmob.com/image_resources/playerimages/860272.png
-2642	Antonino Gallo	2000-01-05	183	ITA	1	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/879065.png
-2643	Kialonda Gaspar	1997-09-27	193	ANG	4	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1206806.png
-2644	Danilo Veiga	2002-09-25	183	POR	1	900000	Right Back	https://images.fotmob.com/image_resources/playerimages/1306664.png
-2645	Gaby Jean	2000-02-19	191	FRA	3	950000	Center Back	https://images.fotmob.com/image_resources/playerimages/1388474.png
-2646	Tiago Gabriel	2004-12-26	194	POR	3	400000	Center Back	https://images.fotmob.com/image_resources/playerimages/1574492.png
-2647	Lassana Coulibaly	1996-04-10	183	MLI	10	3500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/664587.png
-2648	Ylber Ramadani	1996-04-12	185	ALB	11	4500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/762028.png
-2649	Thorir Helgason	2000-09-28	187	ISL	11	1400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/939593.png
-2650	Filip Marchwinski	2002-01-10	187	POL	36	5000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1003329.png
-2651	Hamza Rafia	1999-04-02	180	TUN	16	2000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1093766.png
-2652	Balthazar Pierret	2000-05-15	186	FRA	10	1300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1125446.png
-2653	Joan Gonzalez	2002-02-01	190	ESP	2	3500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1289600.png
-2654	Mohamed Kaba	2001-10-27	185	FRA	0	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1299869.png
-2655	Medon Berisha	2003-10-21	186	ALB	2	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1395728.png
-2656	Nicola Sansone	1991-09-10	175	ITA	69	1500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/195199.png
-2657	Ante Rebic	1993-09-21	185	CRO	88	2000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/265725.png
-2658	Jesper Karlsson	1998-07-25	171	SWE	90	10000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/737061.png
-2659	Tete Morente	1996-12-04	184	ESP	28	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/801213.png
-2660	Nikola Krstovic	2000-04-05	185	MNE	114	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/833638.png
-2661	Lameck Banda	2001-01-29	169	ZAM	20	6500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/896377.png
-2662	Konan N'Dri	2000-10-27	174	CIV	14	1400000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1027594.png
-2663	Santiago Pierotti	2001-04-03	175	ARG	14	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1039403.png
-2664	Rares Burnete	2004-01-31	185	ROU	2	2050000	forward	https://images.fotmob.com/image_resources/playerimages/1286272.png
-2665	Ed McJannett	2004-01-25	183	ENG	0	180000	forward	https://images.fotmob.com/image_resources/playerimages/1287251.png
-2666	Joel Voelkerling Persson	2003-01-15	194	SWE	2	500000	Striker	https://images.fotmob.com/image_resources/playerimages/1320864.png
-2667	Jeppe Corfitzen	2004-12-29	181	DEN	0	500000	forward	https://images.fotmob.com/image_resources/playerimages/1381582.png
-2668	Dario Daka	2004-01-24	173	ALB	1	0	forward	https://images.fotmob.com/image_resources/playerimages/1668343.png
-2669	Marco Silvestri	1991-03-02	191	ITA	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/165952.png
-2670	Federico Brancolini	2001-07-14	194	ITA	0	230000	Keeper	https://images.fotmob.com/image_resources/playerimages/936020.png
-2671	Devis Vásquez	1998-05-12	193	COL	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/1186685.png
-2672	Jacopo Seghetti	2005-02-17	180	ITA	0	130000	Keeper	https://images.fotmob.com/image_resources/playerimages/1414496.png
-2673	Mattia De Sciglio	1992-10-20	183	ITA	4	1000000	Center Back	https://images.fotmob.com/image_resources/playerimages/288613.png
-2674	Emmanuel Quartsin Gyasi	1994-01-11	180	GHA	45	2500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/526450.png
-2675	Tyronne Ebuehi	1995-12-16	187	NGA	4	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/561844.png
-2676	Junior Sambia	1996-09-07	181	FRA	14	3000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/581137.png
-2677	Giuseppe Pezzella	1997-11-29	185	ITA	1	2700000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/670928.png
-2678	Ardian Ismajli	1996-09-30	185	ALB	6	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/750880.png
-2679	Mattia Viti	2002-01-24	190	ITA	2	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1116749.png
-2680	Saba Sazonov	2002-02-01	194	GEO	7	2800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1179368.png
-2681	Saba Goglichidze	2004-06-25	193	GEO	0	8000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1507697.png
-2682	Luca Marianucci	2004-07-23	183	ITA	0	850000	Center Back	https://images.fotmob.com/image_resources/playerimages/1529148.png
-2683	Liam Henderson	1996-04-25	173	SCO	28	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/469939.png
-2684	Nicolas Haas	1996-01-23	178	SUI	11	800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/570830.png
-2685	Alberto Grassi	1995-03-07	180	ITA	8	2200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/575364.png
-2686	Viktor Kovalenko	1996-02-14	182	UKR	51	1200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/593213.png
-2687	Youssef Maleh	1998-08-22	177	MAR	12	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/789243.png
-2688	Szymon Zurkowski	1997-09-25	185	POL	24	2400000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/846948.png
-2689	Liberato Cacace	2000-09-27	184	NZL	9	2300000	Left Back	https://images.fotmob.com/image_resources/playerimages/919671.png
-2690	Tino Anjorin	2001-11-23	186	ENG	8	750000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/983199.png
-2691	Sebastiano Esposito	2002-07-02	186	ITA	44	5300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1030212.png
-2692	Jacopo Fazzini	2003-03-16	178	ITA	3	6500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1329487.png
-2693	Ismael Konate	2006-03-29	175	ITA	0	15000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1679963.png
-2694	Jacopo Bacci	2005-06-19	175	ITA	0	200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1697238.png
-2695	Noah El Biache	2005-02-13	175	BEL	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1697967.png
-2696	Christian Kouamé	1997-12-06	185	CIV	52	7500000	Striker	https://images.fotmob.com/image_resources/playerimages/776940.png
-2697	Pietro Pellegri	2001-03-17	188	ITA	18	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/817844.png
-2698	Ola Solbakken	1998-09-07	186	NOR	28	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/917779.png
-2699	Lorenzo Colombo	2002-03-08	183	ITA	32	6300000	Striker	https://images.fotmob.com/image_resources/playerimages/1050163.png
-2700	Matteo Grandi	1992-10-12	176	ITA	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/415091.png
-2701	Jesse Joronen	1993-03-21	197	FIN	1	1300000	Keeper	https://images.fotmob.com/image_resources/playerimages/436563.png
-2702	Ionut Andrei Radu	1997-05-28	186	ROU	0	3400000	Keeper	https://images.fotmob.com/image_resources/playerimages/681213.png
-2703	Filippo Neri	2002-12-04	188	ITA	0	255000	Keeper	https://images.fotmob.com/image_resources/playerimages/1025385.png
-2704	Filip Stankovic	2002-02-25	181	SRB	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1130600.png
-2705	Ridgeciano Haps	1993-06-12	175	SUR	17	1100000	Left Back	https://images.fotmob.com/image_resources/playerimages/414232.png
-2706	Marin Sverko	1998-02-04	187	CRO	4	800000	Center Back	https://images.fotmob.com/image_resources/playerimages/782703.png
-2707	Jay Idzes	2000-06-02	190	IDN	9	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/937412.png
-2708	Michael Svoboda	1998-10-15	195	AUT	10	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/951921.png
-2709	Fali Candé	1998-01-24	184	GNB	4	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/1041522.png
-2710	Joel Schingtienne	2002-08-14	188	BEL	2	2100000	Center Back	https://images.fotmob.com/image_resources/playerimages/1352744.png
-2711	Alessandro Marcandalli	2002-02-25	190	ITA	2	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1436436.png
-2712	Zaccaria Rioda	2006-01-01	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1677234.png
-2713	Alfred Duncan	1993-03-10	178	GHA	17	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/317156.png
-2714	Domen Crnigoj	1995-11-18	185	SVN	26	1200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/340790.png
-2715	Francesco Zampano	1993-09-30	177	ITA	10	850000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/414924.png
-2716	Hans Nicolussi Caviglia	2000-06-18	181	ITA	11	3500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/845994.png
-2717	Alessio Zerbin	1999-03-03	182	ITA	21	4200000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/850295.png
-2718	Kike Pérez	1997-02-14	184	ESP	19	2500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/888167.png
-2719	Gianluca Busio	2002-05-28	170	USA	34	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/924431.png
-2720	Mikael Egill Ellertsson	2002-03-11	182	ISL	11	2500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/942193.png
-2721	Bjarki Steinn Bjarkason	2000-05-11	180	ISL	13	900000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/942203.png
-2722	Jack De Vries	2002-03-28	178	USA	4	150000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1078085.png
-2723	Gaetano Oristanio	2002-09-28	174	ITA	14	4100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1110045.png
-2724	Cheick Conde	2000-07-26	185	GUI	2	2920000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1132551.png
-2725	Franco Carboni	2003-04-04	190	ARG	1	950000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1199360.png
-2726	Issa Doumbia	2003-10-16	185	ITA	4	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1339345.png
-2727	Richie Sagrado	2004-01-30	182	BEL	2	1800000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1388039.png
-2728	Saad El Haddad	2005-07-24	175	MAR	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1674890.png
-2729	Christian Gytkjær	1990-05-06	176	DEN	201	850000	Striker	https://images.fotmob.com/image_resources/playerimages/121086.png
-2730	Mirko Maric	1995-05-16	188	CRO	118	700000	Striker	https://images.fotmob.com/image_resources/playerimages/447680.png
-2731	John Yeboah	2000-06-23	170	ECU	33	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/845368.png
-2732	Daniel Fila	2002-08-21	190	CZE	35	1230000	Striker	https://images.fotmob.com/image_resources/playerimages/1203212.png
-2733	Babacar Diop	2003-09-21	188	SEN	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1526764.png
-2734	Marco Ladisa	2006-07-07	175	ITA	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1741048.png
-2735	Stefano Turati	2001-09-05	186	ITA	0	7000000	Keeper	https://images.fotmob.com/image_resources/playerimages/869054.png
-2736	Semuel Pizzignacco	2001-09-01	188	ITA	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/917464.png
-2737	Andrea Mazza	2004-03-19	190	ITA	0	90000	keeper	https://images.fotmob.com/image_resources/playerimages/1239547.png
-2738	Danilo D'Ambrosio	1988-09-09	180	ITA	32	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/130155.png
-2739	Luca Caldirola	1991-02-01	189	ITA	13	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/154245.png
-2740	Armando Izzo	1992-03-02	183	ITA	16	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/301023.png
-2741	Pedro Pereira	1998-01-22	182	POR	3	2000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/660010.png
-2742	Arvid Brorsson	1999-05-08	188	SWE	6	550000	Center Back	https://images.fotmob.com/image_resources/playerimages/805743.png
-2743	Andrea Carboni	2001-02-04	185	ITA	4	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1123969.png
-2744	Tomas Palacios	2003-04-28	195	ARG	0	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1344726.png
-2745	Stefan Lekovic	2004-01-09	192	SRB	8	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1376137.png
-2746	Niccolo Postiglione	2005-04-16	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1681817.png
-2747	Endris Scaramelli	2006-09-19	175	ITA	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1681818.png
-2748	Kevin Martins	2005-01-31	175	ITA	0	35000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1682864.png
-2749	Gianluca Caprari	1993-07-30	176	ITA	77	5000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/252650.png
-2750	Jean-Daniel Akpa-Akpro	1992-10-11	180	CIV	11	1400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/279879.png
-2751	Stefano Sensi	1995-08-05	168	ITA	30	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/470479.png
-2752	Patrick Ciurria	1995-02-09	178	ITA	39	5000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/480021.png
-2753	Roberto Gagliardini	1994-04-07	188	ITA	20	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/485634.png
-2754	Giorgos Kyriakopoulos	1996-02-05	178	GRE	11	0	Left Back	https://images.fotmob.com/image_resources/playerimages/518633.png
-2755	Matteo Pessina	1997-04-21	183	ITA	47	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/566654.png
-2756	Gaetano Castrovilli	1997-02-17	180	ITA	20	5000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/574847.png
-2757	Samuele Birindelli	1999-08-19	175	ITA	9	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/799497.png
-2758	Kacper Urbanski	2004-09-07	178	POL	3	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1121295.png
-2759	Alessandro Bianco	2002-10-01	173	ITA	4	2000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1228840.png
-2760	Samuel Vignato	2004-02-24	172	ITA	7	4000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1251988.png
-2761	Kevin Zeroli	2005-01-11	187	ITA	4	3800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1446625.png
-2762	Andrea Petagna	1995-06-30	185	ITA	66	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/413160.png
-2763	Keita Baldé	1995-03-08	181	SEN	73	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/488958.png
-2764	Silvère Ganvoula	1996-06-29	183	CGO	63	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/600513.png
-2765	Dany Mota	1998-05-02	180	POR	63	6000000	Striker	https://images.fotmob.com/image_resources/playerimages/737339.png
-2766	Omari Forson	2004-07-20	179	ENG	3	1500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1190023.png
+702	Sergi Altimira	2001-08-25	188	ES	3	10000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1310480.png
+2008	Yacine Gaya	2004-11-15	184	DZ	1	70000	defender	https://images.fotmob.com/image_resources/playerimages/1466571.png
+2503	Pepe Reina	1982-08-31	188	ES	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/30660.png
+1	Alisson Becker	1992-10-02	193	BR	1	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/319784.png
+2	Caoimhin Kelleher	1998-11-23	188	IE	0	24000000	Keeper	https://images.fotmob.com/image_resources/playerimages/776689.png
+3	Vitezslav Jaros	2001-07-23	187	CZ	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1068920.png
+4	Harvey Davies	2003-09-03	182	GB-ENG	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1236818.png
+5	Virgil van Dijk	1991-07-08	193	NL	65	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/209405.png
+6	Andrew Robertson	1994-03-11	178	GB-SCT	27	35000000	Left Back	https://images.fotmob.com/image_resources/playerimages/357880.png
+7	Joseph Gomez	1997-05-23	191	GB-ENG	0	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/568571.png
+8	Konstantinos Tsimikas	1996-05-12	179	GR	10	23000000	Left Back	https://images.fotmob.com/image_resources/playerimages/671529.png
+9	Trent Alexander-Arnold	1998-10-07	180	GB-ENG	30	72000000	Right Back	https://images.fotmob.com/image_resources/playerimages/760712.png
+10	Ibrahima Konaté	1999-05-25	192	FR	11	52000000	Center Back	https://images.fotmob.com/image_resources/playerimages/820140.png
+11	Jarell Quansah	2003-01-29	190	GB-ENG	7	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1107620.png
+12	Conor Bradley	2003-07-09	181	GB-NIR	12	17000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1113690.png
+13	Wataru Endo	1993-02-09	178	JP	53	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/202643.png
+14	Alexis Mac Allister	1998-12-24	174	AR	55	70000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/831489.png
+15	Dominik Szoboszlai	2000-10-25	185	HU	98	80000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/846005.png
+16	Curtis Jones	2001-01-30	182	GB-ENG	26	40000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/933768.png
+17	Ryan Gravenberch	2002-05-16	190	NL	27	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/956683.png
+18	Harvey Elliott	2003-04-04	170	GB-ENG	31	38000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/963964.png
+19	Tyler Morton	2002-10-31	176	GB-ENG	4	8300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1113724.png
+20	Mohamed Salah	1992-06-15	175	EG	375	57000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/292462.png
+21	Diogo Jota	1996-12-04	178	PT	154	54000000	Striker	https://images.fotmob.com/image_resources/playerimages/570461.png
+22	Federico Chiesa	1997-10-25	175	IT	78	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/784510.png
+23	Cody Gakpo	1999-05-07	193	NL	132	55000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/806552.png
+24	Luis Diaz	1997-01-13	180	CO	119	87000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/860914.png
+25	Darwin Nunez	1999-06-24	187	UY	124	50000000	Striker	https://images.fotmob.com/image_resources/playerimages/950561.png
+26	Neto	1989-07-19	189	BR	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/176186.png
+27	David Raya	1995-09-15	183	ES	0	33000000	Keeper	https://images.fotmob.com/image_resources/playerimages/562727.png
+28	Tommy Setford	2006-03-13	185	NL	0	550000	Keeper	https://images.fotmob.com/image_resources/playerimages/1243239.png
+29	Kieran Tierney	1997-06-05	178	GB-SCT	14	11000000	Left Back	https://images.fotmob.com/image_resources/playerimages/582499.png
+30	Oleksandr Zinchenko	1996-12-15	175	UA	19	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/623621.png
+31	Takehiro Tomiyasu	1998-11-05	188	JP	9	37000000	Left Back	https://images.fotmob.com/image_resources/playerimages/664444.png
+32	Ben White	1997-10-08	186	GB-ENG	9	60000000	Right Back	https://images.fotmob.com/image_resources/playerimages/776151.png
+33	Gabriel	1997-12-19	190	BR	27	77000000	Center Back	https://images.fotmob.com/image_resources/playerimages/795179.png
+34	Jurrien Timber	2001-06-17	179	NL	10	42000000	Right Back	https://images.fotmob.com/image_resources/playerimages/942381.png
+35	William Saliba	2001-03-24	193	FR	8	84000000	Center Back	https://images.fotmob.com/image_resources/playerimages/955406.png
+36	Jakub Kiwior	2000-02-15	189	PL	13	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1021834.png
+37	Riccardo Calafiori	2002-05-19	188	IT	7	48000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1105912.png
+38	Myles Lewis-Skelly	2006-09-26	178	GB-ENG	4	2500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1406436.png
+39	Jorginho	1991-12-20	180	IT	53	30000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/282775.png
+40	Thomas Partey	1993-06-13	185	GH	51	18000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/434325.png
+41	Martin Ødegaard	1998-12-17	176	NO	79	120000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/534670.png
+42	Mikel Merino	1996-06-22	187	ES	50	55000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/574645.png
+43	Declan Rice	1999-01-14	185	GB-ENG	36	130000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/654096.png
+44	Ethan Nwaneri	2007-03-21	176	GB-ENG	30	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1254234.png
+45	Raheem Sterling	1994-12-08	170	GB-ENG	198	37000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/246575.png
+46	Leandro Trossard	1994-12-04	175	BE	137	33000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/318615.png
+47	Gabriel Jesus	1997-04-03	175	BR	172	57000000	Striker	https://images.fotmob.com/image_resources/playerimages/576165.png
+48	Kai Havertz	1999-06-11	193	DE	134	65000000	Striker	https://images.fotmob.com/image_resources/playerimages/749736.png
+49	Bukayo Saka	2001-09-05	178	GB-ENG	84	130000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/961995.png
+50	Gabriel Martinelli	2001-06-18	180	BR	60	80000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1021586.png
+51	Wayne Hennessey	1987-01-24	198	GB-WLS	0	420000	Keeper	https://images.fotmob.com/image_resources/playerimages/36283.png
+52	Matz Sels	1992-02-26	188	BE	0	7500000	Keeper	https://images.fotmob.com/image_resources/playerimages/181069.png
+53	Carlos Miguel	1998-10-09	200	BR	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1043826.png
+54	Willy Boly	1991-02-03	195	CI	22	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/246331.png
+55	Álex Moreno	1993-06-08	179	ES	24	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/477588.png
+56	Harry Toffolo	1995-08-19	183	GB-ENG	17	5500000	Left Back	https://images.fotmob.com/image_resources/playerimages/575804.png
+57	Ola Aina	1996-10-08	184	NG	8	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/682548.png
+58	Nikola Milenkovic	1997-10-12	195	RS	29	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/766611.png
+59	Morato	2001-06-30	192	BR	6	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1053838.png
+60	Neco Williams	2001-04-13	188	GB-WLS	12	20000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1078788.png
+61	Murillo	2002-07-04	182	BR	1	51000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1458711.png
+62	Eric da Silva Moreira	2006-05-03	185	DE	3	900000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1487909.png
+63	Ryan Yates	1997-11-21	190	GB-ENG	32	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/775614.png
+64	Morgan Gibbs-White	2000-01-27	171	GB-ENG	39	52000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/789502.png
+65	Ibrahim Sangaré	1997-12-02	191	CI	27	35000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/795371.png
+66	Nicolás Dominguez	1998-06-28	179	AR	18	21000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/827315.png
+67	Elliot Anderson	2002-11-06	179	GB-ENG	9	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1089691.png
+68	Danilo	2001-04-29	176	BR	18	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1181700.png
+69	Chris Wood	1991-12-07	191	NZ	240	7200000	Striker	https://images.fotmob.com/image_resources/playerimages/169719.png
+70	Taiwo Awoniyi	1997-08-12	183	NG	82	24000000	Striker	https://images.fotmob.com/image_resources/playerimages/643717.png
+71	Callum Hudson-Odoi	2000-11-07	182	GB-ENG	38	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/846383.png
+72	Anthony Elanga	2002-04-27	178	SE	27	25000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1050166.png
+73	Jota Silva	1999-08-01	179	PT	57	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1114798.png
+74	Ramon Sosa	1999-08-31	179	PY	34	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1132960.png
+75	Joel Ndala	0001-01-01	175	CD	6	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1288332.png
+76	John Ruddy	1986-10-24	193	GB-ENG	0	270000	Keeper	https://images.fotmob.com/image_resources/playerimages/40602.png
+77	Martin Dubravka	1989-01-15	190	SK	0	1400000	Keeper	https://images.fotmob.com/image_resources/playerimages/72241.png
+78	Mark Gillespie	1992-03-27	190	GB-ENG	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/195668.png
+79	Nick Pope	1992-04-19	191	GB-ENG	0	20000000	Keeper	https://images.fotmob.com/image_resources/playerimages/280484.png
+80	Odisseas Vlachodimos	1994-04-26	188	GR	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/304355.png
+81	Daniel Burn	1992-05-09	201	GB-ENG	23	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/188058.png
+82	Fabian Schär	1991-12-20	188	CH	55	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/189982.png
+83	Kieran Trippier	1990-09-19	178	GB-ENG	15	12000000	Right Back	https://images.fotmob.com/image_resources/playerimages/191869.png
+84	Emil Krafth	1994-08-02	181	SE	7	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/259306.png
+85	Jamaal Lascelles	1993-11-11	188	GB-ENG	20	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/279489.png
+86	Matt Targett	1995-09-18	183	GB-ENG	5	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/538112.png
+87	Jamal Lewis	1998-01-25	178	GB-NIR	2	3800000	Left Back	https://images.fotmob.com/image_resources/playerimages/864983.png
+88	Sven Botman	2000-01-12	193	NL	11	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/956682.png
+89	Valentino Livramento	2002-11-12	182	GB-ENG	2	38000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1107910.png
+90	Lewis Hall	2004-09-08	179	GB-ENG	5	21000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1197655.png
+91	Joelinton	1996-08-14	186	BR	69	45000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/535936.png
+92	Sean Longstaff	1997-10-30	181	GB-ENG	28	25000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/820024.png
+93	Bruno Guimaraes	1997-11-16	182	BR	35	83000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/850354.png
+94	Joseph Willock	1999-08-20	186	GB-ENG	31	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/860975.png
+95	Sandro Tonali	2000-05-08	182	IT	21	47000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/867414.png
+96	Lewis Miley	2006-05-01	185	GB-ENG	4	17000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1296763.png
+97	Callum Wilson	1992-02-27	180	GB-ENG	143	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/184321.png
+98	Jacob Murphy	1995-02-24	179	GB-ENG	59	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/521148.png
+99	Alexander Isak	1999-09-21	192	SE	155	77000000	Striker	https://images.fotmob.com/image_resources/playerimages/690107.png
+100	Harvey Barnes	1997-12-09	174	GB-ENG	82	40000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/760359.png
+101	Anthony Gordon	2001-02-24	182	GB-ENG	41	65000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/906937.png
+102	William Osula	2003-08-04	192	DK	11	3100000	Striker	https://images.fotmob.com/image_resources/playerimages/1258092.png
+103	Garang Kuol	2004-09-15	175	AU	10	700000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1324022.png
+104	Trevan Sanusi	2007-04-25	175	GB-ENG	2	15000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1474503.png
+105	Scott Carson	1985-09-03	190	GB-ENG	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/36373.png
+106	Stefan Ortega	1992-11-06	183	DE	0	9500000	Keeper	https://images.fotmob.com/image_resources/playerimages/276729.png
+107	Ederson Moraes	1993-08-17	188	BR	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/363364.png
+108	John Stones	1994-05-28	188	GB-ENG	24	40000000	Center Back	https://images.fotmob.com/image_resources/playerimages/263653.png
+109	Nathan Aké	1995-02-18	180	NL	32	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/417068.png
+110	Manuel Akanji	1995-07-19	186	CH	20	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/521318.png
+111	Ruben Dias	1997-05-14	187	PT	21	85000000	Center Back	https://images.fotmob.com/image_resources/playerimages/614006.png
+112	Matheus Nunes	1998-08-27	183	PT	14	52000000	Right Back	https://images.fotmob.com/image_resources/playerimages/955529.png
+113	Josko Gvardiol	2002-01-23	185	HR	24	80000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1070712.png
+114	Rico Lewis	2004-11-21	169	GB-ENG	5	35000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1288450.png
+115	Christian McFarlane	2007-01-25	183	GB-ENG	1	2100000	Left Back	https://images.fotmob.com/image_resources/playerimages/1339595.png
+116	Abdukodir Khusanov	2004-02-29	186	UZ	6	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1362998.png
+117	Jahmai Simpson-Pusey	2005-11-04	175	GB-ENG	0	25000	Center Back	https://images.fotmob.com/image_resources/playerimages/1463271.png
+118	Vitor Reis	2006-01-12	186	BR	3	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1580952.png
+119	Kevin De Bruyne	1991-06-28	181	BE	185	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/169200.png
+120	Ilkay Gündogan	1990-10-24	180	DE	111	17000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/178818.png
+121	Mateo Kovacic	1994-05-06	178	HR	38	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/239219.png
+122	Bernardo Silva	1994-08-10	173	PT	125	75000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/488139.png
+123	Rodri	1996-06-22	190	ES	38	135000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/675088.png
+124	James McAtee	2002-10-18	180	GB-ENG	29	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1107648.png
+125	Nico González	2002-01-03	188	ES	13	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1280132.png
+126	Nico O'Reilly	2005-03-21	193	GB-ENG	6	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1300526.png
+127	Claudio Echeverri	2006-01-02	171	AR	21	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1486264.png
+128	Jack Grealish	1995-09-10	175	GB-ENG	64	48000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/312765.png
+129	Erling Haaland	2000-07-21	194	NO	315	190000000	Striker	https://images.fotmob.com/image_resources/playerimages/737066.png
+130	Phil Foden	2000-05-28	171	GB-ENG	114	140000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/815006.png
+131	Omar Marmoush	1999-02-07	183	EG	78	62000000	Striker	https://images.fotmob.com/image_resources/playerimages/839204.png
+132	Jérémy Doku	2002-05-27	171	BE	39	70000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/942368.png
+133	Oscar Bobb	2003-07-12	174	NO	6	28000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1113790.png
+134	Savinho	2004-04-10	176	BR	19	55000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1174337.png
+135	Marcus Bettinelli	1992-05-24	194	GB-ENG	0	1300000	Keeper	https://images.fotmob.com/image_resources/playerimages/363357.png
+136	Robert Sánchez	1997-11-18	197	ES	0	23000000	Keeper	https://images.fotmob.com/image_resources/playerimages/789571.png
+137	Gabriel Slonina	2004-05-15	193	US	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1031220.png
+138	Lucas Bergström	2002-09-05	200	FI	0	800000	Keeper	https://images.fotmob.com/image_resources/playerimages/1096396.png
+139	Filip Jörgensen	2002-04-16	190	DK	0	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1200984.png
+140	Tosin Adarabioyo	1997-09-24	189	GB-ENG	12	21000000	Center Back	https://images.fotmob.com/image_resources/playerimages/683402.png
+141	Trevoh Chalobah	1999-07-05	190	GB-ENG	16	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/793907.png
+142	Reece James	1999-12-08	182	GB-ENG	17	45000000	Right Back	https://images.fotmob.com/image_resources/playerimages/807729.png
+143	Marc Cucurella	1998-07-22	177	ES	15	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/873289.png
+144	Wesley Fofana	2000-12-17	190	FR	5	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/917802.png
+145	Benoit Badiashile	2001-03-26	194	FR	8	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/955376.png
+146	Levi Colwill	2003-02-26	187	GB-ENG	5	55000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1096400.png
+147	Malo Gusto	2003-05-19	179	FR	2	38000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1197250.png
+148	Josh Acheampong	2006-05-05	185	GB-ENG	1	330000	Right Back	https://images.fotmob.com/image_resources/playerimages/1400216.png
+149	Aaron Anselmino	2005-04-29	186	AR	2	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1494947.png
+150	Kiernan Dewsbury-Hall	1998-09-06	177	GB-ENG	27	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/886016.png
+151	Cole Palmer	2002-05-06	189	GB-ENG	55	94000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1096353.png
+152	Moisés Caicedo	2001-11-02	178	EC	15	80000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1137668.png
+153	Enzo Fernández	2001-01-17	178	AR	35	75000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1137705.png
+154	Romeo Lavia	2004-01-06	181	BE	1	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1190867.png
+155	Mathis Amougou	2006-01-18	177	FR	8	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1581053.png
+156	Christopher Nkunku	1997-11-14	178	FR	104	53000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/704523.png
+157	Pedro Neto	2000-03-09	172	PT	28	50000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/843040.png
+158	Jadon Sancho	2000-03-25	180	GB-ENG	85	32000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/846381.png
+159	Mykhaylo Mudryk	2001-01-05	175	UA	34	40000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/976506.png
+160	Noni Madueke	2002-03-10	176	GB-ENG	56	42000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1084981.png
+161	Nicolas Jackson	2001-06-20	186	SN	48	34000000	Striker	https://images.fotmob.com/image_resources/playerimages/1197347.png
+162	David Datro Fofana	2002-12-22	181	CI	30	10000000	Striker	https://images.fotmob.com/image_resources/playerimages/1207581.png
+163	Omari Kellyman	2005-09-25	191	GB-ENG	2	1500000	Striker	https://images.fotmob.com/image_resources/playerimages/1315477.png
+164	Marc Guiu	2006-01-04	187	ES	23	7700000	Striker	https://images.fotmob.com/image_resources/playerimages/1412137.png
+165	Tyrique George	2006-02-04	181	GB-ENG	4	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1424875.png
+166	Robin Olsen	1990-01-08	198	SE	0	2000000	Keeper	https://images.fotmob.com/image_resources/playerimages/120569.png
+167	Emiliano Martinez	1992-09-02	195	AR	0	33000000	Keeper	https://images.fotmob.com/image_resources/playerimages/268375.png
+168	Lucas Digne	1993-07-20	178	FR	20	16000000	Left Back	https://images.fotmob.com/image_resources/playerimages/210111.png
+169	Kortney Hause	1995-07-16	182	GB-ENG	10	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/364549.png
+170	Tyrone Mings	1993-03-13	191	GB-ENG	11	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/419664.png
+171	Axel Disasi	1998-03-11	191	FR	24	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/696646.png
+172	Ezri Konsa	1997-10-23	183	GB-ENG	10	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/710159.png
+173	Matty Cash	1997-08-07	185	PL	27	25000000	Right Back	https://images.fotmob.com/image_resources/playerimages/729731.png
+174	Pau Torres	1997-01-16	192	ES	18	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/792645.png
+175	Ian Maatsen	2002-03-10	178	NL	17	45000000	Left Back	https://images.fotmob.com/image_resources/playerimages/966026.png
+176	Lamare Bogarde	2004-01-05	183	NL	0	5800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1190033.png
+177	Andres Garcia	2003-02-07	183	ES	5	1200000	Right Back	https://images.fotmob.com/image_resources/playerimages/1430406.png
+178	Ross Barkley	1993-12-05	189	GB-ENG	65	8500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/215384.png
+179	John McGinn	1994-10-18	175	GB-SCT	71	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/356406.png
+180	Youri Tielemans	1997-05-07	177	BE	89	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/465960.png
+181	Marco Asensio	1996-01-21	182	ES	102	22000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/498033.png
+182	Boubacar Kamara	1999-11-23	178	FR	5	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/816325.png
+183	Morgan Rogers	2002-07-26	187	GB-ENG	41	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/883080.png
+184	Amadou Onana	2001-08-16	195	BE	15	55000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1185748.png
+185	Jamaldeen Jimoh	2006-10-02	175	GB-ENG	1	0	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1557236.png
+186	Ollie Watkins	1995-12-30	180	GB-ENG	175	70000000	Striker	https://images.fotmob.com/image_resources/playerimages/540088.png
+187	Donyell Malen	1999-01-19	179	NL	126	30000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/660301.png
+188	Leon Bailey	1997-08-09	181	JM	83	48000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/671331.png
+189	Marcus Rashford	1997-10-31	185	GB-ENG	161	56000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/696365.png
+190	Jacob Ramsey	2001-05-28	180	GB-ENG	24	40000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1021929.png
+191	Bradley Burrowes	2008-03-04	175	GB-ENG	0	0	Striker	https://images.fotmob.com/image_resources/playerimages/1639163.png
+192	Bernd Leno	1992-03-04	190	DE	0	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/215168.png
+193	Steven-Andreas Benda	1998-10-01	192	DE	0	950000	Keeper	https://images.fotmob.com/image_resources/playerimages/887969.png
+194	Timothy Castagne	1995-12-05	185	BE	21	22000000	Right Back	https://images.fotmob.com/image_resources/playerimages/465750.png
+195	Kenny Tete	1995-10-09	180	NL	10	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/469804.png
+196	Joachim Andersen	1996-05-31	188	DK	11	37000000	Center Back	https://images.fotmob.com/image_resources/playerimages/503659.png
+197	Antonee Robinson	1997-08-08	183	US	8	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/662428.png
+198	Issa Diop	1997-01-09	194	FR	19	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/696443.png
+199	Ryan Sessegnon	2000-05-18	178	GB-ENG	38	13000000	Left Back	https://images.fotmob.com/image_resources/playerimages/773991.png
+200	Jorge Cuenca	1999-11-17	190	ES	10	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/821728.png
+201	Calvin Bassey	1999-12-31	185	NG	5	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/877401.png
+202	Tom Cairney	1991-01-20	185	GB-SCT	60	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/182962.png
+203	Harrison Reed	1995-01-27	181	GB-ENG	7	19000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/502420.png
+204	Sander Berge	1998-02-14	193	NO	24	22000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/540963.png
+205	Sasa Lukic	1996-08-13	183	RS	26	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/556972.png
+206	Andreas Pereira	1996-01-01	178	BR	34	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/575779.png
+207	Emile Smith Rowe	2000-07-28	182	GB-ENG	32	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/889534.png
+208	Joshua King	2007-01-03	175	GB-ENG	1	250000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1422593.png
+209	Willian	1988-08-09	175	BR	120	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/94086.png
+210	Raul Jiménez	1991-05-05	188	MX	187	6300000	Striker	https://images.fotmob.com/image_resources/playerimages/292313.png
+211	Adama Traoré	1996-01-25	178	ES	34	9500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/493647.png
+212	Harry Wilson	1997-03-22	173	GB-WLS	81	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/494417.png
+213	Alex Iwobi	1996-05-03	180	NG	48	30000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/604785.png
+214	Reiss Nelson	1999-12-10	175	GB-ENG	38	18000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/748382.png
+215	Carlos Vinicius	1995-03-25	190	BR	83	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/866201.png
+216	Rodrigo Muniz	2001-05-04	186	BR	39	22000000	Striker	https://images.fotmob.com/image_resources/playerimages/1128945.png
+217	Jason Steele	1990-08-18	188	GB-ENG	0	4000000	Keeper	https://images.fotmob.com/image_resources/playerimages/107917.png
+218	Thomas McGill	2000-03-25	185	CA	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/815080.png
+219	Bart Verbruggen	2002-08-18	193	NL	0	27000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1131987.png
+220	Carl Rushworth	2001-07-02	188	GB-ENG	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1187236.png
+221	Lewis Dunk	1991-11-21	192	GB-ENG	31	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/201690.png
+222	Adam Webster	1995-01-04	185	GB-ENG	17	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/303346.png
+223	Joel Veltman	1992-01-15	182	NL	17	14000000	Right Back	https://images.fotmob.com/image_resources/playerimages/304455.png
+224	Pervis Estupinán	1998-01-21	175	EC	22	35000000	Left Back	https://images.fotmob.com/image_resources/playerimages/688278.png
+225	Igor	1998-02-07	185	BR	1	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/768331.png
+226	Ferdi Kadioglu	1999-10-07	173	TR	40	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/774448.png
+227	Tariq Lamptey	2000-09-30	170	GH	5	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/955139.png
+228	Jan Paul van Hecke	2000-06-08	189	NL	7	33000000	Center Back	https://images.fotmob.com/image_resources/playerimages/974618.png
+229	Eiran Cashin	2001-11-09	184	IE	6	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1127305.png
+230	Jack Hinshelwood	2005-04-11	180	GB-ENG	5	19000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1251334.png
+231	James Milner	1986-01-04	175	GB-ENG	74	1500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/38807.png
+232	Matthew O'Riley	2000-11-21	187	DK	40	22000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/866686.png
+233	Georginio Rutter	2002-04-20	182	FR	39	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/956925.png
+234	Mats Wieffer	1999-11-16	188	NL	17	30500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/970243.png
+235	Yasin Ayari	2003-10-06	172	SE	10	5000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1168311.png
+236	Carlos Baleba	2004-01-03	179	CM	4	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1352713.png
+237	Diego Gomez	2003-03-27	183	PY	20	8100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1354561.png
+238	Adrian Mazilu	2005-09-13	186	RO	11	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1386101.png
+239	Brajan Gruda	2004-05-31	178	DE	6	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1430151.png
+240	Danny Welbeck	1990-11-26	185	GB-ENG	127	5300000	Striker	https://images.fotmob.com/image_resources/playerimages/113836.png
+241	Solly March	1994-07-20	180	GB-ENG	26	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/416850.png
+242	Kaoru Mitoma	1997-05-20	178	JP	71	48000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/862608.png
+243	Joao Pedro	2001-09-26	182	BR	64	52000000	Striker	https://images.fotmob.com/image_resources/playerimages/1021382.png
+244	Simon Adingra	2002-01-01	175	CI	41	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1227012.png
+245	Yankuba Minteh	2004-07-22	180	GM	26	19000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1400227.png
+246	Kepa Arrizabalaga	1994-10-03	189	ES	0	11000000	Keeper	https://images.fotmob.com/image_resources/playerimages/317564.png
+247	Will Dennis	2000-07-10	188	GB-ENG	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1096635.png
+248	Adam Smith	1991-04-29	180	GB-ENG	9	1500000	Right Back	https://images.fotmob.com/image_resources/playerimages/160447.png
+249	Marcos Senesi	1997-05-10	184	AR	16	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/785411.png
+250	James Hill	2002-01-10	184	GB-ENG	2	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/959407.png
+251	Julian Araujo	2001-08-13	178	MX	4	8500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1027447.png
+252	Illia Zabarnyi	2002-09-01	186	UA	4	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1140003.png
+253	Milos Kerkez	2003-11-07	174	HU	7	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1195281.png
+254	Matai Akinmboni	2006-10-17	191	US	0	1200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1347568.png
+255	Julio Soler	2005-02-16	175	AR	0	6250000	Left Back	https://images.fotmob.com/image_resources/playerimages/1358655.png
+256	Dean Huijsen	2005-04-14	195	ES	8	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1367619.png
+257	Ryan Christie	1995-02-22	178	GB-SCT	83	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/439369.png
+258	Lewis Cook	1997-02-03	175	GB-ENG	6	16000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/562724.png
+259	Tyler Adams	1999-02-14	175	US	7	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/729769.png
+260	Justin Kluivert	1999-05-05	175	NL	69	24000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/794253.png
+261	Alex Scott	2003-08-21	178	GB-ENG	9	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1233655.png
+262	Zain Silcott-Duberry	2005-07-09	177	GB-ENG	0	15000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1290411.png
+263	Ben Winterburn	2004-09-04	175	GB-ENG	0	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1697214.png
+264	Enes Ünal	1997-05-10	185	TR	115	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/464486.png
+265	David Brooks	1997-07-08	173	GB-WLS	36	8500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/674014.png
+266	Marcus Tavernier	1999-03-22	178	GB-ENG	31	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/789630.png
+267	Luis Sinisterra	1999-06-17	172	CO	60	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/846369.png
+268	Antoine Semenyo	2000-01-07	185	GH	51	22000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/933576.png
+269	Evanilson	1999-10-06	183	BR	90	37000000	Striker	https://images.fotmob.com/image_resources/playerimages/1098096.png
+270	Dango Ouattara	2002-02-11	177	BF	29	25000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1250253.png
+271	Daniel Jebbison	2003-07-11	190	CA	17	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/1253827.png
+272	Michael DaCosta	2005-03-05	186	ES	0	45000	forward	https://images.fotmob.com/image_resources/playerimages/1432570.png
+273	Remy Rees-Dottin	2006-03-06	175	GB-ENG	0	20000	forward	https://images.fotmob.com/image_resources/playerimages/1702426.png
+274	Mark Flekken	1993-06-13	189	NL	1	13000000	Keeper	https://images.fotmob.com/image_resources/playerimages/330643.png
+275	Hákon Rafn Valdimarsson	2001-10-13	188	IS	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/850962.png
+276	Ben Mee	1989-09-21	180	GB-ENG	17	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/240538.png
+277	Kristoffer Vassbakk Ajer	1998-04-17	196	NO	26	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/552718.png
+278	Rico Henry	1997-07-08	170	GB-ENG	8	25000000	Left Back	https://images.fotmob.com/image_resources/playerimages/562892.png
+279	Ethan Pinnock	1993-05-29	187	JM	18	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/711357.png
+280	Sepp van den Berg	2001-12-20	189	NL	9	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/919435.png
+281	Nathan Collins	2001-04-30	193	IE	10	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/961306.png
+282	Keane Lewis-Potter	2001-02-22	170	GB-ENG	37	20000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1010426.png
+283	Ji-Soo Kim	2004-12-24	189	KR	0	550000	Center Back	https://images.fotmob.com/image_resources/playerimages/1341538.png
+284	Michael Kayode	2004-07-10	179	IT	2	27000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1429912.png
+285	Christian Nørgaard	1994-03-10	185	DK	29	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/266520.png
+286	Mathias Jensen	1996-01-01	173	DK	29	25000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/650616.png
+287	Vitaly Janelt	1998-05-10	184	DE	17	25000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/688273.png
+288	Edmond-Paris Maghoma	2001-05-08	184	GB-ENG	11	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/886150.png
+289	Mikkel Damsgaard	2000-07-03	180	DK	22	14000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/888912.png
+290	Aaron Hickey	2002-06-10	185	GB-SCT	6	24000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1002039.png
+291	Yegor Yarmolyuk	2004-03-01	176	UA	9	9500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1157236.png
+292	Yunus Emre Konak	2006-01-10	181	TR	0	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1524063.png
+293	Yoane Wissa	1996-09-03	180	CD	119	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/666857.png
+294	Joshua Dasilva	1998-10-23	180	GB-ENG	23	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/759566.png
+295	Bryan Mbeumo	1999-08-07	171	CM	98	45000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/923312.png
+296	Fabio Carvalho	2002-08-30	170	PT	30	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/963965.png
+297	Kevin Schade	2001-11-27	183	DE	35	26000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1083796.png
+298	Thiago Rodrigues	2001-06-26	191	BR	62	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/1302005.png
+299	Gustavo Gomes	2005-11-20	173	BR	7	9000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1516030.png
+300	Remi Matthews	1994-02-10	184	GB-ENG	0	450000	Keeper	https://images.fotmob.com/image_resources/playerimages/562726.png
+301	Dean Henderson	1997-03-12	188	GB-ENG	0	16000000	Keeper	https://images.fotmob.com/image_resources/playerimages/719330.png
+302	Matt Turner	1994-06-24	190	US	0	7500000	Keeper	https://images.fotmob.com/image_resources/playerimages/729988.png
+303	Louie Moulden	2002-01-06	190	GB-ENG	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/997557.png
+304	Nathaniel Clyne	1991-04-05	175	GB-ENG	8	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/157838.png
+305	Marc Guehi	2000-07-13	182	GB-ENG	12	40000000	Center Back	https://images.fotmob.com/image_resources/playerimages/844425.png
+306	Maxence Lacroix	2000-04-06	190	FR	8	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/950485.png
+307	Chris Richards	2000-03-28	188	US	9	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/950829.png
+308	Chadi Riad	2003-06-17	187	MA	4	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1187506.png
+309	Joel Ward	1989-10-29	188	GB-ENG	12	1300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/146830.png
+310	Will Hughes	1995-04-17	185	GB-ENG	24	9300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/295067.png
+311	Jefferson Lerma	1994-10-25	179	CO	26	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/466672.png
+312	Daichi Kamada	1996-08-05	184	JP	84	22000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/621515.png
+313	Ben Chilwell	1996-12-21	178	GB-ENG	14	23000000	midfielder	https://images.fotmob.com/image_resources/playerimages/672469.png
+314	Ismaila Sarr	1998-02-25	185	SN	85	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/771294.png
+315	Eberechi Eze	1998-06-29	178	GB-ENG	60	60000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/818975.png
+316	Daniel Munoz	1996-05-25	183	CO	39	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/859282.png
+317	Cheick Oumar Doucouré	2000-01-08	180	ML	8	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/951954.png
+318	Tyrick Mitchell	1999-09-01	174	GB-ENG	3	27000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1120224.png
+319	Adam Wharton	2004-02-06	182	GB-ENG	4	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1296650.png
+320	Malcolm Ebiowei	2003-09-04	185	GB-ENG	1	1600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1308370.png
+321	Justin Devenny	2003-10-11	175	GB-NIR	11	130000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1336751.png
+322	Caleb Kporha	2006-07-15	175	GB-ENG	0	1300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1418099.png
+323	Franco Umeh-Chibueze	2005-01-26	175	IE	4	90000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1437781.png
+324	Jean-Philippe Mateta	1997-06-28	192	FR	128	22000000	Striker	https://images.fotmob.com/image_resources/playerimages/706297.png
+325	Edward Nketiah	1999-05-30	175	GB-ENG	73	32000000	Striker	https://images.fotmob.com/image_resources/playerimages/860920.png
+326	Matheus Franca	2004-04-01	182	BR	10	18000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1316124.png
+327	Romain Esse	2005-05-13	178	GB-ENG	10	5300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1428401.png
+328	Asmir Begovic	1987-06-20	199	BA	1	320000	Keeper	https://images.fotmob.com/image_resources/playerimages/46518.png
+329	Jordan Pickford	1994-03-07	185	GB-ENG	0	25000000	Keeper	https://images.fotmob.com/image_resources/playerimages/303919.png
+330	Joao Virginia	1999-10-10	191	PT	0	850000	Keeper	https://images.fotmob.com/image_resources/playerimages/959247.png
+331	Ashley Young	1985-07-09	175	GB-ENG	86	550000	Right Back	https://images.fotmob.com/image_resources/playerimages/23354.png
+332	Seamus Coleman	1988-10-11	177	IE	31	550000	Right Back	https://images.fotmob.com/image_resources/playerimages/77690.png
+333	James Tarkowski	1992-11-19	185	GB-ENG	21	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/243138.png
+334	Michael Keane	1993-01-11	191	GB-ENG	30	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/290410.png
+335	Vitaliy Mykolenko	1999-05-29	180	UA	13	33000000	Left Back	https://images.fotmob.com/image_resources/playerimages/874025.png
+336	Jarrad Branthwaite	2002-06-27	195	GB-ENG	9	47000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1030829.png
+337	Jake O'Brien	2001-05-15	197	IE	10	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1098607.png
+338	Tyler Onyango	2003-03-04	190	GB-ENG	0	550000	Center Back	https://images.fotmob.com/image_resources/playerimages/1109489.png
+339	Idrissa Gana Gueye	1989-09-26	174	SN	27	3500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/179410.png
+340	Abdoulaye Doucouré	1993-01-01	184	ML	56	9500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/352887.png
+341	Orel Mangala	1998-03-18	180	BE	11	22000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/765693.png
+342	Dwight McNeil	1999-11-22	183	GB-ENG	22	25000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/939542.png
+343	James Garner	2001-03-13	182	GB-ENG	13	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/950474.png
+344	Nathan Patterson	2001-10-16	189	GB-SCT	4	19000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1112684.png
+345	Carlos Alcaraz	2002-11-30	183	AR	24	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1128965.png
+346	Tim Iroegbunam	2003-06-30	183	GB-ENG	3	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1203512.png
+347	Dominic Calvert-Lewin	1997-03-16	187	GB-ENG	97	23000000	Striker	https://images.fotmob.com/image_resources/playerimages/612150.png
+348	Jack Harrison	1996-11-20	175	GB-ENG	53	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/751649.png
+349	Jesper Lindstrøm	2000-02-29	181	DK	32	25000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/958335.png
+350	Iliman Ndiaye	2000-03-06	180	SN	37	16000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/965764.png
+351	Armando Broja	2001-09-10	191	AL	30	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/1077975.png
+352	Beto	1998-01-31	194	GW	70	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/1079485.png
+353	Youssef Chermiti	2004-05-24	192	PT	10	10000000	Striker	https://images.fotmob.com/image_resources/playerimages/1356310.png
+354	Tom Heaton	1986-04-15	188	GB-ENG	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/24155.png
+355	Andre Onana	1996-04-02	190	CM	0	30000000	Keeper	https://images.fotmob.com/image_resources/playerimages/611491.png
+356	Altay Bayindir	1998-04-14	198	TR	0	13000000	Keeper	https://images.fotmob.com/image_resources/playerimages/866967.png
+357	Jonny Evans	1988-01-03	188	GB-NIR	28	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/43248.png
+358	Harry Maguire	1993-03-05	194	GB-ENG	42	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/255610.png
+359	Victor Nilsson Lindelöf	1994-07-17	187	SE	13	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/258269.png
+360	Luke Shaw	1995-07-12	178	GB-ENG	8	37000000	Left Back	https://images.fotmob.com/image_resources/playerimages/362694.png
+361	Diogo Dalot	1999-03-18	183	PT	17	43000000	Left Back	https://images.fotmob.com/image_resources/playerimages/751550.png
+362	Matthijs de Ligt	1999-08-12	187	NL	31	68000000	Center Back	https://images.fotmob.com/image_resources/playerimages/769895.png
+363	Noussair Mazraoui	1997-11-14	183	MA	25	29000000	Center Back	https://images.fotmob.com/image_resources/playerimages/775539.png
+364	Lisandro Martinez	1998-01-18	178	AR	13	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/847983.png
+365	Leny Yoro	2005-11-13	190	FR	4	55000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1358581.png
+366	Ayden Heaven	2006-09-22	189	GB-ENG	0	350000	Center Back	https://images.fotmob.com/image_resources/playerimages/1559639.png
+367	Christian Eriksen	1992-02-14	182	DK	162	13000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/157723.png
+368	Casemiro	1992-02-23	185	BR	72	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/208494.png
+369	Bruno Fernandes	1994-09-08	179	PT	207	75000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/422685.png
+370	Mason Mount	1999-01-10	181	GB-ENG	71	40000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/750032.png
+371	Manuel Ugarte	2001-04-11	182	UY	7	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1035614.png
+372	Kobbie Mainoo	2005-04-19	184	GB-ENG	7	58000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1292810.png
+373	Toby Collyer	2004-01-03	180	GB-ENG	0	2000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1421810.png
+374	Patrick Dorgu	2004-10-26	175	DK	8	22000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1526560.png
+375	Joshua Zirkzee	2001-05-22	193	NL	61	54000000	Striker	https://images.fotmob.com/image_resources/playerimages/950830.png
+376	Amad Diallo	2002-07-11	174	CI	31	25000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1070052.png
+377	Rasmus Højlund	2003-02-04	191	DK	60	70000000	Striker	https://images.fotmob.com/image_resources/playerimages/1199272.png
+378	Alejandro Garnacho	2004-07-01	180	AR	29	50000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1203665.png
+379	Fraser Forster	1988-03-17	201	GB-ENG	0	1600000	Keeper	https://images.fotmob.com/image_resources/playerimages/95336.png
+380	Guglielmo Vicario	1996-10-07	194	IT	0	40000000	Keeper	https://images.fotmob.com/image_resources/playerimages/538501.png
+381	Alfie Whiteman	1998-10-02	189	GB-ENG	0	550000	Keeper	https://images.fotmob.com/image_resources/playerimages/795539.png
+382	Brandon Austin	1999-01-08	188	GB-ENG	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/862993.png
+383	Antonin Kinsky	2003-03-13	190	CZ	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1341475.png
+384	Ben Davies	1993-04-24	181	GB-WLS	15	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/276121.png
+385	Sergio Reguilon	1996-12-16	178	ES	15	13000000	Left Back	https://images.fotmob.com/image_resources/playerimages/724436.png
+386	Kevin Danso	1998-09-19	190	AT	15	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/754126.png
+387	Cristian Romero	1998-04-27	185	AR	16	65000000	Center Back	https://images.fotmob.com/image_resources/playerimages/789066.png
+388	Djed Spence	2000-08-09	184	GB-ENG	7	8500000	Left Back	https://images.fotmob.com/image_resources/playerimages/894803.png
+389	Pedro Porro	1999-09-13	176	ES	26	47000000	Right Back	https://images.fotmob.com/image_resources/playerimages/941573.png
+390	Destiny Udogie	2002-11-28	188	IT	12	45000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1052898.png
+391	Micky van de Ven	2001-04-19	193	NL	7	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1097466.png
+392	Radu Dragusin	2002-02-03	191	RO	9	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1203661.png
+393	Archie Gray	2006-03-12	187	GB-ENG	2	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1323305.png
+394	James Maddison	1996-11-23	175	GB-ENG	94	75000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/493165.png
+395	Rodrigo Bentancur	1997-06-25	187	UY	17	36000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/620618.png
+396	Yves Bissouma	1996-08-30	182	ML	20	38000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/724306.png
+397	Pape Sarr	2002-09-14	184	SN	19	40000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1107280.png
+398	Lucas Bergvall	2006-02-02	186	SE	12	27000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1386775.png
+399	Heung-Min Son	1992-07-08	184	KR	280	48000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/212867.png
+400	Timo Werner	1996-03-06	181	DE	199	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/450980.png
+401	Dominic Solanke	1997-09-14	187	GB-ENG	118	42000000	Striker	https://images.fotmob.com/image_resources/playerimages/591734.png
+402	Richarlison	1997-05-10	184	BR	132	35000000	Striker	https://images.fotmob.com/image_resources/playerimages/654908.png
+403	Dejan Kulusevski	2000-04-25	186	SE	53	50000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/935379.png
+404	Brennan Johnson	2001-05-23	186	GB-WLS	69	40000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1076756.png
+405	Dane Scarlett	2004-03-24	179	GB-ENG	30	1900000	Striker	https://images.fotmob.com/image_resources/playerimages/1113753.png
+406	Mathys Tel	2005-04-27	183	FR	42	32000000	Striker	https://images.fotmob.com/image_resources/playerimages/1288111.png
+407	Wilson Odobert	2004-11-28	182	FR	13	11000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1341387.png
+408	Mikey Moore	2007-08-11	180	GB-ENG	19	40000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1407250.png
+409	Daniel Bentley	1993-07-13	188	GB-ENG	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/189103.png
+410	Sam Johnstone	1993-03-25	193	GB-ENG	0	13000000	Keeper	https://images.fotmob.com/image_resources/playerimages/280287.png
+411	José Sá	1993-01-17	192	PT	0	17000000	Keeper	https://images.fotmob.com/image_resources/playerimages/416175.png
+412	Tom King	1995-03-09	186	GB-WLS	1	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/581530.png
+413	Craig Dawson	1990-05-06	188	GB-ENG	60	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/169162.png
+414	Matt Doherty	1992-01-16	185	IE	47	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/239920.png
+415	Santiago Bueno	1998-11-09	189	UY	9	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/848034.png
+416	Toti Gomes	1999-01-16	188	PT	6	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1013277.png
+417	Emmanuel Agbadou	1997-06-17	192	CI	11	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1114979.png
+418	Yerson Mosquera	2001-05-02	187	CO	8	5000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1200657.png
+419	Nasser Djiga	2002-11-15	187	BF	5	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1273707.png
+420	Bastien Meupiyou	2006-03-19	191	FR	3	950000	Center Back	https://images.fotmob.com/image_resources/playerimages/1487920.png
+421	Pedro Lima	2006-07-01	174	BR	2	5200000	Right Back	https://images.fotmob.com/image_resources/playerimages/1610952.png
+422	Pablo Sarabia	1992-05-11	176	ES	137	8000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/240054.png
+423	Nélson Semedo	1993-11-16	180	PT	12	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/470834.png
+424	Jean-Ricner Bellegarde	1998-06-27	170	HT	19	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/769166.png
+425	Marshall Munetsi	1996-06-22	187	ZW	28	12000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/786580.png
+426	Matheus Cunha	1999-05-27	184	BR	85	55000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/863098.png
+427	Rayan Ait Nouri	2001-06-06	179	DZ	12	37000000	Left Back	https://images.fotmob.com/image_resources/playerimages/933845.png
+428	Thomas Doyle	2001-10-17	172	GB-ENG	15	8000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/940442.png
+429	Boubacar Traore	2001-08-20	183	ML	5	6200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1054122.png
+430	Andre	2001-07-16	176	BR	4	27000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1174296.png
+431	Joao Gomes	2001-02-12	176	BR	11	40000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1174672.png
+432	Rodrigo Gomes	2003-07-07	171	PT	21	15000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1192166.png
+433	Goncalo Guedes	1996-11-29	179	PT	85	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/536455.png
+434	Hee-Chan Hwang	1996-01-26	177	KR	108	24000000	Striker	https://images.fotmob.com/image_resources/playerimages/620026.png
+435	Jørgen Strand Larsen	2000-02-06	193	NO	81	27000000	Striker	https://images.fotmob.com/image_resources/playerimages/821100.png
+436	Sasa Kalajdzic	1997-07-07	200	AT	57	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/858198.png
+437	Carlos Forbs	2004-03-19	169	PT	7	8500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1186529.png
+438	Leon Chiwome	2006-01-10	175	GB-ENG	4	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/1396741.png
+439	Enso Gonzalez	2005-01-20	169	PY	4	5000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1458595.png
+440	Lukasz Fabianski	1985-04-18	190	PL	0	800000	Keeper	https://images.fotmob.com/image_resources/playerimages/30973.png
+441	Alphonse Areola	1993-02-27	195	FR	0	13000000	Keeper	https://images.fotmob.com/image_resources/playerimages/210164.png
+442	Wesley Foderingham	1991-01-14	185	GB-ENG	0	950000	Keeper	https://images.fotmob.com/image_resources/playerimages/212944.png
+443	Aaron Cresswell	1989-12-15	170	GB-ENG	24	950000	Center Back	https://images.fotmob.com/image_resources/playerimages/155782.png
+444	Emerson	1994-08-03	176	IT	14	14000000	Left Back	https://images.fotmob.com/image_resources/playerimages/267371.png
+445	Vladimir Coufal	1992-08-22	176	CZ	15	8200000	Right Back	https://images.fotmob.com/image_resources/playerimages/307317.png
+446	Konstantinos Mavropanos	1997-12-11	194	GR	15	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/719219.png
+447	Aaron Wan-Bissaka	1997-11-26	183	GB-ENG	4	21000000	Right Back	https://images.fotmob.com/image_resources/playerimages/760320.png
+448	Max Kilman	1997-05-23	192	GB-ENG	4	37000000	Center Back	https://images.fotmob.com/image_resources/playerimages/865931.png
+449	Jean-Clair Todibo	1999-12-30	190	FR	3	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/955214.png
+450	Kaelan Casey	2004-10-28	185	GB-ENG	0	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1302814.png
+451	James Ward-Prowse	1994-11-01	173	GB-ENG	70	33000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/279490.png
+452	Tomas Soucek	1995-02-27	190	CZ	94	35000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/524437.png
+453	Guido Rodriguez	1994-04-12	185	AR	28	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/586768.png
+454	Carlos Soler	1997-01-02	183	ES	54	22000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/708890.png
+455	Lucas Paquetá	1997-08-27	180	BR	69	70000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/766435.png
+456	Edson Álvarez	1997-10-24	186	MX	26	40000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/783505.png
+457	Andy Irving	2000-05-13	190	GB-SCT	24	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/863359.png
+458	Oliver Scarles	2005-12-12	182	GB-ENG	0	450000	Left Back	https://images.fotmob.com/image_resources/playerimages/1315319.png
+459	Lewis Orford	2006-02-18	187	GB-ENG	2	450000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1331666.png
+460	Luis Guilherme	2006-02-09	175	BR	3	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1458757.png
+461	Michail Antonio	1990-03-28	180	JM	137	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/158545.png
+462	Danny Ings	1992-07-23	178	GB-ENG	127	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/214426.png
+463	Niclas Füllkrug	1993-02-09	188	DE	140	16000000	Striker	https://images.fotmob.com/image_resources/playerimages/276791.png
+464	Jarrod Bowen	1996-12-20	174	GB-ENG	125	55000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/523825.png
+465	Mohammed Kudus	2000-08-02	175	GH	76	53000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/891743.png
+466	Crysencio Summerville	2001-10-30	174	NL	40	23000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/941213.png
+467	Evan Ferguson	2004-10-19	188	IE	26	43000000	Striker	https://images.fotmob.com/image_resources/playerimages/1068482.png
+468	Christian Walton	1995-11-09	196	GB-ENG	0	950000	Keeper	https://images.fotmob.com/image_resources/playerimages/512013.png
+469	Alex Palmer	1996-08-10	183	GB-ENG	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/643228.png
+470	Arijanet Muric	1998-11-07	197	XK	0	8000000	Keeper	https://images.fotmob.com/image_resources/playerimages/760752.png
+471	Cieran Slicker	2002-09-15	191	GB-SCT	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/1107647.png
+472	Conor Townsend	1993-03-04	168	GB-ENG	14	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/295069.png
+473	Cameron Burgess	1995-10-21	194	AU	20	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/564842.png
+474	Ben Godfrey	1998-01-15	183	GB-ENG	8	10000000	Right Back	https://images.fotmob.com/image_resources/playerimages/662936.png
+475	Axel Tuanzebe	1997-11-14	183	CD	1	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/690149.png
+476	Ben Johnson	2000-01-24	175	GB-ENG	3	9000000	Right Back	https://images.fotmob.com/image_resources/playerimages/770267.png
+477	Dara O'Shea	1999-03-04	185	IE	12	7300000	Center Back	https://images.fotmob.com/image_resources/playerimages/789578.png
+478	Luke Woolfenden	1998-10-21	183	GB-ENG	8	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/866688.png
+479	Leif Davis	1999-12-31	183	GB-ENG	6	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/980381.png
+480	Jacob Greaves	2000-09-12	193	GB-ENG	7	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1079103.png
+481	Somto Boniface	2006-03-11	175	GB-ENG	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1469135.png
+482	Sam Morsy	1991-09-10	173	EG	34	950000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/185326.png
+483	Massimo Luongo	1992-09-25	176	AU	40	550000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/305219.png
+484	Conor Chaplin	1997-02-16	178	GB-ENG	105	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/605647.png
+485	Kalvin Phillips	1995-12-02	177	GB-ENG	17	22000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/609755.png
+486	Jack Taylor	1998-06-23	185	IE	45	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/789507.png
+487	Jens-Lys Cajuste	1999-08-10	188	SE	9	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/801120.png
+488	Julio Enciso	2004-01-23	173	PY	30	27000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1073742.png
+489	Omari Hutchinson	2003-10-29	174	GB-ENG	15	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1215652.png
+490	Wes Burns	1994-11-23	173	GB-WLS	72	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/421768.png
+491	Sammie Szmodics	1995-09-24	168	IE	114	7300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/491827.png
+492	Chiedozie Ogbene	1997-05-01	175	IE	34	8300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/674009.png
+493	George Hirst	1999-02-15	191	GB-SCT	44	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/750033.png
+494	Nathan Broadhead	1998-04-05	178	GB-WLS	52	4500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/760329.png
+495	Jack Clarke	2000-11-23	181	GB-ENG	33	17000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/914402.png
+496	Jaden Philogene-Bidace	2002-02-08	191	GB-ENG	27	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1089645.png
+497	Liam Delap	2003-02-08	186	GB-ENG	39	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/1113903.png
+498	Danny Ward	1993-06-22	191	GB-WLS	0	2300000	Keeper	https://images.fotmob.com/image_resources/playerimages/254472.png
+499	Daniel Iversen	1997-07-19	191	DK	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/617763.png
+500	Mads Hermansen	2000-07-11	187	DK	0	9500000	Keeper	https://images.fotmob.com/image_resources/playerimages/967941.png
+501	Jakub Stolarczyk	2000-12-19	194	PL	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/1096327.png
+502	Jannik Vestergaard	1992-08-03	199	DK	34	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/205893.png
+503	Conor Coady	1993-02-25	185	GB-ENG	21	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/247761.png
+504	Ricardo Pereira	1993-10-06	175	PT	35	8500000	Right Back	https://images.fotmob.com/image_resources/playerimages/306128.png
+505	Harry Souttar	1998-10-22	198	AU	18	7300000	Center Back	https://images.fotmob.com/image_resources/playerimages/671518.png
+506	Wout Faes	1998-04-03	187	BE	13	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/693678.png
+507	James Justin	1998-02-23	183	GB-ENG	18	18000000	Right Back	https://images.fotmob.com/image_resources/playerimages/710158.png
+508	Luke Thomas	2001-06-10	181	GB-ENG	2	6500000	Left Back	https://images.fotmob.com/image_resources/playerimages/916332.png
+509	Memeh Caleb Okoli	2001-07-13	191	IT	3	8300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1006676.png
+510	Woyo Coulibaly	1999-05-26	188	FR	1	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1074476.png
+511	Victor Kristiansen	2002-12-16	181	DK	1	18000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1211437.png
+512	Harry Winks	1996-02-02	178	GB-ENG	9	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/528453.png
+513	Wilfred Ndidi	1996-12-16	183	NG	25	20000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/533228.png
+514	Oliver Skipp	2000-09-16	185	GB-ENG	2	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/873014.png
+515	Boubakary Soumaré	1999-02-27	188	FR	3	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/882401.png
+516	Bilal El Khannouss	2004-05-10	180	MA	9	32000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1340895.png
+517	Michael Golding	2006-05-23	179	GB-ENG	6	350000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1398484.png
+518	Jordan Ayew	1991-09-11	182	GH	120	4200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/154280.png
+519	Bobby Reid	1993-02-02	170	JM	77	6000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/262550.png
+520	Jamie Vardy	1987-01-11	179	GB-ENG	242	1200000	Striker	https://images.fotmob.com/image_resources/playerimages/286119.png
+521	Odsonne Edouard	1998-01-16	187	FR	150	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/637746.png
+522	Patson Daka	1998-10-09	183	ZM	124	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/644459.png
+523	Stephy Mavididi	1998-05-31	180	GB-ENG	57	9300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/759580.png
+524	Kasey McAteer	2001-11-22	179	IE	8	950000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1113915.png
+525	Abdul Fatawu	2004-03-08	177	GH	13	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1265626.png
+526	Facundo Buonanotte	2004-12-23	174	AR	14	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1336566.png
+527	Jeremy Monga	2009-07-10	175	GB-ENG	5	20000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1677188.png
+528	Alex McCarthy	1989-12-03	193	GB-ENG	0	600000	Keeper	https://images.fotmob.com/image_resources/playerimages/119079.png
+529	Joe Lumley	1995-02-15	190	GB-ENG	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/574448.png
+530	Aaron Ramsdale	1998-05-14	188	GB-ENG	0	28000000	Keeper	https://images.fotmob.com/image_resources/playerimages/746395.png
+531	Jack Stephens	1994-01-27	185	GB-ENG	7	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/215387.png
+532	Charlie Taylor	1993-09-18	176	GB-ENG	4	3500000	Left Back	https://images.fotmob.com/image_resources/playerimages/289137.png
+533	Ryan Manning	1996-06-14	172	IE	38	2500000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/435513.png
+534	Jan Bednarek	1996-04-12	189	PL	13	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/490868.png
+535	James Bree	1997-12-11	178	GB-ENG	4	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/539939.png
+536	Kyle Walker-Peters	1997-04-13	173	GB-ENG	7	23000000	Right Back	https://images.fotmob.com/image_resources/playerimages/734042.png
+537	Yukinari Sugawara	2000-06-28	179	JP	18	11500000	Right Back	https://images.fotmob.com/image_resources/playerimages/924610.png
+538	Armel Bella-Kotchap	2001-12-11	190	DE	1	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/951765.png
+539	Nathan Wood	2002-05-31	188	GB-ENG	1	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/953859.png
+540	Taylor Harwood-Bellis	2002-01-30	188	GB-ENG	12	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/966021.png
+541	Welington	2001-02-19	177	BR	2	3500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1118192.png
+542	Juan Larios	2004-01-12	170	ES	0	5000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1195885.png
+543	Joachim Kayi Sanda	2006-11-29	186	FR	0	850000	Center Back	https://images.fotmob.com/image_resources/playerimages/1487907.png
+544	Adam Lallana	1988-05-10	172	GB-ENG	88	1300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/37234.png
+545	Joe Aribo	1996-07-21	183	NG	53	5500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/798659.png
+546	William Smallbone	2000-02-21	173	IE	17	5500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/807925.png
+547	Flynn Downes	1999-01-20	172	GB-ENG	7	9500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/844943.png
+548	Albert Grønbæk	2001-05-23	185	DK	41	11000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1133381.png
+549	Lesley Ugochukwu	2004-03-26	188	FR	2	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1200631.png
+550	Tyler Dibling	2006-02-17	178	GB-ENG	9	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1292833.png
+551	Mateus Fernandes	2004-07-10	178	PT	9	8300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1356312.png
+552	Ryan Fraser	1994-02-24	163	GB-SCT	48	3500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/230916.png
+553	Paul Onuachu	1994-05-28	202	NG	180	11000000	Striker	https://images.fotmob.com/image_resources/playerimages/412357.png
+554	Ross Stewart	1996-07-11	188	GB-SCT	93	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/776159.png
+555	Cameron Archer	2001-12-09	181	GB-ENG	44	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1086647.png
+556	Kamaldeen Sulemana	2002-02-15	174	GH	24	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1130691.png
+557	Rento Takaoka	2007-03-12	165	JP	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1580251.png
+558	Wojciech Szczesny	1990-04-18	195	PL	0	1300000	Keeper	https://images.fotmob.com/image_resources/playerimages/169718.png
+559	Marc-Andre ter Stegen	1992-04-30	187	DE	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/184554.png
+560	Inaki Pena	1999-03-02	184	ES	0	8500000	Keeper	https://images.fotmob.com/image_resources/playerimages/990996.png
+561	Inigo Martinez	1991-05-17	181	ES	32	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/282676.png
+562	Andreas Christensen	1996-04-10	188	DK	19	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/449232.png
+563	Jules Koundé	1998-11-12	180	FR	21	62000000	Right Back	https://images.fotmob.com/image_resources/playerimages/705450.png
+564	Ronald Araujo	1999-03-07	192	UY	25	0	Center Back	https://images.fotmob.com/image_resources/playerimages/921253.png
+565	Eric Garcia	2001-01-09	182	ES	11	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/940573.png
+566	Alejandro Balde	2003-10-18	175	ES	3	45000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1254166.png
+567	Héctor Fort	2006-08-02	185	ES	2	600000	Right Back	https://images.fotmob.com/image_resources/playerimages/1490110.png
+568	Pau Cubarsi	2007-01-22	184	ES	1	35000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1532137.png
+569	Gerard Martin	2002-02-26	186	ES	1	450000	Left Back	https://images.fotmob.com/image_resources/playerimages/1598982.png
+570	Dani Olmo	1998-05-07	180	ES	92	62000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/614834.png
+571	Frenkie de Jong	1997-05-12	181	NL	35	48000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/638622.png
+572	Pedri	2002-11-25	174	ES	31	122000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1083323.png
+573	Pablo Torre	2003-04-03	173	ES	24	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1233404.png
+574	Gavi	2004-08-05	173	ES	15	95000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1279040.png
+575	Marc Casado	2003-09-14	172	ES	1	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1384883.png
+576	Fermin Lopez	2003-05-11	176	ES	35	35000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1404415.png
+577	Marc Bernal	2007-05-26	191	ES	2	1000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1573126.png
+578	Robert Lewandowski	1988-08-21	185	PL	668	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/93447.png
+579	Raphinha	1996-12-14	176	BR	120	90000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/696679.png
+580	Ferran Torres	2000-02-29	184	ES	97	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/881771.png
+581	Ansu Fati	2002-10-31	178	ES	35	12000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1086012.png
+582	Pau Victor	2001-11-26	184	ES	43	5800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1159237.png
+583	Lamine Yamal	2007-07-13	180	ES	29	190000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1467236.png
+584	Thibaut Courtois	1992-05-11	199	BE	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/170323.png
+585	Andriy Lunin	1999-02-11	191	UA	0	30000000	Keeper	https://images.fotmob.com/image_resources/playerimages/800882.png
+586	David Alaba	1992-06-24	180	AT	57	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/121633.png
+587	Antonio Rüdiger	1993-03-03	190	DE	31	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/276738.png
+588	Daniel Carvajal	1992-01-11	173	ES	20	14000000	Right Back	https://images.fotmob.com/image_resources/playerimages/282674.png
+589	Lucas Vázquez	1991-07-01	173	ES	57	4000000	Right Back	https://images.fotmob.com/image_resources/playerimages/359193.png
+590	Jesus Vallejo	1997-01-05	183	ES	5	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/574631.png
+591	Ferland Mendy	1995-06-08	178	FR	12	27000000	Left Back	https://images.fotmob.com/image_resources/playerimages/623537.png
+592	Francisco Garcia	1999-08-14	169	ES	9	18000000	Left Back	https://images.fotmob.com/image_resources/playerimages/750028.png
+593	Éder Militao	1998-01-18	186	BR	25	70000000	Center Back	https://images.fotmob.com/image_resources/playerimages/844415.png
+594	Raul Asencio	2003-02-13	184	ES	0	33000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1580528.png
+595	Luka Modric	1985-09-09	174	HR	116	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/31097.png
+596	Daniel Ceballos	1996-08-07	176	ES	25	7000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/531629.png
+597	Federico Valverde	1998-07-22	182	UY	48	130000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/743533.png
+598	Aurélien Tchouaméni	2000-01-27	185	FR	19	95000000	Center Back	https://images.fotmob.com/image_resources/playerimages/914458.png
+599	Eduardo Camavinga	2002-11-10	182	FR	14	84000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1015185.png
+600	Jude Bellingham	2003-06-29	186	GB-ENG	75	190000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1077894.png
+601	Kylian Mbappé	1998-12-20	178	FR	375	190000000	Striker	https://images.fotmob.com/image_resources/playerimages/701154.png
+602	Brahim Diaz	1999-08-03	170	MA	54	45000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/750027.png
+603	Vinicius Junior	2000-07-12	177	BR	135	210000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/846033.png
+604	Rodrygo	2001-01-09	174	BR	96	102000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/895362.png
+605	Arda Güler	2005-02-25	176	TR	26	47000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1253890.png
+606	Endrick	2006-07-21	173	BR	34	50000000	Striker	https://images.fotmob.com/image_resources/playerimages/1406729.png
+607	Jan Oblak	1993-01-07	189	SI	0	25000000	Keeper	https://images.fotmob.com/image_resources/playerimages/177126.png
+608	Juan Musso	1994-05-06	191	AR	0	6000000	Keeper	https://images.fotmob.com/image_resources/playerimages/389050.png
+609	Antonio Gomis	2003-05-20	188	ES	0	200000	keeper	https://images.fotmob.com/image_resources/playerimages/1338967.png
+610	Axel Witsel	1989-01-12	186	BE	92	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/39591.png
+611	César Azpilicueta	1989-08-28	178	ES	22	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/72541.png
+612	José Giménez	1995-01-20	185	UY	21	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/474589.png
+613	Clément Lenglet	1995-06-17	186	FR	23	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/488412.png
+614	Reinildo	1994-01-21	178	MZ	10	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/600524.png
+615	Marcos Llorente	1995-01-30	180	ES	37	40000000	Right Back	https://images.fotmob.com/image_resources/playerimages/602563.png
+616	Robin Le Normand	1996-11-11	187	ES	13	40000000	Center Back	https://images.fotmob.com/image_resources/playerimages/609516.png
+617	Javi Galán	1994-11-19	172	ES	8	8000000	Left Back	https://images.fotmob.com/image_resources/playerimages/695062.png
+618	Nahuel Molina	1998-04-06	175	AR	20	35000000	Right Back	https://images.fotmob.com/image_resources/playerimages/726345.png
+619	Ilias Kostis	2003-02-27	188	CY	3	350000	Center Back	https://images.fotmob.com/image_resources/playerimages/1407076.png
+620	Geronimo Spina	2005-02-09	175	AR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1684516.png
+621	Koke	1992-01-08	176	ES	51	17000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/184533.png
+622	Rodrigo De Paul	1994-05-24	178	AR	59	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/324578.png
+623	Conor Gallagher	2000-02-06	182	GB-ENG	34	50000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/966027.png
+624	Rodrigo Riquelme	2000-04-02	174	ES	26	23000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/1072200.png
+625	Samuel Dias Lino	1999-12-23	178	BR	51	25000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1082941.png
+626	Giuliano Simeone	2002-12-18	180	AR	45	3500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1226147.png
+627	Javier Serrano	2003-01-16	178	ES	0	500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1279726.png
+628	Pablo Barrios	2003-06-15	181	ES	5	52000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1338192.png
+629	Antoine Griezmann	1991-03-21	174	FR	334	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/184138.png
+630	Ángel Correa	1995-03-09	173	AR	109	22000000	Striker	https://images.fotmob.com/image_resources/playerimages/432950.png
+631	Alexander Sørloth	1995-12-05	193	NO	174	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/440330.png
+632	Thomas Lemar	1995-11-12	172	FR	44	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/468931.png
+633	Victor Mollejo	2001-01-21	176	ES	32	3300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/867647.png
+634	Julián Álvarez	2000-01-31	170	AR	129	95000000	Striker	https://images.fotmob.com/image_resources/playerimages/974753.png
+635	Unai Simon	1997-06-11	190	ES	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/660625.png
+636	Julen Agirrezabala	2000-12-26	187	ES	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1280020.png
+637	Yuri Berchiche	1990-02-10	181	ES	28	2400000	Left Back	https://images.fotmob.com/image_resources/playerimages/80295.png
+638	Oscar de Marcos	1989-04-14	180	ES	43	1800000	Right Back	https://images.fotmob.com/image_resources/playerimages/181297.png
+639	Inigo Lekue	1993-05-04	179	ES	5	3500000	Left Back	https://images.fotmob.com/image_resources/playerimages/616544.png
+640	Yeray Álvarez	1995-01-24	183	ES	6	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/639450.png
+641	Unai Nunez	1997-01-30	186	ES	7	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/805352.png
+642	Andoni Gorosabel	1996-08-04	174	ES	3	5500000	Right Back	https://images.fotmob.com/image_resources/playerimages/839893.png
+643	Daniel Vivian	1999-07-05	183	ES	12	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/940743.png
+644	Aitor Paredes	2000-04-29	186	ES	11	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1191407.png
+645	Adama Boiro	2002-06-22	182	ES	3	500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1331249.png
+646	Inigo Ruiz de Galarreta	1993-08-06	174	ES	10	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/282462.png
+647	Mikel Vesga	1993-04-08	191	ES	16	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/616545.png
+648	Oihan Sancet	2000-04-25	188	ES	50	40000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/950545.png
+649	Benat Prados	2001-02-08	180	ES	10	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1229176.png
+650	Unai Gomez	2003-05-25	183	ES	11	6500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1436270.png
+651	Mikel Jauregizar	2003-11-13	177	ES	6	850000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1553099.png
+652	Alex Berenguer	1995-07-04	175	ES	48	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/574629.png
+653	Inaki Williams	1994-06-15	186	GH	135	30000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/604105.png
+654	Gorka Guruzeta	1996-09-12	188	ES	76	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/711231.png
+655	Nico Williams	2002-07-12	181	ES	44	74000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1202110.png
+656	Alvaro Djalo	1999-08-16	176	ES	39	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1355668.png
+657	Maroan Sannadi	2001-02-01	192	ES	49	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/1425206.png
+658	Diego Conde	1998-10-28	185	ES	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1022354.png
+659	Iker Álvarez	2001-07-25	190	AD	0	230000	Keeper	https://images.fotmob.com/image_resources/playerimages/1101270.png
+660	Luiz Junior	2001-01-14	194	BR	0	10900000	Keeper	https://images.fotmob.com/image_resources/playerimages/1187044.png
+661	Raul Albiol	1985-09-04	190	ES	19	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/34029.png
+662	Kiko	1991-02-02	171	ES	17	1800000	Right Back	https://images.fotmob.com/image_resources/playerimages/175311.png
+663	Eric Bailly	1994-04-12	187	CI	5	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/574200.png
+664	Alfonso Pedraza	1996-04-09	182	ES	35	6000000	Left Back	https://images.fotmob.com/image_resources/playerimages/629594.png
+665	Juan Foyth	1998-01-12	179	AR	6	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/833219.png
+666	Logan Costa	2001-04-01	188	CV	9	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/922877.png
+667	Sergi Cardona	1999-07-08	185	ES	4	6500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1059657.png
+668	Willy Kambwala	2004-08-25	192	FR	0	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1344550.png
+669	Arnau Solà	2003-04-04	179	ES	1	450000	Left Back	https://images.fotmob.com/image_resources/playerimages/1389477.png
+670	Pau Navarro	2005-04-25	175	ES	3	1300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1531887.png
+671	Daniel Parejo	1989-04-16	181	ES	95	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/75307.png
+672	Denis Suárez	1994-01-06	181	ES	39	1800000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/282281.png
+673	Santi Comesana	1996-10-05	184	ES	27	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/671865.png
+674	Pape Gueye	1999-01-24	189	SN	13	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/844544.png
+675	Álex Baena	2001-07-20	174	ES	38	45000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/942372.png
+676	Tajon Buchanan	1999-02-08	183	CA	24	9000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1026135.png
+677	Yéremi Pino	2002-10-20	172	ES	29	35000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1047676.png
+678	Ilias Akhomach	2004-04-16	175	MA	12	18000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1311915.png
+679	Dani Requena	2004-02-12	186	ES	3	450000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1481503.png
+680	Gerard Moreno	1992-04-07	180	ES	190	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/246438.png
+681	Ayoze Pérez	1993-07-29	178	ES	113	7500000	Striker	https://images.fotmob.com/image_resources/playerimages/479020.png
+682	Nicolas Pépé	1995-05-29	178	CI	111	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/575735.png
+683	Thierno Barry	2002-10-21	195	FR	60	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1398392.png
+684	Adrian	1987-01-03	190	ES	0	600000	Keeper	https://images.fotmob.com/image_resources/playerimages/169756.png
+685	Francisco Vieites	1999-05-07	187	ES	0	550000	Keeper	https://images.fotmob.com/image_resources/playerimages/930288.png
+686	Guilherme Fernandes	2001-03-28	191	PT	0	250000	keeper	https://images.fotmob.com/image_resources/playerimages/1532197.png
+687	Ricardo Rodriguez	1992-08-25	180	CH	42	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/115591.png
+688	Marc Bartra	1991-01-15	184	ES	31	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/195305.png
+689	Diego Llorente	1993-08-16	185	ES	23	7200000	Center Back	https://images.fotmob.com/image_resources/playerimages/420568.png
+690	Hector Bellerin	1995-03-19	178	ES	10	4500000	Right Back	https://images.fotmob.com/image_resources/playerimages/427438.png
+691	Youssouf Sabaly	1993-03-05	174	SN	6	2800000	Right Back	https://images.fotmob.com/image_resources/playerimages/467689.png
+692	Aitor Ruibal	1996-03-22	176	ES	37	4000000	Right Back	https://images.fotmob.com/image_resources/playerimages/676533.png
+693	Romain Perraud	1997-09-22	173	FR	24	5500000	Left Back	https://images.fotmob.com/image_resources/playerimages/815465.png
+694	Natan	2001-02-06	188	BR	6	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1188375.png
+695	Lucas Alcázar	2002-07-11	181	ES	1	150000	defender	https://images.fotmob.com/image_resources/playerimages/1324100.png
+696	Isco	1992-04-21	176	ES	122	9000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/191315.png
+697	William Carvalho	1992-04-07	190	PT	36	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/257865.png
+698	Giovani Lo Celso	1996-04-09	177	AR	49	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/604126.png
+699	Marc Roca	1996-11-26	184	ES	17	11000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/640220.png
+700	Pablo Fornals	1996-02-22	178	ES	46	17000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/683450.png
+701	Johnny Cardoso	2001-09-20	182	US	11	25000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1173678.png
+703	Mateo Flores	2004-04-07	175	ES	0	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1664552.png
+704	Carlos Guirao	2003-04-27	175	ES	4	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1669636.png
+705	Cédric Bakambu	1991-04-11	183	CD	217	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/201939.png
+706	Ezequiel Ávila	1994-02-06	179	AR	60	2800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/361724.png
+707	Juan Hernández	1999-04-20	176	CO	126	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/852071.png
+709	Abdessamad Ezzalzouli	2001-12-17	177	MA	34	10000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1209399.png
+710	Jesus Rodriguez	2005-11-21	175	ES	11	11300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1624039.png
+711	Pablo Garcia	2006-08-15	175	ES	4	90000	forward	https://images.fotmob.com/image_resources/playerimages/1662379.png
+712	Vicente Guaita	1987-01-10	190	ES	0	1000000	Keeper	https://images.fotmob.com/image_resources/playerimages/109222.png
+713	Iván Villar	1997-07-09	183	ES	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/786630.png
+714	César Fernández	2004-01-28	181	ES	0	300000	keeper	https://images.fotmob.com/image_resources/playerimages/1344612.png
+715	Marcos Alonso	1990-12-28	188	ES	45	2100000	Center Back	https://images.fotmob.com/image_resources/playerimages/196169.png
+716	Javier Manquillo	1994-05-05	178	ES	2	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/299984.png
+717	Carl Starfelt	1995-06-01	185	SE	11	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/497662.png
+718	Jailson	1995-09-07	187	BR	9	1900000	Center Back	https://images.fotmob.com/image_resources/playerimages/637726.png
+719	Carlos Dominguez	2001-02-11	187	ES	2	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1254217.png
+720	Martin Conde	2003-03-25	167	ES	6	0	defender	https://images.fotmob.com/image_resources/playerimages/1419315.png
+721	Javi Rodriguez	2003-06-26	175	ES	10	300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1435439.png
+722	Franco Cervi	1994-05-26	165	AR	36	2000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/541588.png
+723	Mihailo Ristic	1995-10-31	183	RS	12	1300000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/588562.png
+724	Fran Beltrán	1999-02-03	170	ES	9	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/785511.png
+725	Oscar Mingueza	1999-05-13	184	ES	7	21000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/952095.png
+726	Iker Losada	2001-08-01	192	ES	27	1500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1082930.png
+727	Sergio Carreira	2000-10-13	170	ES	4	1600000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1106742.png
+728	Ilaix Moriba	2003-01-19	185	GN	7	3200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1109046.png
+729	Hugo Sotelo	2003-12-19	180	ES	2	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1254218.png
+730	Hugo Álvarez	2003-07-02	185	ES	13	2000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1308414.png
+731	Damian Rodriguez	2003-03-17	180	ES	5	600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1367987.png
+732	Iago Aspas	1987-08-01	176	ES	228	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/174472.png
+733	Borja Iglesias	1993-01-17	187	ES	178	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/609505.png
+734	Alfon González	1999-05-04	172	ES	43	350000	Right Winger	https://images.fotmob.com/image_resources/playerimages/926643.png
+735	Williot Swedberg	2004-02-01	185	SE	23	5500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1272740.png
+736	Pablo Durán	2001-05-25	176	ES	29	400000	Striker	https://images.fotmob.com/image_resources/playerimages/1322858.png
+737	Jones El-Abdellaoui	2006-01-12	184	NO	32	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1379196.png
+738	Fer Lopez	2004-05-24	175	ES	15	300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1573122.png
+739	Iván Cuéllar	1984-05-27	185	ES	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/33630.png
+740	Dominik Greif	1997-04-06	197	SK	1	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/651910.png
+741	Pere Garcia	2002-03-22	193	ES	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/1169369.png
+742	Leo Román	2000-07-06	189	ES	0	1000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1187702.png
+743	Johan Mojica	1992-08-21	185	CO	15	2500000	Left Back	https://images.fotmob.com/image_resources/playerimages/474673.png
+744	Martin Valjent	1995-12-11	180	SK	9	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/521846.png
+745	Antonio Raillo	1991-10-08	186	ES	24	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/640231.png
+746	Pablo Maffeo	1997-07-12	173	AR	6	5500000	Right Back	https://images.fotmob.com/image_resources/playerimages/673356.png
+747	Toni Lato	1997-11-21	173	ES	4	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/674518.png
+748	Mateu Morey	2000-03-02	173	ES	3	900000	Right Back	https://images.fotmob.com/image_resources/playerimages/844478.png
+749	José Copete	1999-10-10	190	ES	3	3300000	Center Back	https://images.fotmob.com/image_resources/playerimages/896402.png
+750	David Lopez	2003-02-03	195	ES	3	130000	Center Back	https://images.fotmob.com/image_resources/playerimages/1552991.png
+751	Daniel Rodriguez	1988-06-06	177	ES	60	1500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/213516.png
+752	Sergi Darder	1993-12-22	180	ES	39	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/282472.png
+753	Omar Mascarell	1993-02-02	181	GQ	13	1300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/359191.png
+754	Manu Morlanes	1999-01-12	178	ES	9	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/784241.png
+755	Valery Fernández	1999-11-23	179	ES	13	2000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/977760.png
+756	Robert Navarro	2002-04-12	178	ES	30	6000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1011117.png
+757	Antonio Sánchez	1997-04-22	179	ES	12	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1055327.png
+758	Samu	2000-11-27	183	PT	5	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1130583.png
+759	Jan Salas	2005-08-10	182	ES	11	35000	midfielder	https://images.fotmob.com/image_resources/playerimages/1673117.png
+760	Abdon Prats	1992-12-07	178	ES	116	1800000	Striker	https://images.fotmob.com/image_resources/playerimages/245311.png
+761	Takuma Asano	1994-11-10	173	JP	92	5000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/430856.png
+762	Vedat Muriqi	1994-04-24	194	XK	149	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/517052.png
+763	Cyle Larin	1995-04-17	187	CA	144	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/544312.png
+764	Chiquinho	2000-02-05	179	PT	11	2700000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1127007.png
+765	Marc Hidalgo	2006-12-01	175	ES	6	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1675933.png
+766	Alex Remiro	1995-03-24	192	ES	0	22000000	Keeper	https://images.fotmob.com/image_resources/playerimages/616539.png
+767	Unai Marrero	2001-10-09	189	ES	0	400000	Keeper	https://images.fotmob.com/image_resources/playerimages/1217043.png
+768	Hamari Traoré	1992-01-27	175	ML	14	8000000	Right Back	https://images.fotmob.com/image_resources/playerimages/426892.png
+769	Aritz Elustondo	1994-03-28	178	ES	18	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/607148.png
+770	Nayef Aguerd	1996-03-30	190	MA	18	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/617310.png
+771	Álvaro Odriozola	1995-12-14	178	ES	9	5100000	Right Back	https://images.fotmob.com/image_resources/playerimages/636570.png
+772	Igor Zubeldia	1997-03-30	180	ES	7	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/698653.png
+773	Aihen Munoz	1997-08-16	175	ES	1	7000000	Left Back	https://images.fotmob.com/image_resources/playerimages/999159.png
+774	Jon Pacheco	2001-01-08	184	ES	2	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1112072.png
+775	Javi Lopez	2002-03-25	183	ES	1	7500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1159181.png
+776	Jon Aramburu	2002-07-23	174	VE	6	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1249284.png
+777	Jon Martin	2006-04-23	187	ES	3	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1523234.png
+778	Brais Méndez	1997-01-07	187	ES	58	35000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/640122.png
+779	Luka Sucic	2002-09-08	185	HR	33	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/959597.png
+780	Martin Zubimendi	1999-02-02	180	ES	15	55000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1031325.png
+781	Jon Olasagasti	2000-08-16	176	ES	20	1500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1131957.png
+782	Arsen Zakharyan	2003-05-26	180	RU	31	14000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1175610.png
+783	Benat Turrientes	2002-01-31	181	ES	6	29000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1210647.png
+784	Pablo Marin	2003-07-03	178	ES	15	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1293912.png
+785	Sheraldo Becker	1995-02-09	180	SR	58	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/495222.png
+786	Mikel Oyarzabal	1997-04-21	180	ES	140	55000000	Striker	https://images.fotmob.com/image_resources/playerimages/678234.png
+787	Sergio Gomez	2000-09-04	171	ES	34	13000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/844477.png
+788	Takefusa Kubo	2001-06-04	174	JP	52	55000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/848289.png
+789	Ander Barrenetxea	2001-12-27	178	ES	28	23000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1002618.png
+790	Orri Oskarsson	2004-08-29	186	IS	55	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/1097229.png
+791	Mikel Goti	2002-05-23	183	ES	27	0	forward	https://images.fotmob.com/image_resources/playerimages/1340594.png
+792	Dani Diaz	2006-06-22	167	ES	2	0	forward	https://images.fotmob.com/image_resources/playerimages/1712125.png
+793	Alex Marchal	2007-09-17	175	ES	0	250000	forward	https://images.fotmob.com/image_resources/playerimages/1721611.png
+794	Augusto Batalla	1996-04-30	186	AR	0	6500000	Keeper	https://images.fotmob.com/image_resources/playerimages/621415.png
+795	Dani Cárdenas	1997-03-28	185	ES	0	2200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1041445.png
+796	Florian Lejeune	1991-05-20	189	FR	25	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/184521.png
+797	Aridane Hernández	1989-03-23	186	GQ	9	1000000	Center Back	https://images.fotmob.com/image_resources/playerimages/231821.png
+798	Iván Balliu	1992-01-01	175	AL	4	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/264885.png
+799	Alfonso Espino	1992-01-05	171	UY	9	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/526968.png
+800	Abdul Mumin	1998-06-06	188	GH	4	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/776591.png
+801	Andrei Ratiu	1998-06-20	183	RO	8	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/970578.png
+802	Pep Chavarria	1998-04-10	174	ES	5	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/988805.png
+803	Pelayo Fernandez	2003-04-29	193	ES	1	200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1411818.png
+804	Oscar Trejo	1988-04-26	180	AR	76	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/21414.png
+805	Gerard Gumbau	1994-12-18	188	ES	20	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/522234.png
+806	Unai Lopez	1995-10-30	169	ES	21	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/571615.png
+807	Jonathan Montiel	1998-09-03	173	ES	21	1700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/710807.png
+808	Pedro Diaz	1998-06-05	189	ES	32	2600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/715069.png
+809	Pathé Ciss	1994-03-16	183	SN	21	3000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/872396.png
+810	Oscar Valentin	1994-08-20	177	ES	5	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/956622.png
+811	Marco de las Sias	2005-12-29	175	ES	5	20000	midfielder	https://images.fotmob.com/image_resources/playerimages/1662963.png
+812	Raul de Tomas	1994-10-17	178	ES	138	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/359196.png
+813	Álvaro Garcia	1992-10-27	168	ES	70	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/474658.png
+814	Adrián Embarba	1992-05-07	177	ES	53	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/482331.png
+815	Isi Palazon	1994-12-27	169	ES	55	9000000	Striker	https://images.fotmob.com/image_resources/playerimages/638010.png
+816	Sergi Guardiola	1991-05-29	180	ES	90	600000	Striker	https://images.fotmob.com/image_resources/playerimages/638120.png
+817	Jorge de Frutos	1997-02-20	173	ES	40	5000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/797901.png
+818	Randy Nteka	1997-12-06	189	AO	33	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/915264.png
+819	Sergio Camello	2001-02-10	177	ES	50	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/980422.png
+820	Etienne Eto'o Pineda	2002-08-18	189	CM	44	0	forward	https://images.fotmob.com/image_resources/playerimages/1670225.png
+821	David Soria	1993-04-04	192	ES	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/581919.png
+822	Jiri Letacek	1999-01-09	196	CZ	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/1178641.png
+823	Jorge Benito	2006-06-06	182	ES	0	40000	keeper	https://images.fotmob.com/image_resources/playerimages/1526855.png
+824	Djordjije Medenica	2006-11-17	175	CZ	0	15000	keeper	https://images.fotmob.com/image_resources/playerimages/1605815.png
+825	Diego Ferrer	2007-04-17	175	ES	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1669215.png
+826	Allan Nyom	1988-05-10	188	CM	9	850000	Right Back	https://images.fotmob.com/image_resources/playerimages/213809.png
+827	Djené	1991-12-31	176	TG	2	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/421365.png
+828	Diego Rico	1993-02-23	183	ES	11	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/488718.png
+829	Domingos Duarte	1995-03-10	190	PT	15	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/566425.png
+830	Omar Alderete	1996-12-26	188	PY	14	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/751998.png
+831	Juan Berrocal	1999-02-05	184	ES	4	1000000	Center Back	https://images.fotmob.com/image_resources/playerimages/873838.png
+832	Juan Iglesias	1998-07-03	185	ES	1	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1102289.png
+833	David Argüelles	2002-01-10	175	ES	4	65000	Left Back	https://images.fotmob.com/image_resources/playerimages/1187730.png
+834	Guillem Trilla Cortinas	2003-02-04	175	ES	7	0	defender	https://images.fotmob.com/image_resources/playerimages/1679974.png
+835	Ismael Bekhoucha	2004-11-20	175	MA	0	15000	defender	https://images.fotmob.com/image_resources/playerimages/1705340.png
+836	Luca Lohr	2002-08-19	175	ES	2	90000	defender	https://images.fotmob.com/image_resources/playerimages/1705349.png
+837	Juan Bernat	1993-03-01	172	ES	24	2500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/282691.png
+838	Mauro Arambarri	1995-09-30	174	UY	19	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/625340.png
+839	Luis Milla	1994-10-07	175	ES	25	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/638090.png
+840	Carles Pérez	1998-02-16	173	ES	34	2500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/873297.png
+841	Alex Sola	1999-06-09	178	ES	5	3500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/895953.png
+842	Ramon Terrats	2000-10-18	181	ES	7	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1202587.png
+843	Peter González	2002-07-25	180	DO	14	3500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1229280.png
+844	Jesus Santiago	2004-05-25	192	ES	2	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1358337.png
+845	Alberto Risco	2005-08-30	159	ES	0	50000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1637438.png
+846	Coba da Costa	2002-07-26	175	ES	12	3000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1676905.png
+847	Juanmi	1993-05-20	169	ES	93	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/191873.png
+848	Borja Mayoral	1997-04-05	181	ES	115	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/635772.png
+849	Bertug Yildirim	2002-07-12	186	TR	21	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1282765.png
+850	Álvaro Rodriguez	2004-07-14	193	UY	30	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/1327406.png
+851	Chrisantus Uche	2003-05-19	190	NG	3	400000	Striker	https://images.fotmob.com/image_resources/playerimages/1580704.png
+852	Martin Cuellar	2007-03-26	175	ES	0	15000	forward	https://images.fotmob.com/image_resources/playerimages/1705373.png
+853	Aitor Fernández	1991-05-03	182	ES	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/213471.png
+854	Sergio Herrera	1993-06-05	192	ES	0	7000000	Keeper	https://images.fotmob.com/image_resources/playerimages/683762.png
+855	Juan Cruz	1992-07-28	180	ES	8	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/243419.png
+856	Unai Garcia	1992-02-03	186	ES	18	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/451941.png
+857	Alejandro Catena	1994-10-28	194	ES	15	5000000	Center Back	https://images.fotmob.com/image_resources/playerimages/814663.png
+858	Jesus Areso	1999-07-02	182	ES	1	7000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1037537.png
+859	Jorge Herrando	2001-02-28	190	ES	10	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1098365.png
+860	Flavien Boyomo	2001-10-07	184	CM	5	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1187734.png
+861	Diego Moreno	2001-06-21	177	ES	3	700000	Right Back	https://images.fotmob.com/image_resources/playerimages/1231098.png
+862	Abel Bretones	2000-08-21	188	ES	8	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1323398.png
+863	Ismael Sierra	2003-03-17	192	ES	1	180000	Center Back	https://images.fotmob.com/image_resources/playerimages/1433007.png
+864	Moi Gomez	1994-06-23	174	ES	40	4000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/262592.png
+865	Lucas Torro	1994-07-19	188	ES	12	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/303879.png
+866	Jon Moncayola	1998-05-13	189	ES	13	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/921825.png
+867	Aimar Oroz	2001-11-27	177	ES	25	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1054786.png
+868	Pablo Ibánez	1998-09-20	179	ES	17	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1238154.png
+869	Iker Munoz	2002-11-05	179	ES	7	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1323863.png
+870	Ante Budimir	1991-07-22	190	HR	154	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/251269.png
+871	Rubén Pena	1991-07-18	170	ES	21	3000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/364239.png
+872	Rubén Garcia	1993-07-14	171	ES	46	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/384413.png
+873	Enrique Barja	1997-04-01	178	ES	28	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/574624.png
+874	José Arnáiz	1995-04-15	176	ES	62	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/639133.png
+875	Raul Garcia	2000-11-03	191	ES	83	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/1094778.png
+876	Bryan Zaragoza	2001-09-09	164	ES	21	12000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1202525.png
+877	Stole Dimitrievski	1993-12-23	190	MK	0	4500000	Keeper	https://images.fotmob.com/image_resources/playerimages/254241.png
+878	Jaume Domenech	1990-11-05	186	ES	0	850000	Keeper	https://images.fotmob.com/image_resources/playerimages/489240.png
+879	Giorgi Mamardashvili	2000-09-29	197	GE	0	45000000	Keeper	https://images.fotmob.com/image_resources/playerimages/948800.png
+880	Dimitri Foulquier	1993-03-23	183	FR	8	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/261609.png
+881	José Gayà	1995-05-25	172	ES	19	30000000	Left Back	https://images.fotmob.com/image_resources/playerimages/391058.png
+882	Mouctar Diakhaby	1996-12-19	189	GN	30	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/561198.png
+883	Max Aarons	2000-01-04	178	GB-ENG	6	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/956621.png
+884	Thierry Correia	1999-03-09	179	PT	3	8000000	Right Back	https://images.fotmob.com/image_resources/playerimages/992052.png
+885	Jesus Vázquez	2003-01-02	182	ES	2	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1220187.png
+886	Cristhian Mosquera	2004-06-27	191	ES	1	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1298907.png
+887	César Tárrega	2002-02-26	193	ES	7	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1311985.png
+888	Rodrigo Abajas	2003-05-12	175	ES	2	130000	Left Back	https://images.fotmob.com/image_resources/playerimages/1443858.png
+889	Yarek Gasiorowski	2005-01-12	190	ES	7	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1506480.png
+890	Luis Rioja	1993-10-16	173	ES	44	4000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/638070.png
+891	Pepelu	1998-08-11	185	ES	29	21000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/673689.png
+892	Sergi Canos	1997-02-02	176	ES	47	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/673937.png
+893	André Almeida	2000-05-30	172	PT	9	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/777028.png
+894	Hugo Guillamon	2000-01-31	178	ES	11	10000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1120936.png
+895	Javier Guerra	2003-05-13	187	ES	8	23000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1284429.png
+896	Fran Pérez	2002-09-09	176	ES	18	10000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1284430.png
+897	Diego Lopez	2002-05-13	172	ES	31	18000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1284434.png
+898	Enzo Barrenechea	2001-05-22	186	AR	8	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1352923.png
+899	Warren Madrigal	2004-07-24	175	CR	26	350000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1431651.png
+900	Umar Sadiq	1997-02-02	192	NG	90	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/590494.png
+901	Rafa Mir	1997-06-18	189	ES	90	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/640492.png
+902	Hugo Duro	1999-11-10	180	ES	72	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/929838.png
+903	Ivan Jaime	2000-09-26	180	ES	30	7500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1009832.png
+904	Hamza Bellari	2003-03-11	175	ES	9	130000	forward	https://images.fotmob.com/image_resources/playerimages/1607524.png
+905	Ørjan Håskjold Nyland	1990-09-10	192	NO	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/73409.png
+906	Álvaro Fernández	1998-04-13	185	ES	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/796781.png
+907	Matias Árbol	2002-09-12	184	ES	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1417831.png
+908	Marcao	1996-06-05	185	BR	8	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/753593.png
+909	Adrià Pedrosa	1998-05-13	172	ES	14	5000000	Left Back	https://images.fotmob.com/image_resources/playerimages/927646.png
+910	Tanguy Nianzou	2002-06-07	187	FR	11	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1070617.png
+911	Loic Badé	2000-04-11	191	FR	8	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1119461.png
+912	José Ángel Carmona	2002-01-29	183	ES	4	5500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1281461.png
+913	Kike Salas	2002-04-23	186	ES	7	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1327489.png
+914	Nemanja Gudelj	1991-11-16	187	RS	49	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/178753.png
+915	Suso	1993-11-19	176	ES	45	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/280276.png
+916	Saul Niguez	1994-11-21	183	ES	71	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/309334.png
+917	Djibril Sow	1997-02-06	184	CH	22	8000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/707970.png
+918	Ruben Vargas	1998-08-05	174	CH	46	7100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/860752.png
+919	Albert Sambi Lokonga	1999-10-22	183	BE	6	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/901495.png
+920	Lucien Agoume	2002-02-09	185	FR	5	6300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/971790.png
+921	Gerard Fernandez	2002-10-04	172	ES	28	0	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1132607.png
+922	Juanlu Sánchez	2003-08-15	186	ES	16	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1158512.png
+923	Manu Bueno	2004-07-27	178	ES	4	400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1428849.png
+924	Dodi Lukebakio	1997-09-24	187	BE	72	15000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/688876.png
+925	Chidera Ejuke	1998-01-02	176	NG	43	5400000	Left Winger	https://images.fotmob.com/image_resources/playerimages/837270.png
+926	Akor Adams	2000-01-29	190	NG	54	14000000	Striker	https://images.fotmob.com/image_resources/playerimages/958640.png
+927	Isaac Romero	2000-05-18	183	ES	42	23000000	Striker	https://images.fotmob.com/image_resources/playerimages/1130991.png
+928	Leandro Antonetti	2003-01-13	175	PR	30	0	Striker	https://images.fotmob.com/image_resources/playerimages/1362632.png
+929	Stanis Idumbo Muzambo	2005-06-29	170	BE	8	900000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1366936.png
+930	Fernando Pacheco	1992-05-18	187	ES	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/241059.png
+931	Joan Garcia	2001-05-04	191	ES	0	21000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1167220.png
+932	Ángel Fortuno	2001-10-05	183	ES	0	350000	keeper	https://images.fotmob.com/image_resources/playerimages/1184772.png
+933	Pol Tristan	2002-03-18	188	ES	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1559812.png
+934	Leandro Cabrera	1991-06-17	187	UY	19	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/169586.png
+935	Sergi Gomez	1992-03-28	185	ES	7	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/358148.png
+936	Brian Oliván	1994-04-01	179	ES	8	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/527556.png
+937	Pere Milla	1992-09-23	179	ES	77	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/593129.png
+938	Álvaro Tejero	1996-07-20	172	ES	14	1900000	Right Back	https://images.fotmob.com/image_resources/playerimages/671685.png
+939	Fernando Calero	1995-09-14	183	ES	9	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/839232.png
+940	Marash Kumbulla	2000-02-08	185	AL	7	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/872362.png
+941	Pablo Ramon	2001-06-30	186	ES	3	250000	Center Back	https://images.fotmob.com/image_resources/playerimages/982734.png
+942	Omar El Hilali	2003-09-12	183	MA	0	3300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1208708.png
+943	Carlos Romero	2001-10-29	177	ES	2	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1395964.png
+944	Pol Lozano	1999-10-06	177	ES	2	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/750031.png
+945	Álvaro Aguado	1996-05-01	174	ES	14	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/795309.png
+946	Alex Kral	1998-05-19	185	CZ	7	4800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/836797.png
+947	Edu Exposito	1996-08-01	179	ES	23	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/837089.png
+948	José Gragera	2000-05-14	186	ES	7	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/970550.png
+949	Jofre Carreras	2001-06-17	173	ES	14	2500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1184777.png
+950	Urko González	2001-03-20	189	ES	0	1200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1187767.png
+951	Antoniu Roca	2002-09-05	175	ES	3	300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1323403.png
+952	Rafel Bauza	2005-01-30	183	ES	1	200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1609364.png
+953	Roger Hinojo	2005-02-21	175	ES	1	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1727689.png
+954	Javier Puado	1998-05-25	177	ES	65	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/846966.png
+955	Walid Cheddira	1998-01-22	187	MA	47	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/1078113.png
+956	Alejo Veliz	2003-09-19	187	AR	27	9000000	Striker	https://images.fotmob.com/image_resources/playerimages/1250658.png
+957	Roberto Fernández	2002-07-03	183	ES	39	3660000	Striker	https://images.fotmob.com/image_resources/playerimages/1252373.png
+958	Omar Sadik	2004-03-22	175	MA	13	350000	Striker	https://images.fotmob.com/image_resources/playerimages/1541976.png
+959	Juan Carlos	1988-01-20	185	ES	1	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/246422.png
+960	Paulo Gazzaniga	1992-01-02	196	AR	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/278285.png
+961	Vladyslav Krapyvtsov	2005-06-25	188	UA	0	50000	keeper	https://images.fotmob.com/image_resources/playerimages/1526728.png
+962	Aleksandar Andreev	2006-03-25	190	BG	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1692204.png
+963	Daley Blind	1990-03-09	180	NL	25	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/161012.png
+964	Juanpe	1991-04-30	189	ES	20	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/174862.png
+965	David Lopez	1989-10-09	185	ES	30	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/215584.png
+966	Ladislav Krejci	1999-04-20	187	CZ	59	15500000	Center Back	https://images.fotmob.com/image_resources/playerimages/798029.png
+967	Miguel Gutiérrez	2001-07-27	180	ES	13	22000000	Left Back	https://images.fotmob.com/image_resources/playerimages/942379.png
+968	Alejandro Francés	2002-08-01	180	ES	5	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1112511.png
+969	Arnau Martinez	2003-04-25	182	ES	11	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1194892.png
+970	Antal Yaakobishvili	2004-07-12	193	HU	3	50000	Center Back	https://images.fotmob.com/image_resources/playerimages/1600978.png
+971	Ferran Ruiz	2003-04-26	172	ES	1	15000	defender	https://images.fotmob.com/image_resources/playerimages/1692219.png
+972	Oriol Romeu	1991-09-24	183	ES	13	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/212470.png
+973	Donny van de Beek	1997-04-18	181	NL	64	5000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/612836.png
+974	Arthur	1996-08-12	171	BR	14	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/654044.png
+975	Yangel Herrera	1998-01-07	182	VE	34	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/730901.png
+976	Iván Martin	1999-02-14	178	ES	13	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/967871.png
+977	Ricard Artero	2003-02-05	181	ES	5	220000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1287821.png
+978	Jhon Solis	2004-10-03	186	CO	1	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1433032.png
+979	Enric Garcia	2006-01-01	175	ES	8	20000	midfielder	https://images.fotmob.com/image_resources/playerimages/1682180.png
+980	Cristhian Stuani	1986-10-12	186	UY	236	2200000	Striker	https://images.fotmob.com/image_resources/playerimages/58294.png
+981	Cristian Portu	1992-05-21	167	ES	71	4000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/282692.png
+982	Viktor Tsigankov	1997-11-15	175	UA	122	35000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/564847.png
+983	Arnaut Danjuma	1997-01-31	179	NL	71	13000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/704151.png
+984	Abel Ruiz	2000-01-28	180	ES	91	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/748380.png
+985	Bojan Miovski	1999-06-24	189	MK	85	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/846970.png
+986	Bryan Gil	2001-02-11	175	ES	23	14000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/970692.png
+987	Yaser Asprilla	2003-11-19	185	CO	20	9000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1277380.png
+988	Dawda Camara	2002-11-04	175	MR	26	100000	forward	https://images.fotmob.com/image_resources/playerimages/1305565.png
+989	Gabriel Misehouy	2005-07-18	173	NL	14	1100000	Striker	https://images.fotmob.com/image_resources/playerimages/1334575.png
+990	Raul Martinez	2002-02-23	175	ES	14	20000	forward	https://images.fotmob.com/image_resources/playerimages/1680136.png
+991	Papa Dame Ba	2004-09-12	175	SN	7	15000	forward	https://images.fotmob.com/image_resources/playerimages/1690793.png
+992	Antonio Sivera	1996-08-11	184	ES	0	6500000	Keeper	https://images.fotmob.com/image_resources/playerimages/530468.png
+993	Jesus Owono	2001-03-01	182	GQ	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/1088754.png
+994	Gregoire Swiderski	2005-10-05	187	CA	0	130000	keeper	https://images.fotmob.com/image_resources/playerimages/1467806.png
+995	Aleksandar Sedlar	1991-12-13	178	RS	17	450000	Center Back	https://images.fotmob.com/image_resources/playerimages/671643.png
+996	Facundo Garces	1999-09-05	188	AR	3	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/845067.png
+997	Nahuel Tenaglia	1996-02-21	182	AR	14	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/860314.png
+998	Abdelkabir Abqar	1999-03-10	188	MA	2	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/956921.png
+999	Manuel Sánchez	2000-08-24	179	ES	4	8300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1052330.png
+1000	Moussa Diarra	2000-11-10	195	ML	1	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1054522.png
+1001	Iurie Iovu	2002-07-06	196	MD	1	350000	Center Back	https://images.fotmob.com/image_resources/playerimages/1313229.png
+1002	Santiago Mourino	2002-02-13	186	UY	1	1400000	Center Back	https://images.fotmob.com/image_resources/playerimages/1407468.png
+1003	Adrian Pica	2002-04-25	190	ES	3	200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1557193.png
+1004	Joan Jordán	1994-07-06	184	ES	37	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/574662.png
+1005	Carles Alena	1998-01-05	180	ES	30	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/637756.png
+1006	Jon Guridi	1995-02-28	179	ES	22	4500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/678192.png
+1007	Carlos Protesoni	1998-03-30	185	UY	15	1800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/799914.png
+1008	Antonio Blanco	2000-07-23	175	ES	7	8000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/845998.png
+1009	Ander Guevara	1997-07-07	180	ES	4	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/873827.png
+1010	Hugo Novoa	2003-01-24	182	ES	3	2500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1175969.png
+1011	Pau Cabanes	2005-02-17	179	ES	8	535000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1646375.png
+1012	Kike Garcia	1989-11-25	186	ES	133	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/183353.png
+1013	Antonio Martinez	1997-06-30	180	ES	60	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/640123.png
+1014	Asier Villalibre	1997-09-30	183	ES	69	2600000	Striker	https://images.fotmob.com/image_resources/playerimages/670031.png
+1015	Tomas Conechny	1998-03-30	170	AR	31	4300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/688827.png
+1016	Carlos Vicente	1999-04-23	179	ES	47	4400000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1229177.png
+1017	Carlos Martin	2002-04-22	180	ES	50	4000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1282015.png
+1018	Jasper Cillessen	1989-04-22	185	NL	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/212512.png
+1019	Dinko Horkas	1999-03-10	192	HR	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/930024.png
+1020	Alex Munoz	1994-07-30	185	ES	19	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/512040.png
+1021	Scott McKenna	1996-11-12	188	GB-SCT	10	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/551805.png
+1022	Viti	1997-09-16	170	ES	8	1800000	Right Back	https://images.fotmob.com/image_resources/playerimages/753724.png
+1023	Benito	1995-07-11	175	ES	14	550000	Left Back	https://images.fotmob.com/image_resources/playerimages/780311.png
+1024	Alex Suárez	1993-03-18	179	ES	10	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/879609.png
+1025	Andy Pelmard	2000-03-12	180	FR	0	3550000	Center Back	https://images.fotmob.com/image_resources/playerimages/916916.png
+1026	Marvin Park	2000-07-03	177	ES	5	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1106895.png
+1027	Mika Mármol	2001-07-01	181	ES	4	18000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1225450.png
+1028	Juanma Herzog	2004-05-13	186	ES	3	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1526611.png
+1029	José Campana	1993-05-31	179	ES	28	2000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/213502.png
+1030	Javier Munoz	1995-02-28	175	ES	19	3500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/616531.png
+1031	Manuel Fuster	1997-10-22	169	ES	46	2000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/916546.png
+1032	Kirian Rodriguez	1996-03-05	180	ES	17	15000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/936206.png
+1033	Enzo Loiodice	2000-11-27	176	FR	7	4500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/937397.png
+1034	Dario Essugo	2005-03-14	178	PT	2	8300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1239595.png
+1035	Stefan Bajcetic	2004-10-22	185	ES	2	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1310118.png
+1036	Sergio Viera	2005-05-08	175	ES	1	15000	midfielder	https://images.fotmob.com/image_resources/playerimages/1705320.png
+1037	Adnan Januzaj	1995-02-05	182	BE	34	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/449241.png
+1038	Sandro Ramirez	1995-07-09	175	ES	80	1800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/477615.png
+1039	Oliver McBurnie	1996-06-04	188	GB-SCT	79	4700000	Striker	https://images.fotmob.com/image_resources/playerimages/509151.png
+1040	Jaime Mata	1988-10-24	185	ES	154	1000000	Striker	https://images.fotmob.com/image_resources/playerimages/573748.png
+1041	Marc Cardona	1995-07-08	183	ES	45	1600000	Striker	https://images.fotmob.com/image_resources/playerimages/792249.png
+1042	Fabio Silva	2002-07-19	185	PT	57	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/1050158.png
+1043	Alberto Moleiro	2003-09-30	172	ES	14	18000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1184694.png
+1044	Aboubacar Bassinga	2005-07-13	175	CI	0	120000	Striker	https://images.fotmob.com/image_resources/playerimages/1664739.png
+1045	Diego Martin	2003-08-13	175	ES	11	0	forward	https://images.fotmob.com/image_resources/playerimages/1727419.png
+1046	Marko Dmitrovic	1992-01-24	194	RS	1	1000000	Keeper	https://images.fotmob.com/image_resources/playerimages/280818.png
+1047	Juan Soriano	1997-08-23	185	ES	0	2000000	Keeper	https://images.fotmob.com/image_resources/playerimages/582878.png
+1048	Alvin	2003-05-12	175	ES	0	45000	keeper	https://images.fotmob.com/image_resources/playerimages/1526861.png
+1049	Guillermo Ruiz	2003-12-09	175	ES	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1707890.png
+1050	Matija Nastasic	1993-03-28	187	RS	10	1400000	Center Back	https://images.fotmob.com/image_resources/playerimages/213485.png
+1051	Borna Barisic	1992-11-10	186	HR	19	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/462272.png
+1052	Jorge Sáenz	1996-11-17	190	ES	9	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/573780.png
+1053	Valentin Rosier	1996-08-19	175	FR	7	5000000	Right Back	https://images.fotmob.com/image_resources/playerimages/763970.png
+1054	Sergio González	1992-04-20	188	ES	16	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/813771.png
+1055	Javier Hernández	1998-05-02	181	ES	15	2300000	Left Back	https://images.fotmob.com/image_resources/playerimages/881786.png
+1056	Enric Franquesa	1997-02-26	174	ES	12	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/917294.png
+1057	Adrià Altimira	2001-03-28	170	ES	3	2000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1256478.png
+1058	Darko Brasanac	1992-02-12	178	RS	25	1800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/198235.png
+1059	Renato Tapia	1995-07-28	185	PE	16	5000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/489288.png
+1060	Julian Chicco	1998-01-13	186	AR	5	1300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/746607.png
+1061	Daniel Raba	1995-10-29	184	ES	39	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/784246.png
+1062	Yvan Neyou Noupa	1997-01-03	180	CM	10	2500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/815187.png
+1063	Oscar Rodriguez	1998-06-28	174	ES	33	2800000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/863168.png
+1064	Roberto Lopez	2000-04-24	178	ES	39	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/967085.png
+1065	Seydouba Cisse	2001-02-10	178	GN	13	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1287783.png
+1066	Munir El Haddadi	1995-09-01	175	MA	94	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/522579.png
+1067	Miguel de la Fuente	1999-09-03	180	ES	51	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/902901.png
+1068	Duk	2000-02-16	182	CV	38	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/935033.png
+1069	Juan Cruz	2000-04-25	177	ES	32	1800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/940608.png
+1070	Diego Garcia	2000-04-18	185	ES	52	2400000	Striker	https://images.fotmob.com/image_resources/playerimages/1256237.png
+1071	Yan Diomande	2006-11-14	175	CI	0	0	Striker	https://images.fotmob.com/image_resources/playerimages/1735453.png
+1072	André Ferreira	1996-05-29	193	PT	0	850000	Keeper	https://images.fotmob.com/image_resources/playerimages/540415.png
+1073	Karl Hein	2002-04-13	194	EE	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/982692.png
+1074	Henrique Silva	1994-04-25	173	BR	2	800000	Left Back	https://images.fotmob.com/image_resources/playerimages/465003.png
+1075	Joseph Aidoo	1995-09-29	184	GH	10	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/643998.png
+1076	Javi Sánchez	1997-03-14	189	ES	13	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/683761.png
+1077	Eray Cömert	1998-02-04	183	CH	12	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/705484.png
+1078	Luis Pérez	1995-02-04	178	ES	2	1300000	Right Back	https://images.fotmob.com/image_resources/playerimages/766957.png
+1079	Antonio Candela	2000-04-27	185	IT	7	2500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/814400.png
+1080	Cenk Özkacar	2000-10-06	190	TR	3	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1107951.png
+1081	David Torres	2003-03-05	182	ES	0	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1395716.png
+1082	Adam Aznou	2006-06-02	178	MA	0	3300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1573563.png
+1083	Raul Chasco	2003-09-13	179	ES	0	100000	Left Back	https://images.fotmob.com/image_resources/playerimages/1670573.png
+1084	Florian Grillitsch	1995-08-07	187	AT	33	3600000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/617044.png
+1085	Selim Amallah	1996-11-15	186	MA	55	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/658658.png
+1086	Stanko Juric	1996-08-16	189	HR	19	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/953065.png
+1087	Tamas Nikitscher	1999-11-03	193	HU	6	950000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1204394.png
+1088	Mario Martin	2004-03-05	177	ES	0	300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1321605.png
+1089	Darwin Machis	1993-02-07	170	VE	98	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/289278.png
+1090	Kenedy	1996-02-08	182	BR	31	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/467354.png
+1091	Iván Sánchez	1992-09-23	174	ES	40	1500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/553256.png
+1092	Anuar	1995-01-15	173	MA	16	850000	Right Winger	https://images.fotmob.com/image_resources/playerimages/580591.png
+1093	Mamadou Sylla	1994-03-20	184	SN	69	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/629579.png
+1094	Amath Ndiaye	1996-07-16	173	SN	33	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/737444.png
+1095	Marcos de Sousa	1996-10-20	185	BR	53	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/821271.png
+1096	Raul Moro	2002-12-05	183	ES	7	2000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1169596.png
+1097	Juanmi Latasa	2001-03-23	191	ES	31	2800000	Striker	https://images.fotmob.com/image_resources/playerimages/1231032.png
+1098	Chuki	2004-04-29	175	ES	16	350000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1315344.png
+1099	Manuel Neuer	1986-03-27	193	DE	0	4100000	Keeper	https://images.fotmob.com/image_resources/playerimages/27299.png
+1100	Sven Ulreich	1988-08-03	192	DE	0	730000	Keeper	https://images.fotmob.com/image_resources/playerimages/94841.png
+1101	Daniel Peretz	2000-07-10	187	IL	2	3200000	Keeper	https://images.fotmob.com/image_resources/playerimages/949321.png
+1102	Jonas Urbig	2003-08-08	189	DE	0	3200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1285872.png
+1103	Raphaël Guerreiro	1993-12-22	170	PT	67	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/352994.png
+1104	Eric Dier	1994-01-15	188	GB-ENG	19	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/361315.png
+1105	Konrad Laimer	1997-05-27	180	AT	33	33000000	Right Back	https://images.fotmob.com/image_resources/playerimages/526827.png
+1106	Dayot Upamecano	1998-10-27	185	FR	13	48000000	Center Back	https://images.fotmob.com/image_resources/playerimages/658554.png
+1107	Alphonso Davies	2000-11-02	183	CA	43	54000000	Left Back	https://images.fotmob.com/image_resources/playerimages/751202.png
+1108	Min-Jae Kim	1996-11-15	188	KR	14	46000000	Center Back	https://images.fotmob.com/image_resources/playerimages/828159.png
+1109	Hiroki Ito	1999-05-12	186	JP	10	31000000	Center Back	https://images.fotmob.com/image_resources/playerimages/851626.png
+1110	Josip Stanisic	2000-04-02	186	HR	5	30000000	Right Back	https://images.fotmob.com/image_resources/playerimages/950824.png
+1111	Sacha Boey	2000-09-13	178	FR	6	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1034808.png
+1112	Tarek Buchmann	2005-02-28	188	DE	0	510000	defender	https://images.fotmob.com/image_resources/playerimages/1432341.png
+1113	Thomas Müller	1989-09-13	186	DE	295	10000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/116772.png
+1114	Leon Goretzka	1995-02-06	189	DE	87	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/343748.png
+1115	Joshua Kimmich	1995-02-08	176	DE	56	53000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/460632.png
+1116	Joao Palhinha	1995-07-09	190	PT	23	57000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/524434.png
+1117	Jamal Musiala	2003-02-26	180	DE	76	145000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1156141.png
+1118	Gabriel Vidovic	2003-12-01	180	HR	36	3700000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1276453.png
+1119	Aleksandar Pavlovic	2004-05-03	188	DE	4	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1473580.png
+1120	Harry Kane	1993-07-28	188	GB-ENG	457	95000000	Striker	https://images.fotmob.com/image_resources/playerimages/194165.png
+1121	Serge Gnabry	1995-07-14	175	DE	148	42000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/385437.png
+1122	Kingsley Coman	1996-06-13	181	FR	82	52000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/429265.png
+1123	Leroy Sané	1996-01-11	183	DE	133	71000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/530859.png
+1124	Michael Olise	2001-12-12	184	FR	40	58000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1029063.png
+1125	Lukas Hradecky	1989-11-24	187	FI	0	2700000	Keeper	https://images.fotmob.com/image_resources/playerimages/66757.png
+1126	Niklas Lomb	1993-07-28	188	DE	0	280000	Keeper	https://images.fotmob.com/image_resources/playerimages/358675.png
+1127	Matej Kovar	2000-05-17	196	CZ	0	7200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1077903.png
+1128	Alejandro Grimaldo	1995-09-20	171	ES	50	47000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/288406.png
+1129	Jonathan Tah	1996-02-11	194	DE	18	32000000	Center Back	https://images.fotmob.com/image_resources/playerimages/469700.png
+1130	Nordi Mukiele	1997-11-01	185	FR	15	11000000	Right Back	https://images.fotmob.com/image_resources/playerimages/602304.png
+1131	Mario Hermoso	1995-06-18	184	ES	16	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/671203.png
+1132	Edmond Tapsoba	1999-02-02	190	BF	24	46000000	Center Back	https://images.fotmob.com/image_resources/playerimages/789914.png
+1133	Jeremie Frimpong	2000-12-10	171	NL	33	53000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/966018.png
+1134	Piero Hincapié	2002-01-09	183	EC	10	43000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1137667.png
+1135	Jeanuël Belocian	2005-02-17	186	FR	0	12000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1329406.png
+1136	Granit Xhaka	1992-09-27	185	CH	57	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/207236.png
+1137	Jonas Hofmann	1992-07-14	176	DE	91	11000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/331542.png
+1138	Robert Andrich	1994-09-22	185	DE	50	19000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/411851.png
+1139	Emiliano Buendia	1996-12-25	170	AR	53	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/610184.png
+1140	Aleix Garcia	1997-06-28	173	ES	19	27000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/642551.png
+1141	Exequiel Palacios	1998-10-05	177	AR	26	48000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/693599.png
+1142	Martin Terrier	1997-03-04	184	FR	90	22000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/770136.png
+1143	Nathan Tella	1999-07-05	173	NG	32	24000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/877700.png
+1144	Amine Adli	2000-05-10	174	MA	39	32000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1079557.png
+1145	Florian Wirtz	2003-05-03	175	DE	64	145000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1152455.png
+1146	Arthur	2003-03-17	174	BR	0	5300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1353457.png
+1147	Patrik Schick	1996-01-24	186	CZ	157	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/540097.png
+1148	Victor Okoh Boniface	2000-12-23	191	NG	70	43000000	Striker	https://images.fotmob.com/image_resources/playerimages/1035208.png
+1149	Ken Izekor	2007-05-24	177	DE	2	40000	forward	https://images.fotmob.com/image_resources/playerimages/1594755.png
+1150	Alejo Sarco	2006-01-31	179	AR	1	700000	Striker	https://images.fotmob.com/image_resources/playerimages/1617224.png
+1151	Jens Grahl	1988-09-22	193	DE	0	220000	Keeper	https://images.fotmob.com/image_resources/playerimages/97746.png
+1152	Kevin Trapp	1990-07-08	189	DE	0	4200000	Keeper	https://images.fotmob.com/image_resources/playerimages/145550.png
+1153	Kaua	2003-04-11	196	BR	0	2700000	Keeper	https://images.fotmob.com/image_resources/playerimages/1418816.png
+1154	Amil Siljevic	2007-01-19	188	DE	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1696773.png
+1155	Robin Koch	1996-07-17	187	DE	14	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/628201.png
+1156	Rasmus Kristensen	1997-07-11	176	DK	35	12000000	Right Back	https://images.fotmob.com/image_resources/playerimages/722207.png
+1157	Tuta	1999-07-04	185	BR	11	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/982158.png
+1158	Niels Nkounkou	2000-11-01	184	FR	13	7700000	Left Back	https://images.fotmob.com/image_resources/playerimages/1104441.png
+1159	Arthur Theate	2000-05-25	186	BE	15	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1173250.png
+1160	Nnamdi Collins	2004-01-10	191	DE	1	1100000	Center Back	https://images.fotmob.com/image_resources/playerimages/1176780.png
+1161	Aurèle Amenda	2003-07-31	194	CH	1	9800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1257648.png
+1162	Nathaniel Brown	2003-06-16	180	DE	5	8300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1395447.png
+1163	Noah Fenyo	2006-01-30	182	HU	1	50000	Center Back	https://images.fotmob.com/image_resources/playerimages/1421824.png
+1164	Timothy Chandler	1990-03-29	186	US	27	520000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/158234.png
+1165	Mario Götze	1992-06-03	176	DE	131	5700000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/177714.png
+1166	Mahmoud Dahoud	1996-01-01	176	SY	21	6200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/469701.png
+1167	Ellyes Skhiri	1995-05-10	185	TN	42	12000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/574642.png
+1168	Eric Ebimbe	2000-11-21	177	CM	21	10000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1040889.png
+1169	Ansgar Knauff	2002-01-10	180	DE	29	11000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1175708.png
+1170	Oscar Højlund	2005-01-04	187	DK	2	730000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1336529.png
+1171	Hugo Larsson	2004-06-27	187	SE	11	30000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1339269.png
+1172	Fares Chaibi	2002-11-28	183	DZ	20	20000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1345875.png
+1173	Can Uzun	2005-11-11	186	TR	31	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1367924.png
+1174	Mehdi Loune	2004-05-14	169	DE	0	330000	midfielder	https://images.fotmob.com/image_resources/playerimages/1382018.png
+1175	Michy Batshuayi	1993-10-02	184	BE	223	7000000	Striker	https://images.fotmob.com/image_resources/playerimages/248689.png
+1176	Hugo Ekitike	2002-06-20	189	FR	51	57000000	Striker	https://images.fotmob.com/image_resources/playerimages/1197030.png
+1177	Igor Matanovic	2003-03-31	194	HR	23	5200000	Striker	https://images.fotmob.com/image_resources/playerimages/1210893.png
+1178	Elye Wahi	2003-01-02	184	FR	54	27000000	Striker	https://images.fotmob.com/image_resources/playerimages/1213430.png
+1179	Krisztian Lisztes	2005-05-06	183	HU	21	3300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1364056.png
+1180	Jean Bahoya	2005-05-07	179	FR	13	7700000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1393672.png
+1181	Péter Gulácsi	1990-05-06	190	HU	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/151001.png
+1182	Leopold Zingerle	1994-04-10	188	DE	0	420000	Keeper	https://images.fotmob.com/image_resources/playerimages/450972.png
+1183	Maarten Vandevoordt	2002-02-26	189	BE	0	12000000	Keeper	https://images.fotmob.com/image_resources/playerimages/972200.png
+1184	Willi Orban	1992-11-03	186	HU	54	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/278856.png
+1185	Lukas Klostermann	1996-06-03	188	DE	17	8200000	Center Back	https://images.fotmob.com/image_resources/playerimages/526657.png
+1186	Benjamin Henrichs	1997-02-23	182	DE	11	22000000	Left Back	https://images.fotmob.com/image_resources/playerimages/681383.png
+1187	David Raum	1998-04-22	180	DE	15	22000000	Left Back	https://images.fotmob.com/image_resources/playerimages/806669.png
+1188	Lutsharel Geertruida	2000-07-18	180	NL	29	33000000	Right Back	https://images.fotmob.com/image_resources/playerimages/881640.png
+1189	El Chadaille Bitshiabu	2005-05-16	196	FR	0	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1173788.png
+1190	Castello Lukeba	2002-12-17	184	FR	5	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1253852.png
+1191	Kosta Nedeljkovic	2005-12-16	184	RS	2	8400000	Right Back	https://images.fotmob.com/image_resources/playerimages/1513910.png
+1192	Kevin Kampl	1990-10-09	178	SI	57	3800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/185175.png
+1193	Xaver Schlager	1997-09-28	174	AT	31	30000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/620027.png
+1194	Amadou Haidara	1998-01-31	175	ML	33	21000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/688830.png
+1195	Christoph Baumgartner	1999-08-01	178	AT	71	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/747718.png
+1196	Ridle Baku	1998-04-08	176	DE	31	7200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/883087.png
+1197	Nicolas Seiwald	2001-05-04	179	AT	11	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1024672.png
+1198	Xavi Simons	2003-04-21	179	NL	51	83000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1173787.png
+1199	Antonio Nusa	2005-04-17	180	NO	23	16000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1248482.png
+1200	Arthur Vermeeren	2005-02-07	176	BE	4	20000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1387389.png
+1201	Forzan Assan Ouedraogo	2006-05-09	192	DE	4	11000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1486541.png
+1202	Viggo Gebel	2007-11-22	175	DE	0	30000	midfielder	https://images.fotmob.com/image_resources/playerimages/1667986.png
+1203	Yussuf Poulsen	1994-06-15	193	DK	129	6300000	Striker	https://images.fotmob.com/image_resources/playerimages/266527.png
+1204	Ikoma Lois Openda	2000-02-16	174	BE	129	62000000	Striker	https://images.fotmob.com/image_resources/playerimages/747767.png
+1205	Benjamin Sesko	2003-05-31	195	SI	107	63000000	Striker	https://images.fotmob.com/image_resources/playerimages/1073977.png
+1206	Tidiam Gomis	2006-08-08	183	FR	16	3300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1482733.png
+1207	Daniel Batz	1991-01-12	190	DE	0	360000	Keeper	https://images.fotmob.com/image_resources/playerimages/212873.png
+1208	Robin Zentner	1994-10-28	193	DE	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/556505.png
+1209	Lasse Riess	2001-07-27	191	DE	0	230000	Keeper	https://images.fotmob.com/image_resources/playerimages/1286656.png
+1210	Stefan Bell	1991-08-24	194	DE	20	830000	Center Back	https://images.fotmob.com/image_resources/playerimages/193901.png
+1211	Danny da Costa	1993-07-13	185	DE	10	1400000	Center Back	https://images.fotmob.com/image_resources/playerimages/240537.png
+1212	Silvan Widmer	1993-03-05	182	CH	39	2800000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/275034.png
+1213	Dominik Kohr	1994-01-31	183	DE	20	3600000	Center Back	https://images.fotmob.com/image_resources/playerimages/303905.png
+1214	Andreas Hanche-Olsen	1997-01-17	185	NO	13	9100000	Center Back	https://images.fotmob.com/image_resources/playerimages/630286.png
+1215	Maxim Leitsch	1998-05-18	188	DE	3	1700000	Center Back	https://images.fotmob.com/image_resources/playerimages/772005.png
+1216	Moritz Jenz	1999-04-30	190	DE	4	7700000	Center Back	https://images.fotmob.com/image_resources/playerimages/894802.png
+1217	Philipp Mwene	1994-01-29	168	AT	10	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/423812.png
+1218	Jae-Sung Lee	1992-08-10	180	KR	91	2600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/523749.png
+1219	Nadiem Amiri	1996-10-27	180	DE	46	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/614449.png
+1220	Anthony Caci	1997-07-01	184	FR	15	7100000	Center Back	https://images.fotmob.com/image_resources/playerimages/771401.png
+1221	Lennard Maloney	1999-10-08	187	US	4	5100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/921197.png
+1222	Hyun-Seok Hong	1999-06-16	177	KR	24	9200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/925345.png
+1223	Kaishu Sano	2000-12-30	176	JP	9	1800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1033111.png
+1224	Paul Nebel	2002-10-10	169	DE	24	3800000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1175939.png
+1225	David Mamutovic	2000-12-05	189	DE	18	240000	midfielder	https://images.fotmob.com/image_resources/playerimages/1188698.png
+1226	Nikolas Veratschnig	2003-01-24	174	AT	11	1100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1336754.png
+1227	Arnaud Nordin	1998-06-17	170	FR	55	7500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/770340.png
+1228	Jonathan Burkardt	2000-07-11	181	DE	54	38000000	Striker	https://images.fotmob.com/image_resources/playerimages/947901.png
+1229	Armindo Sieb	2003-02-17	180	DE	34	4200000	Striker	https://images.fotmob.com/image_resources/playerimages/1191741.png
+1230	Nelson Weiper	2005-03-17	192	DE	11	5300000	Striker	https://images.fotmob.com/image_resources/playerimages/1367614.png
+1231	Jannik Huth	1994-04-15	185	DE	0	430000	Keeper	https://images.fotmob.com/image_resources/playerimages/556503.png
+1232	Florian Müller	1997-11-13	192	DE	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/737365.png
+1233	Noah Atubolu	2002-05-25	190	DE	0	11000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1281100.png
+1234	Manuel Gulde	1991-02-12	184	DE	13	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/178800.png
+1235	Matthias Ginter	1994-01-19	189	DE	34	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/303912.png
+1236	Lukas Kübler	1992-08-30	183	DE	14	2200000	Right Back	https://images.fotmob.com/image_resources/playerimages/307209.png
+1237	Christian Günter	1993-02-28	185	DE	14	5300000	Left Back	https://images.fotmob.com/image_resources/playerimages/355358.png
+1238	Philipp Lienhart	1996-07-11	185	AT	21	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/643724.png
+1239	Kilian Sildillia	2002-05-16	170	FR	12	16000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1124533.png
+1240	Max Rosenfelder	2003-02-10	186	DE	4	2700000	Center Back	https://images.fotmob.com/image_resources/playerimages/1281107.png
+1241	Jordy Makengo	2001-08-03	191	FR	0	3700000	Left Back	https://images.fotmob.com/image_resources/playerimages/1281108.png
+1242	Nicolas Höfler	1990-03-09	181	DE	22	2300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/212865.png
+1243	Maximilian Eggestein	1996-12-08	181	DE	29	11000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/602523.png
+1244	Daniel-Kofi Kyereh	1996-03-08	179	GH	65	3600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/620577.png
+1245	Florent Muslija	1998-07-06	172	XK	40	2700000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/848666.png
+1246	Fabian Rüdlin	1997-01-13	176	DE	10	400000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/936644.png
+1247	Patrick Osterhage	2000-02-01	184	DE	4	7300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1075815.png
+1248	Eren Dinkci	2001-12-13	188	TR	21	11000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1146376.png
+1249	Merlin Röhl	2002-07-05	192	DE	9	14000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1210384.png
+1250	Johan Manzambi	2005-10-14	182	DE	5	270000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1520063.png
+1251	Michael Gregoritsch	1994-04-18	190	AT	131	8300000	Striker	https://images.fotmob.com/image_resources/playerimages/198316.png
+1252	Vincenzo Grifo	1993-04-07	180	IT	116	8800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/400625.png
+1253	Maximilian Philipp	1994-03-01	184	DE	60	2100000	Right Winger	https://images.fotmob.com/image_resources/playerimages/532738.png
+1254	Lucas Höler	1994-07-10	184	DE	85	4200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/556524.png
+1255	Ritsu Doan	1998-06-16	172	JP	77	20000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/629805.png
+1256	Jan-Niklas Beste	1999-01-04	174	DE	34	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/864157.png
+1257	Chukwubuike Adamu	2001-06-06	183	AT	72	4300000	Striker	https://images.fotmob.com/image_resources/playerimages/882163.png
+1258	Tobias Sippel	1988-03-22	183	DE	0	320000	Keeper	https://images.fotmob.com/image_resources/playerimages/37678.png
+1259	Jonas Omlin	1994-01-10	189	CH	0	6300000	Keeper	https://images.fotmob.com/image_resources/playerimages/557342.png
+1260	Moritz Nicolas	1997-10-21	193	DE	0	2700000	Keeper	https://images.fotmob.com/image_resources/playerimages/784146.png
+1261	Stefan Lainer	1992-08-27	176	AT	29	2600000	Right Back	https://images.fotmob.com/image_resources/playerimages/195206.png
+1262	Nico Elvedi	1996-09-30	187	CH	22	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/517346.png
+1263	Marvin Friedrich	1995-12-13	190	DE	14	3600000	Center Back	https://images.fotmob.com/image_resources/playerimages/530858.png
+1264	Ko Itakura	1997-01-27	185	JP	19	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/620917.png
+1265	Joseph Scally	2002-12-31	178	US	6	11000000	Right Back	https://images.fotmob.com/image_resources/playerimages/959696.png
+1266	Luca Netz	2003-05-15	180	DE	10	12000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1155130.png
+1267	Fabio Chiarodia	2005-06-05	186	IT	0	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1276331.png
+1268	Lukas Ullrich	2004-03-16	177	DE	8	3300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1398483.png
+1269	Simon Walde	2005-01-04	186	DE	1	490000	defender	https://images.fotmob.com/image_resources/playerimages/1430152.png
+1270	Kevin Stöger	1993-08-27	175	AT	41	5300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/276739.png
+1271	Alassane Plea	1993-03-10	180	FR	138	7300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/294859.png
+1272	Julian Weigl	1995-09-08	186	DE	12	6200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/521421.png
+1273	Florian Neuhaus	1997-03-16	183	DE	37	3600000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/764507.png
+1274	Philipp Sander	1998-02-21	185	DE	13	3100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/951918.png
+1275	Rocco Reitz	2002-05-29	175	DE	12	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1174726.png
+1276	Yvandro Borges Sanches	2004-05-24	175	LU	5	1100000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1281971.png
+1277	Charles Herrmann	2006-01-21	180	DE	0	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1486535.png
+1278	Niklas Swider	2007-01-05	188	DE	0	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1700302.png
+1279	Tim Kleindienst	1995-08-31	194	DE	123	6400000	Striker	https://images.fotmob.com/image_resources/playerimages/442728.png
+1280	Franck Honorat	1996-08-11	180	FR	52	14000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/501543.png
+1281	Robin Hack	1998-08-27	176	DE	51	8200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/884919.png
+1282	Tomas Cvancara	2000-08-13	190	CZ	56	8200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/928696.png
+1283	Nathan N'Goumou	2000-03-14	182	CM	29	5100000	Right Winger	https://images.fotmob.com/image_resources/playerimages/979759.png
+1284	Shio Fukuda	2004-04-08	178	JP	12	280000	forward	https://images.fotmob.com/image_resources/playerimages/1477956.png
+1285	Noah Pesch	2005-05-18	183	HR	19	350000	forward	https://images.fotmob.com/image_resources/playerimages/1664686.png
+1286	Yannick Michaelis	2006-08-01	188	DE	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1694469.png
+1287	Alexander Meyer	1991-04-13	196	DE	0	830000	Keeper	https://images.fotmob.com/image_resources/playerimages/743381.png
+1288	Gregor Kobel	1997-12-06	193	CH	0	42000000	Keeper	https://images.fotmob.com/image_resources/playerimages/764018.png
+1289	Emre Can	1994-01-12	184	DE	52	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/307021.png
+1290	Niklas Süle	1995-09-03	195	DE	21	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/447084.png
+1291	Ramy Bensebaini	1995-04-16	186	DZ	43	7200000	Left Back	https://images.fotmob.com/image_resources/playerimages/559065.png
+1292	Julian Ryerson	1997-11-17	183	NO	18	22000000	Right Back	https://images.fotmob.com/image_resources/playerimages/659272.png
+1293	Waldemar Anton	1996-07-20	189	DE	12	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/664970.png
+1294	Nico Schlotterbeck	1999-12-01	191	DE	16	42000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1002058.png
+1295	Yan Couto	2002-06-03	168	BR	6	26000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1109171.png
+1296	Daniel Svensson	2002-02-12	183	SE	10	5800000	Left Back	https://images.fotmob.com/image_resources/playerimages/1209228.png
+1297	Almugera Kabar	2006-02-06	186	DE	3	1100000	Left Back	https://images.fotmob.com/image_resources/playerimages/1479919.png
+1298	Filippo Mane	2005-03-08	188	IT	0	410000	Center Back	https://images.fotmob.com/image_resources/playerimages/1663094.png
+1299	Pascal Gross	1991-06-15	181	DE	60	8300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/167008.png
+1300	Marcel Sabitzer	1994-03-17	177	AT	152	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/215151.png
+1301	Julian Brandt	1996-05-02	183	DE	98	42000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/516846.png
+1302	Salih Özcan	1998-01-11	180	TR	15	11000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/738064.png
+1303	Felix Nmecha	2000-10-10	190	DE	10	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/966019.png
+1304	Giovanni Reyna	2002-11-13	183	US	36	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1071179.png
+1305	Carney Chukwuemeka	2003-10-20	182	GB-ENG	10	16000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1089685.png
+1306	Kjell Wätjen	2006-02-16	183	DE	7	2200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1482728.png
+1307	Serhou Guirassy	1996-03-12	187	GN	167	43000000	Striker	https://images.fotmob.com/image_resources/playerimages/448540.png
+1308	Karim Adeyemi	2002-01-18	176	DE	80	35000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/959594.png
+1309	Maximilian Beier	2002-10-17	183	DE	56	33000000	Striker	https://images.fotmob.com/image_resources/playerimages/1047667.png
+1310	Jamie Gittens	2004-08-08	175	GB-ENG	19	52000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1113692.png
+1311	Julian Hettwer	2003-01-15	184	DE	26	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1206523.png
+1312	Cole Campbell	2006-02-20	175	US	7	1700000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1288195.png
+1313	Julien Duranville	2006-05-05	170	BE	3	8800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1368304.png
+1314	Markus Kolke	1990-08-18	187	DE	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/276769.png
+1315	Michael Zetterer	1995-07-12	187	DE	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/432435.png
+1316	Mio Backhaus	2004-04-16	194	DE	0	2200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1352996.png
+1317	Anthony Jung	1991-11-03	184	DE	18	1200000	Center Back	https://images.fotmob.com/image_resources/playerimages/343766.png
+1318	Niklas Stark	1995-04-14	188	DE	18	5700000	Center Back	https://images.fotmob.com/image_resources/playerimages/425962.png
+1319	Milos Veljkovic	1995-09-26	188	RS	9	4400000	Center Back	https://images.fotmob.com/image_resources/playerimages/515333.png
+1320	Amos Pieper	1998-01-17	192	DE	4	4300000	Center Back	https://images.fotmob.com/image_resources/playerimages/765998.png
+1321	Marco Friedl	1998-03-16	187	AT	11	9500000	Center Back	https://images.fotmob.com/image_resources/playerimages/767789.png
+1322	Derrick Köhn	1999-02-04	180	DE	16	6300000	Left Back	https://images.fotmob.com/image_resources/playerimages/860260.png
+1323	Issa Kaboré	2001-05-12	180	BF	2	6300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1099974.png
+1324	Julian Malatini	2001-05-31	191	AR	3	2800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1201408.png
+1325	Karim Coulibaly	2007-05-23	175	DE	0	30000	defender	https://images.fotmob.com/image_resources/playerimages/1643851.png
+1326	Mick Schmetgens	2007-09-09	175	DE	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1714103.png
+1327	Leonardo Bittencourt	1993-12-19	171	DE	46	2700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/260470.png
+1328	Mitchell Weiser	1994-04-21	176	DE	36	6300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/298823.png
+1329	Jens Stage	1996-11-08	185	DK	45	7800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/528811.png
+1330	Romano Schmid	2000-01-27	167	AT	48	15000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/749488.png
+1331	Senne Lynen	1999-02-19	185	BE	8	7300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/919742.png
+1332	Felix Agu	1999-09-27	180	DE	7	4200000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/937368.png
+1333	Skelly Alvero	2002-05-04	202	FR	5	4300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1393480.png
+1334	Leon Opitz	2005-04-11	183	DE	14	620000	midfielder	https://images.fotmob.com/image_resources/playerimages/1452488.png
+1335	Patrice Covic	2007-06-25	175	HR	3	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1646943.png
+1336	Marvin Ducksch	1994-03-07	186	DE	157	7300000	Striker	https://images.fotmob.com/image_resources/playerimages/343757.png
+1337	André Silva	1995-11-06	186	PT	185	5100000	Striker	https://images.fotmob.com/image_resources/playerimages/388523.png
+1338	Oliver Burke	1997-04-07	188	GB-SCT	34	2200000	Striker	https://images.fotmob.com/image_resources/playerimages/609504.png
+1339	Marco Grüll	1998-07-06	182	AT	135	4100000	Striker	https://images.fotmob.com/image_resources/playerimages/1024292.png
+1340	Justin Njinmah	2000-11-15	182	DE	45	9300000	Striker	https://images.fotmob.com/image_resources/playerimages/1137364.png
+1341	Abdenego Nankishi	2002-07-06	178	DE	9	460000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1198557.png
+1342	Keke Topp	2004-03-25	192	DE	15	3300000	Striker	https://images.fotmob.com/image_resources/playerimages/1319717.png
+1343	Finn Dahmen	1998-03-27	188	DE	1	5300000	Keeper	https://images.fotmob.com/image_resources/playerimages/926445.png
+1344	Daniel Klein	2001-03-13	192	DE	0	180000	Keeper	https://images.fotmob.com/image_resources/playerimages/1185896.png
+1345	Nediljko Labrovic	1999-10-10	194	HR	0	4800000	Keeper	https://images.fotmob.com/image_resources/playerimages/1284464.png
+1346	Jeffrey Gouweleeuw	1991-07-10	187	NL	22	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/245315.png
+1347	Reece Oxford	1998-12-16	193	GB-ENG	4	1700000	Center Back	https://images.fotmob.com/image_resources/playerimages/575789.png
+1348	Mads Valentin Pedersen	1996-09-01	173	DK	7	2600000	Right Back	https://images.fotmob.com/image_resources/playerimages/657217.png
+1349	Cedric Zesiger	1998-06-24	191	CH	8	4200000	Center Back	https://images.fotmob.com/image_resources/playerimages/658240.png
+1350	Keven Schlotterbeck	1997-04-28	189	DE	16	6300000	Center Back	https://images.fotmob.com/image_resources/playerimages/900523.png
+1351	Chrislain Matsima	2002-05-15	190	FR	3	7300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1178512.png
+1352	Noahkai Banks	2006-12-01	193	US	2	170000	Center Back	https://images.fotmob.com/image_resources/playerimages/1641063.png
+1353	Felix Meiser	2007-01-16	189	DE	0	30000	defender	https://images.fotmob.com/image_resources/playerimages/1717058.png
+1354	Marius Wolf	1995-05-27	187	DE	25	3500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/556029.png
+1355	Kristijan Jakic	1997-05-14	181	HR	13	6600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/643448.png
+1356	Dimitrios Giannoulis	1995-10-17	175	GR	6	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/670009.png
+1357	Alexis Claude	1998-06-06	177	FR	56	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/689065.png
+1358	Robert Gumny	1998-06-04	177	PL	8	2200000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/731338.png
+1359	Fredrik Jensen	1997-09-09	183	FI	29	3600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/774625.png
+1360	Arne Maier	1999-01-08	181	DE	16	5200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/822788.png
+1361	Elvis Rexhbecaj	1997-11-01	182	XK	27	3700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/839038.png
+1362	Frank Onyeka	1998-01-01	183	NG	19	9500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/856685.png
+1363	Henri Koudossou	1999-09-03	180	DE	8	850000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1195744.png
+1364	Daniel Hausmann	2003-02-12	175	DE	11	150000	midfielder	https://images.fotmob.com/image_resources/playerimages/1229071.png
+1365	Yusuf Kabadayi	2004-02-02	186	DE	20	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/1281558.png
+1366	Mert Kömür	2005-07-17	183	TR	11	2200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1453218.png
+1367	Mahmut Kücüksahin	2004-04-07	175	TR	0	120000	midfielder	https://images.fotmob.com/image_resources/playerimages/1645635.png
+1368	Steve Mounie	1994-09-29	190	BJ	101	6200000	Striker	https://images.fotmob.com/image_resources/playerimages/478527.png
+1369	Mergim Berisha	1998-05-11	186	DE	82	7200000	Striker	https://images.fotmob.com/image_resources/playerimages/597737.png
+1370	Phillip Tietz	1997-07-09	186	DE	94	4700000	Striker	https://images.fotmob.com/image_resources/playerimages/686315.png
+1371	Samuel Essende	1998-01-23	192	CD	57	3700000	Striker	https://images.fotmob.com/image_resources/playerimages/958232.png
+1372	Fabian Bredlow	1995-03-02	191	DE	0	1100000	Keeper	https://images.fotmob.com/image_resources/playerimages/522236.png
+1373	Alexander Nübel	1996-09-30	193	DE	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/554534.png
+1374	Stefan Drljaca	1999-04-20	192	DE	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/1175706.png
+1375	Pascal Stenzel	1996-03-20	183	DE	4	2800000	Right Back	https://images.fotmob.com/image_resources/playerimages/513503.png
+1376	Maximilian Mittelstaedt	1997-03-18	180	DE	12	20000000	Left Back	https://images.fotmob.com/image_resources/playerimages/614384.png
+1377	Yannik Keitel	2000-02-15	180	DE	6	5300000	Center Back	https://images.fotmob.com/image_resources/playerimages/844431.png
+1378	Dan-Axel Zagadou	1999-06-03	196	FR	8	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/852347.png
+1379	Jeff Chabot	1998-02-12	195	DE	8	9300000	Center Back	https://images.fotmob.com/image_resources/playerimages/867080.png
+1380	Josha Vagnoman	2000-12-11	190	DE	16	11000000	Right Back	https://images.fotmob.com/image_resources/playerimages/928454.png
+1381	Leonidas Stergiou	2002-03-03	180	CH	4	5400000	Right Back	https://images.fotmob.com/image_resources/playerimages/1019947.png
+1382	Ramon Hendriks	2001-07-18	189	NL	0	830000	Center Back	https://images.fotmob.com/image_resources/playerimages/1125187.png
+1383	Luca Jaquez	2003-06-02	187	CH	4	4700000	Center Back	https://images.fotmob.com/image_resources/playerimages/1270002.png
+1384	Ameen Al Dakhil	2002-03-06	187	BE	2	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1279764.png
+1385	Finn Jeltsch	2006-07-17	188	DE	2	5200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1487877.png
+1386	Jacob Bruun Larsen	1998-09-19	183	DK	31	6200000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/655575.png
+1387	Atakan Karazor	1996-10-13	190	TR	8	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/684983.png
+1388	Enzo Millot	2002-07-17	175	FR	22	33000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1050859.png
+1389	Angelo Stiller	2001-04-04	183	DE	12	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1071186.png
+1390	Jamie Leweling	2001-02-26	184	DE	21	14000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1074968.png
+1391	Leonhard Münst	2002-01-22	181	DE	11	130000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1250794.png
+1392	Luca Raimund	2005-04-09	188	DE	1	530000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1552927.png
+1393	Deniz Undav	1996-07-19	179	DE	149	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/661519.png
+1394	Ermedin Demirovic	1998-03-25	184	BA	81	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/840241.png
+1395	Chris Führich	1998-01-09	178	DE	49	30000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/892679.png
+1396	El Bilal Touré	2001-10-03	185	ML	32	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/1054114.png
+1397	Nick Woltemade	2002-02-14	198	DE	29	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1106563.png
+1398	Wahid Faghir	2003-07-29	190	DK	39	2200000	Striker	https://images.fotmob.com/image_resources/playerimages/1136392.png
+1399	Fabian Rieder	2002-02-16	181	CH	28	7200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1161211.png
+1400	Justin Diehl	2004-11-27	174	DE	14	2700000	Striker	https://images.fotmob.com/image_resources/playerimages/1434478.png
+1401	Pavao Pervan	1987-11-13	192	AT	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/118308.png
+1402	Marius Müller	1993-07-12	192	DE	0	1200000	Keeper	https://images.fotmob.com/image_resources/playerimages/308237.png
+1403	Niklas Klinger	1995-10-13	186	DE	0	120000	keeper	https://images.fotmob.com/image_resources/playerimages/726331.png
+1404	Kamil Grabara	1999-01-08	190	PL	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/760722.png
+1405	Denis Vavro	1996-04-10	190	SK	29	5100000	Center Back	https://images.fotmob.com/image_resources/playerimages/442602.png
+1406	Joakim Mæhle	1997-05-20	186	DK	31	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/759097.png
+1407	Mads Roerslev	1999-06-24	180	DK	3	13000000	Right Back	https://images.fotmob.com/image_resources/playerimages/803343.png
+1408	Rogério	1998-01-13	178	BR	3	5200000	Left Back	https://images.fotmob.com/image_resources/playerimages/882578.png
+1409	Sebastiaan Bornauw	1999-03-22	191	BE	14	7200000	Center Back	https://images.fotmob.com/image_resources/playerimages/922892.png
+1410	Kilian Fischer	2000-10-12	182	DE	1	1600000	Right Back	https://images.fotmob.com/image_resources/playerimages/1187389.png
+1411	Konstantinos Koulierakis	2003-11-28	187	GR	9	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1337884.png
+1412	David Odogu	2006-06-03	190	DE	0	40000	Center Back	https://images.fotmob.com/image_resources/playerimages/1469996.png
+1413	Mathys Angely	2007-04-21	175	FR	1	60000	Center Back	https://images.fotmob.com/image_resources/playerimages/1635701.png
+1414	Maximilian Arnold	1994-05-27	183	DE	51	7300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/298915.png
+1415	Yannick Gerhardt	1994-03-13	184	DE	29	4300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/450976.png
+1416	Mattias Svanberg	1999-01-05	178	SE	29	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/647900.png
+1417	Lovro Majer	1998-01-17	179	HR	66	23000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/762721.png
+1418	Jakub Kaminski	2002-06-05	179	PL	27	6100000	Left Back	https://images.fotmob.com/image_resources/playerimages/1067260.png
+1419	Aster Vranckx	2002-10-04	183	BE	7	14000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1067754.png
+1420	Patrick Wimmer	2001-05-30	182	AT	24	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1073498.png
+1421	Bence Dardai	2006-01-24	185	HU	2	2100000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1482729.png
+1422	Bennit Bröger	2006-07-01	181	DE	0	50000	midfielder	https://images.fotmob.com/image_resources/playerimages/1645636.png
+1423	Kevin Behrens	1991-02-03	184	DE	126	1600000	Striker	https://images.fotmob.com/image_resources/playerimages/614923.png
+1424	Lukas Nmecha	1998-12-14	185	DE	59	5100000	Striker	https://images.fotmob.com/image_resources/playerimages/861197.png
+1425	Andreas Skov Olsen	1999-12-29	180	DK	95	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/861932.png
+1426	Jonas Wind	1999-02-07	186	DK	92	23000000	Striker	https://images.fotmob.com/image_resources/playerimages/889785.png
+1427	Bartosz Bialek	2001-11-11	191	PL	25	1100000	Striker	https://images.fotmob.com/image_resources/playerimages/1110703.png
+1428	Mohamed Amoura	2000-05-09	168	DZ	83	35000000	Striker	https://images.fotmob.com/image_resources/playerimages/1134206.png
+1429	Kevin Paredes	2003-05-07	168	US	13	7600000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1136099.png
+1430	Tiago Tomás	2002-06-16	180	PT	30	6300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1164506.png
+1431	Frederik Rønnow	1992-08-04	188	DK	0	4600000	Keeper	https://images.fotmob.com/image_resources/playerimages/186557.png
+1432	Alexander Schwolow	1992-06-02	190	DE	0	710000	Keeper	https://images.fotmob.com/image_resources/playerimages/248437.png
+1433	Carl Klaus	1994-01-16	189	DE	0	370000	Keeper	https://images.fotmob.com/image_resources/playerimages/451628.png
+1434	Yannic Stein	2004-09-17	190	DE	0	210000	Keeper	https://images.fotmob.com/image_resources/playerimages/1301106.png
+1435	Christopher Trimmel	1987-02-24	189	AT	31	620000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/166733.png
+1436	Kevin Vogt	1991-09-23	194	DE	7	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/167589.png
+1437	Jérome Roussillon	1993-01-06	181	FR	17	2700000	Left Back	https://images.fotmob.com/image_resources/playerimages/244558.png
+1438	Robert Skov	1996-05-20	183	DK	88	5100000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/447959.png
+1439	Josip Juranovic	1995-08-16	173	HR	15	7800000	Right Back	https://images.fotmob.com/image_resources/playerimages/622373.png
+1440	Danilho Doekhi	1998-06-30	190	NL	14	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/724196.png
+1441	Diogo Leite	1999-01-23	190	PT	7	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/824635.png
+1442	Leopold Querfeld	2003-12-20	190	AT	9	5100000	Center Back	https://images.fotmob.com/image_resources/playerimages/1199947.png
+1443	Oluwaseun Ogbemudia	2006-07-18	185	DE	0	70000	defender	https://images.fotmob.com/image_resources/playerimages/1585605.png
+1444	Rani Khedira	1994-01-27	188	DE	12	5100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/304348.png
+1445	Janik Haberer	1994-04-02	187	DE	37	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/304354.png
+1446	Lucas Tousart	1997-04-29	185	FR	17	7200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/612277.png
+1447	Lászlo Bénes	1997-09-09	181	SK	37	5300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/629112.png
+1448	András Schäfer	1999-04-13	179	HU	16	5300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/836726.png
+1449	Woo-Yeong Jeong	1999-09-20	179	KR	43	4100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/949673.png
+1450	Tom Rothe	2004-10-29	188	DE	7	8100000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1282582.png
+1451	Aljoscha Kemlein	2004-08-02	185	DE	1	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1403332.png
+1452	Kevin Volland	1992-07-30	179	DE	164	4300000	Striker	https://images.fotmob.com/image_resources/playerimages/212893.png
+1453	Ivan Prtajin	1996-05-14	189	HR	73	1900000	Striker	https://images.fotmob.com/image_resources/playerimages/645697.png
+1454	Tim Skarke	1996-09-07	179	DE	26	3300000	Striker	https://images.fotmob.com/image_resources/playerimages/658440.png
+1455	Andrej Ilic	2000-04-03	189	RS	68	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1047670.png
+1456	Benedict Hollerbach	2001-05-17	181	DE	34	7800000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1185568.png
+1457	Marin Ljubicic	2002-02-28	183	HR	53	4200000	Striker	https://images.fotmob.com/image_resources/playerimages/1242198.png
+1458	David Preu	2004-10-26	172	DE	1	40000	forward	https://images.fotmob.com/image_resources/playerimages/1504969.png
+1459	Oliver Baumann	1990-06-02	186	DE	0	3300000	Keeper	https://images.fotmob.com/image_resources/playerimages/178778.png
+1460	Jakob Busk	1993-09-12	189	DK	0	270000	Keeper	https://images.fotmob.com/image_resources/playerimages/338405.png
+1461	Luca Philipp	2000-11-28	192	DE	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/1175933.png
+1462	Lukas Petersson	2004-02-09	195	IS	0	170000	Keeper	https://images.fotmob.com/image_resources/playerimages/1567973.png
+1463	Kevin Akpoguma	1995-04-19	190	NG	10	3200000	Center Back	https://images.fotmob.com/image_resources/playerimages/353519.png
+1464	Christopher Lenz	1994-09-22	180	DE	11	1700000	Left Back	https://images.fotmob.com/image_resources/playerimages/450974.png
+1465	Leo Østigard	1999-11-28	182	NO	14	7100000	Center Back	https://images.fotmob.com/image_resources/playerimages/740944.png
+1466	Ozan Kabak	2000-03-25	185	TR	18	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/845990.png
+1467	Stanley N'Soki	1999-04-09	178	FR	1	2700000	Center Back	https://images.fotmob.com/image_resources/playerimages/907495.png
+1468	Alexander Prass	2001-05-26	180	AT	26	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1027194.png
+1469	Valentin Gendrey	2000-06-21	179	FR	5	7300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1077653.png
+1470	Robin Hranac	2000-01-29	190	CZ	6	5300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1225995.png
+1471	David Jurasek	2000-08-07	183	CZ	10	8200000	Left Back	https://images.fotmob.com/image_resources/playerimages/1247323.png
+1472	Arthur Chaves	2001-01-29	188	BR	6	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1355636.png
+1473	Andrej Kramaric	1991-06-19	177	HR	272	5500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/173461.png
+1474	Pavel Kaderabek	1992-04-25	182	CZ	38	3200000	Right Back	https://images.fotmob.com/image_resources/playerimages/212156.png
+1475	Grischa Prömel	1995-01-09	182	DE	35	7300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/625175.png
+1476	Diadie Samassékou	1996-01-11	175	ML	11	2100000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/643646.png
+1477	Dennis Geiger	1998-06-10	172	DE	12	3100000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/784495.png
+1478	Anton Stach	1998-11-15	194	DE	17	17000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/881735.png
+1479	Finn Becker	2000-06-08	177	DE	5	2700000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1039779.png
+1480	Tom Bischof	2005-06-28	176	DE	20	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1286183.png
+1481	Umut Tohumcu	2004-08-11	175	DE	9	7300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1366006.png
+1482	David Mokwa	2004-05-03	181	FR	24	270000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1459758.png
+1483	Haris Tabakovic	1994-06-20	185	BA	133	2700000	Striker	https://images.fotmob.com/image_resources/playerimages/388903.png
+1484	Ihlas Bebou	1994-04-23	183	TG	65	3800000	Striker	https://images.fotmob.com/image_resources/playerimages/458630.png
+1485	Marius Bülter	1993-03-29	188	DE	81	2800000	Striker	https://images.fotmob.com/image_resources/playerimages/626890.png
+1486	Adam Hlozek	2002-07-25	185	CZ	72	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/969870.png
+1487	Erencan Yardimci	2002-02-04	188	TR	23	3100000	Striker	https://images.fotmob.com/image_resources/playerimages/1081707.png
+1488	Gift Orban	2002-07-17	178	NG	59	11000000	Striker	https://images.fotmob.com/image_resources/playerimages/1368557.png
+1489	Max Moerstedt	2006-01-15	194	DE	14	990000	Striker	https://images.fotmob.com/image_resources/playerimages/1486537.png
+1490	Bazoumana Touré	2006-03-02	175	CI	8	9200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1624586.png
+1491	Sascha Burchert	1989-10-30	186	DE	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/36181.png
+1492	Nikola Vasilj	1995-12-02	194	BA	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/466867.png
+1493	Eric Oelschlägel	1995-09-20	193	DE	0	330000	Keeper	https://images.fotmob.com/image_resources/playerimages/658804.png
+1494	Ben Alexander Voll	2000-12-09	195	DE	0	530000	Keeper	https://images.fotmob.com/image_resources/playerimages/1094045.png
+1495	Sören Ahlers	1997-09-09	194	DE	0	70000	keeper	https://images.fotmob.com/image_resources/playerimages/1213710.png
+1496	Adam Dzwigala	1995-09-25	185	PL	13	620000	Center Back	https://images.fotmob.com/image_resources/playerimages/361712.png
+1497	Hauke Wahl	1994-04-15	185	DE	15	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/458976.png
+1498	Karol Mets	1993-05-16	191	EE	16	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/462863.png
+1499	Eric Smith	1997-01-08	190	SE	8	4200000	Center Back	https://images.fotmob.com/image_resources/playerimages/531327.png
+1500	Siebe van der Heyden	1998-05-30	185	BE	5	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/768432.png
+1501	David Nemeth	2001-03-18	191	AT	4	830000	Center Back	https://images.fotmob.com/image_resources/playerimages/1002668.png
+1502	Fin Stevens	2003-04-10	179	GB-WLS	2	480000	Right Back	https://images.fotmob.com/image_resources/playerimages/1130788.png
+1503	Emil Staugaard	2001-09-20	192	DK	4	150000	Left Back	https://images.fotmob.com/image_resources/playerimages/1132527.png
+1504	Luca Günther	2001-11-14	175	DE	8	140000	defender	https://images.fotmob.com/image_resources/playerimages/1340066.png
+1505	Julien Yanda	2007-08-28	175	DE	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1696012.png
+1506	Jackson Irvine	1993-03-07	180	AU	58	2400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/369742.png
+1507	Manolis Saliakas	1996-09-12	175	GR	20	2600000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/530197.png
+1508	Lars Ritzka	1998-05-07	185	DE	10	950000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/825806.png
+1509	James Sands	2000-07-06	186	US	3	3200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/880095.png
+1510	Conor Metcalfe	1999-11-05	178	AU	18	2600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/885870.png
+1511	Erik Ahlstrand	2001-10-14	182	SE	9	720000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1005370.png
+1512	Carlo Boukhalfa	1999-05-03	186	DE	15	420000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1093255.png
+1513	Philipp Treu	2000-12-03	173	DE	1	2200000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1281090.png
+1514	Robert Wagner	2003-07-14	181	DE	8	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1281111.png
+1515	Marwin Schmitz	2007-01-07	175	DE	0	220000	midfielder	https://images.fotmob.com/image_resources/playerimages/1663983.png
+1516	Andreas Albers	1990-03-23	192	DK	132	350000	Left Winger	https://images.fotmob.com/image_resources/playerimages/179877.png
+1517	Simon Zoller	1991-06-26	179	DE	101	370000	Striker	https://images.fotmob.com/image_resources/playerimages/238438.png
+1518	Johannes Eggestein	1998-05-08	182	DE	58	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/638127.png
+1519	Danel Sinani	1997-04-05	185	LU	83	520000	Striker	https://images.fotmob.com/image_resources/playerimages/675023.png
+1520	Oladapo Afolayan	1998-02-12	182	GB-ENG	54	3300000	Right Winger	https://images.fotmob.com/image_resources/playerimages/823592.png
+1521	Scott Banks	2001-09-26	183	GB-SCT	7	330000	Striker	https://images.fotmob.com/image_resources/playerimages/1022849.png
+1522	Morgan Guilavogui	1998-03-10	188	GN	58	3500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1092680.png
+1523	Noah Weisshaupt	2001-09-20	180	DE	11	3700000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1231555.png
+1524	Elias Saad	1999-12-27	185	TN	35	3100000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1285773.png
+1525	Romeo Aigbekaen	2004-06-22	186	DE	9	0	forward	https://images.fotmob.com/image_resources/playerimages/1612698.png
+1526	Abdoulie Ceesay	2004-01-05	175	GM	18	0	Striker	https://images.fotmob.com/image_resources/playerimages/1659893.png
+1527	Vitus Eicher	1990-11-05	190	DE	1	260000	Keeper	https://images.fotmob.com/image_resources/playerimages/212886.png
+1528	Kevin Müller	1991-03-15	189	DE	0	1200000	Keeper	https://images.fotmob.com/image_resources/playerimages/215159.png
+1529	Paul Tschernuth	2002-01-20	186	AT	0	120000	keeper	https://images.fotmob.com/image_resources/playerimages/1138311.png
+1530	Frank Feller	2004-01-07	183	DE	0	230000	Keeper	https://images.fotmob.com/image_resources/playerimages/1330848.png
+1531	Norman Theuerkauf	1987-01-24	183	DE	20	330000	Left Back	https://images.fotmob.com/image_resources/playerimages/36326.png
+1532	Patrick Mainka	1994-11-06	194	DE	32	2600000	Center Back	https://images.fotmob.com/image_resources/playerimages/423624.png
+1533	Marnon-Thomas Busch	1994-12-08	182	DE	6	1500000	Right Back	https://images.fotmob.com/image_resources/playerimages/571379.png
+1534	Jonas Föhrenbach	1996-01-26	185	DE	8	2200000	Left Back	https://images.fotmob.com/image_resources/playerimages/642534.png
+1535	Benedikt Gimber	1997-02-19	185	DE	8	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/667788.png
+1536	Omar Traoré	1998-02-04	187	DE	6	2400000	Right Back	https://images.fotmob.com/image_resources/playerimages/1080917.png
+1537	Tim Siersleben	2000-03-09	187	DE	2	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/1173779.png
+1538	Niklas Dorsch	1998-01-15	175	DE	19	4200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/674499.png
+1539	Adrian Beck	1997-06-09	186	DE	32	1400000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/794393.png
+1540	Thomas Leon Keller	1999-08-05	187	DE	8	330000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/980288.png
+1541	Jan Schöppner	1999-06-12	181	DE	16	4700000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1002673.png
+1542	Julian Niehues	2001-04-17	195	DE	10	1600000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1193815.png
+1543	Luca Kerber	2002-03-10	180	DE	13	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1222166.png
+1544	Paul Wanner	2005-12-23	185	DE	18	0	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1327149.png
+1545	Frans Krätzig	2003-01-14	177	DE	6	1600000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/1459265.png
+1546	Luka Janes	2004-01-19	183	DE	0	220000	midfielder	https://images.fotmob.com/image_resources/playerimages/1525380.png
+1547	Mathias Honsak	1996-12-20	188	AT	50	1400000	Left Winger	https://images.fotmob.com/image_resources/playerimages/557805.png
+1548	Sirlord Conteh	1996-07-09	178	SL	50	980000	Right Winger	https://images.fotmob.com/image_resources/playerimages/673432.png
+1549	Budu Zivzivadze	1994-03-10	189	GE	202	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/674242.png
+1550	Stefan Schimmer	1994-04-28	185	DE	62	530000	Striker	https://images.fotmob.com/image_resources/playerimages/767730.png
+1551	Maximilian Breunig	2000-08-14	195	DE	34	820000	Striker	https://images.fotmob.com/image_resources/playerimages/939409.png
+1552	Marvin Pieringer	1999-10-04	191	DE	56	3100000	Striker	https://images.fotmob.com/image_resources/playerimages/956913.png
+1553	Leo Scienza	1998-09-13	175	BR	32	2700000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1202769.png
+1554	Christopher Negele	2005-04-11	172	DE	0	50000	forward	https://images.fotmob.com/image_resources/playerimages/1417573.png
+1555	Timo Horn	1993-05-12	190	DE	0	830000	Keeper	https://images.fotmob.com/image_resources/playerimages/212815.png
+1556	Patrick Drewes	1993-02-04	193	DE	0	630000	Keeper	https://images.fotmob.com/image_resources/playerimages/359203.png
+1557	Paul Grave	2001-04-10	193	DE	0	70000	keeper	https://images.fotmob.com/image_resources/playerimages/1073474.png
+1558	Hugo Rölleke	2005-05-06	204	DE	0	50000	keeper	https://images.fotmob.com/image_resources/playerimages/1617094.png
+1559	Cristian Gamboa	1989-10-24	175	CR	7	520000	Right Back	https://images.fotmob.com/image_resources/playerimages/114076.png
+1560	Ivan Ordets	1992-07-08	191	UA	15	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/433859.png
+1561	Maximilian Wittek	1995-08-21	172	DE	18	2300000	Left Back	https://images.fotmob.com/image_resources/playerimages/556027.png
+1562	Bernardo	1995-05-14	186	BR	8	5700000	Center Back	https://images.fotmob.com/image_resources/playerimages/637716.png
+1563	Felix Passlack	1998-05-29	170	DE	19	2000000	Right Back	https://images.fotmob.com/image_resources/playerimages/637753.png
+1564	Erhan Masovic	1998-11-22	189	RS	6	5400000	Center Back	https://images.fotmob.com/image_resources/playerimages/763313.png
+1565	Jakov Medic	1998-09-07	191	HR	17	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/824717.png
+1566	Tim Oermann	2003-10-06	187	DE	0	4200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1381853.png
+1567	Mohammed Tolba	2004-07-19	185	DE	0	230000	defender	https://images.fotmob.com/image_resources/playerimages/1388931.png
+1568	Anthony Losilla	1986-03-10	185	FR	32	510000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/210420.png
+1569	Matus Bero	1995-09-06	181	SK	68	3600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/464981.png
+1570	Ibrahima Sissoko	1997-10-27	193	ML	11	6200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/660327.png
+1571	Dani de Wit	1998-01-28	183	NL	78	5200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/813428.png
+1572	Tom Krauss	2001-06-22	182	DE	14	4200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/992060.png
+1573	Niklas Jahn	2004-07-26	168	DE	2	230000	midfielder	https://images.fotmob.com/image_resources/playerimages/1382669.png
+1574	Mats Pannewig	2004-10-28	195	DE	4	150000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1525304.png
+1575	Lennart Koerdt	2005-01-07	187	DE	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1668516.png
+1576	Philipp Hofmann	1993-03-30	195	DE	140	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/290201.png
+1577	Giorgos Masouras	1994-01-01	184	GR	92	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/575227.png
+1578	Koji Miyoshi	1997-03-26	167	JP	38	2200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/620914.png
+1579	Gerrit Holtmann	1995-03-25	183	PH	35	1200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/625091.png
+1580	Myron Boadu	2001-01-14	180	NL	78	5200000	Striker	https://images.fotmob.com/image_resources/playerimages/866517.png
+1581	Moritz Broschinski	2000-09-23	190	DE	15	3200000	Striker	https://images.fotmob.com/image_resources/playerimages/936618.png
+1582	Samuel Bamba	2004-02-13	179	DE	1	820000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1422964.png
+1583	Thomas Dähne	1994-01-04	193	DE	1	420000	Keeper	https://images.fotmob.com/image_resources/playerimages/314960.png
+1584	Marcel Engelhardt	1993-04-05	191	DE	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/657654.png
+1585	Timon Weiner	1999-01-18	191	DE	0	1600000	Keeper	https://images.fotmob.com/image_resources/playerimages/951919.png
+1586	Lio Rothenhagen	2006-08-31	187	DE	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1577605.png
+1587	Tyler Dogan	2005-11-18	187	TR	0	100000	keeper	https://images.fotmob.com/image_resources/playerimages/1607481.png
+1588	Carl Johansson	1994-05-23	185	SE	16	730000	Center Back	https://images.fotmob.com/image_resources/playerimages/484640.png
+1589	Marvin Schulz	1995-01-15	186	DE	23	750000	Center Back	https://images.fotmob.com/image_resources/playerimages/553555.png
+1590	Marco Komenda	1996-11-26	184	DE	6	930000	Center Back	https://images.fotmob.com/image_resources/playerimages/560990.png
+1591	Patrick Erras	1995-01-21	195	DE	15	1200000	Center Back	https://images.fotmob.com/image_resources/playerimages/673377.png
+1592	Timo Becker	1997-03-25	186	DE	19	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/785739.png
+1593	David Zec	2000-01-05	190	SI	20	730000	Center Back	https://images.fotmob.com/image_resources/playerimages/861541.png
+1594	Ivan Nekic	2000-12-24	175	HR	1	460000	Center Back	https://images.fotmob.com/image_resources/playerimages/874272.png
+1595	John Tolkin	2002-07-31	170	US	9	4300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1136403.png
+1596	Max Geschwill	2001-07-07	185	DE	6	350000	Center Back	https://images.fotmob.com/image_resources/playerimages/1222134.png
+1597	Colin Kleine-Bekel	2003-01-24	191	DE	1	3300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1282581.png
+1598	Marko Ivezic	2001-12-02	191	RS	4	3200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1320446.png
+1599	Lewis Holtby	1990-09-18	174	DE	68	530000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/128827.png
+1600	Finn Porath	1997-02-23	179	DE	24	990000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/721091.png
+1601	Magnus Knudsen	2001-06-15	175	NO	8	2300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1025560.png
+1602	Armin Gigovic	2002-04-06	187	BA	13	2300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1057426.png
+1603	Dominik Javorcek	2002-11-02	183	SK	7	570000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1176587.png
+1604	Nicolai Remberg	2000-06-19	185	DE	16	1900000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1188890.png
+1605	Andu Yobel Kelati	2002-08-13	181	DE	22	330000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1253909.png
+1606	Lasse Rosenboom	2002-01-19	190	DE	7	520000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1368049.png
+1607	Aurel Wagbe	2004-02-04	191	DE	1	130000	midfielder	https://images.fotmob.com/image_resources/playerimages/1516009.png
+1608	Steven Skrzybski	1992-11-18	173	DE	89	1400000	Striker	https://images.fotmob.com/image_resources/playerimages/212982.png
+1609	Benedikt Pichler	1997-07-20	184	AT	65	1800000	Striker	https://images.fotmob.com/image_resources/playerimages/803163.png
+1610	Jann-Fiete Arp	2000-01-06	174	DE	42	820000	Striker	https://images.fotmob.com/image_resources/playerimages/844432.png
+1611	Shuto Machino	1999-09-30	184	JP	59	2200000	Striker	https://images.fotmob.com/image_resources/playerimages/915111.png
+1612	Alexander Bernhardsson	1998-09-08	185	SE	34	1400000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1014688.png
+1613	Phil Harres	2002-05-25	193	DE	53	550000	Striker	https://images.fotmob.com/image_resources/playerimages/1275291.png
+1614	Gianluigi Donnarumma	1999-02-25	196	IT	0	50000000	Keeper	https://images.fotmob.com/image_resources/playerimages/618878.png
+1615	Matvey Safonov	1999-02-25	192	RU	0	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/800880.png
+1616	Arnau Tenas	2001-05-30	185	ES	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/942375.png
+1617	Marquinhos	1994-05-14	183	BR	49	55000000	Center Back	https://images.fotmob.com/image_resources/playerimages/267365.png
+1618	Lucas Hernández	1996-02-14	183	FR	6	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/504606.png
+1619	Presnel Kimpembe	1995-08-13	182	FR	4	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/562035.png
+1620	Achraf Hakimi	1998-11-04	181	MA	53	65000000	Right Back	https://images.fotmob.com/image_resources/playerimages/770881.png
+1621	Willian Pacho	2001-10-16	188	EC	2	37000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1137670.png
+1622	Nuno Mendes	2002-06-19	184	PT	8	60000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1158945.png
+1623	Lucas Beraldo	2003-11-24	186	BR	4	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1255209.png
+1624	Yoram Zague	2006-05-15	168	FR	1	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1417079.png
+1625	Axel Tape-Kobrissa	2007-08-10	175	FR	0	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1695701.png
+1626	Naoufel El Hannach	2006-12-07	183	FR	0	0	Left Back	https://images.fotmob.com/image_resources/playerimages/1697720.png
+1627	Fabián Ruiz	1996-04-03	189	ES	48	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/605654.png
+1628	Vitinha	2000-02-13	172	PT	34	50000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1061249.png
+1629	Joao Neves	2004-09-27	174	PT	11	57000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1342757.png
+1630	Warren Zaire-Emery	2006-03-08	178	FR	11	65000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1367615.png
+1631	Senny Mayulu	2006-05-17	183	FR	5	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1574189.png
+1632	Ousmane Dembélé	1997-05-15	178	FR	124	55000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/692984.png
+1633	Khvicha Kvaratskhelia	2001-02-12	183	GE	80	90000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/900433.png
+1634	Goncalo Ramos	2001-06-20	185	PT	114	45000000	Striker	https://images.fotmob.com/image_resources/playerimages/940087.png
+1635	Kang-In Lee	2001-02-19	173	KR	42	30000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/940976.png
+1636	Bradley Barcola	2002-09-02	182	FR	41	45000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1297165.png
+1637	Désiré Doué	2005-06-03	178	FR	29	35000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1339208.png
+1638	Ayman Kari	2004-11-19	182	FR	1	4500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1402285.png
+1639	Ibrahim Mbaye	2008-01-24	175	FR	2	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1593857.png
+1640	Radoslaw Majecki	1999-11-16	191	PL	0	6000000	Keeper	https://images.fotmob.com/image_resources/playerimages/724909.png
+1641	Philipp Köhn	1998-04-02	191	CH	0	7000000	Keeper	https://images.fotmob.com/image_resources/playerimages/872934.png
+1642	Yann Lienard	2003-03-16	192	FR	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/1291293.png
+1643	Jules Stawiecki	2007-04-10	175	FR	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1668517.png
+1644	Thilo Kehrer	1996-09-21	186	DE	15	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/604088.png
+1645	Caio Henrique	1997-07-31	179	BR	5	23000000	Left Back	https://images.fotmob.com/image_resources/playerimages/769525.png
+1646	Krepin Diatta	1999-02-25	173	SN	39	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/837061.png
+1647	Jordan Teze	1999-09-30	183	NL	10	17000000	Right Back	https://images.fotmob.com/image_resources/playerimages/890263.png
+1648	Mohammed Salisu	1999-04-17	191	GH	9	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/938247.png
+1649	Wilfried Singo	2000-12-25	190	CI	11	28000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1027472.png
+1650	Vanderson	2001-06-21	180	BR	13	17000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1207992.png
+1651	Kassoum Ouattara	2004-10-14	176	FR	2	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1387194.png
+1652	Christian Mawissa	2005-04-18	180	FR	2	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1406428.png
+1653	Samuel Nibombe	2007-08-15	198	BE	1	40000	defender	https://images.fotmob.com/image_resources/playerimages/1692036.png
+1654	Bradel Kiwa	2006-02-05	175	FR	0	50000	defender	https://images.fotmob.com/image_resources/playerimages/1695680.png
+1655	Takumi Minamino	1995-01-16	174	JP	144	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/408943.png
+1656	Aleksandr Golovin	1996-05-30	178	RU	56	35000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/586388.png
+1657	Denis Zakaria	1996-11-20	189	CH	31	30000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/598355.png
+1658	Moatasem Al Musrati	1996-04-06	189	LY	22	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/649945.png
+1659	Soungoutou Magassa	2003-10-08	188	FR	2	8500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1385894.png
+1660	Edan Diop	2004-08-28	173	FR	5	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1385897.png
+1661	Eliesse Ben Seghir	2005-02-16	178	MA	22	18000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1393439.png
+1662	Lamine Camara	2004-01-01	175	SN	12	22000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1436305.png
+1663	Aladji Bamba	2006-07-14	175	FR	1	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1695681.png
+1664	Breel Embolo	1997-02-14	184	CH	105	17000000	Striker	https://images.fotmob.com/image_resources/playerimages/527103.png
+1665	Folarin Balogun	2001-07-03	179	US	54	35000000	Striker	https://images.fotmob.com/image_resources/playerimages/982677.png
+1666	Mika Biereth	2003-02-08	187	DK	45	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1113809.png
+1667	Maghnes Akliouche	2002-02-25	175	FR	26	42000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1305618.png
+1668	George Ilenikhena	2006-08-16	185	FR	28	9500000	Striker	https://images.fotmob.com/image_resources/playerimages/1431516.png
+1669	Geronimo Rulli	1992-05-20	189	AR	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/245555.png
+1670	Rubén Blanco	1995-07-25	188	ES	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/396526.png
+1671	Jeffrey De Lange	1998-04-01	191	NL	0	3200000	Keeper	https://images.fotmob.com/image_resources/playerimages/687868.png
+1672	Chancel Mbemba	1994-08-08	182	CD	35	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/277761.png
+1673	Ulisses Garcia	1996-01-11	185	CH	15	5000000	Left Back	https://images.fotmob.com/image_resources/playerimages/520979.png
+1674	Michael Murillo	1996-02-11	183	PA	34	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/643635.png
+1675	Luiz Felipe	1997-03-22	187	IT	3	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/672840.png
+1676	Pol Lirola	1997-08-13	175	ES	11	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/769335.png
+1677	Derek Cornelius	1997-11-25	187	CA	10	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/847629.png
+1678	Amar Dedic	2002-08-18	180	BA	15	14000000	Right Back	https://images.fotmob.com/image_resources/playerimages/958010.png
+1679	Leonardo Balerdi	1999-01-26	187	AR	6	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/958464.png
+1680	Yakine Said M'Madi	2004-03-11	183	KM	6	130000	defender	https://images.fotmob.com/image_resources/playerimages/1354468.png
+1681	Rony Baheng	2005-04-22	188	CM	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1695837.png
+1682	Geoffrey Kondogbia	1993-02-15	188	CF	25	15000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/214972.png
+1683	Pierre-Emile Højbjerg	1995-08-05	185	DK	51	17000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/266523.png
+1684	Adrien Rabiot	1995-04-03	188	FR	66	33000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/352879.png
+1685	Valentin Rongier	1994-12-07	172	FR	18	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/562719.png
+1686	Stéphane Sparagna	1995-02-17	186	FR	7	80000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/562995.png
+1687	Ismael Bennacer	1997-12-01	175	DZ	14	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/609624.png
+1688	Ismail Benettayeb	1989-03-12	175	DZ	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/652865.png
+1689	Amine Harit	1997-06-18	179	MA	27	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/780815.png
+1690	Luis Henrique	2001-12-14	181	BR	19	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1114635.png
+1691	Quentin Merlin	2002-05-16	173	FR	5	9500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1233931.png
+1692	Bilal Nadir	2003-11-28	172	MA	5	600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1283407.png
+1693	Raimane Daou	2004-11-20	182	KM	2	200000	midfielder	https://images.fotmob.com/image_resources/playerimages/1404985.png
+1694	Gaël Lafont	2006-06-07	175	FR	1	40000	midfielder	https://images.fotmob.com/image_resources/playerimages/1418665.png
+1695	Keyliane Abdallah	2006-04-05	185	FR	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1638922.png
+1696	Darryl Bakola	2007-11-30	175	FR	0	75000	midfielder	https://images.fotmob.com/image_resources/playerimages/1641041.png
+1697	Neal Maupay	1996-08-14	171	FR	121	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/391064.png
+1698	Amine Gouiri	2000-02-16	180	DZ	119	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/844437.png
+1699	Sofiane Sidi Ali	1995-07-14	175	FR	52	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/913332.png
+1700	Mason Greenwood	2001-10-01	181	GB-ENG	63	40000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/950473.png
+1701	Faris Moumbagna	2000-07-01	183	CM	51	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/952325.png
+1702	Jonathan Rowe	2003-04-30	173	GB-ENG	16	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/1113694.png
+1703	Lucas Perri	1997-12-10	196	BR	0	7000000	Keeper	https://images.fotmob.com/image_resources/playerimages/637656.png
+1704	Rémy Descamps	1996-06-25	194	FR	0	1400000	Keeper	https://images.fotmob.com/image_resources/playerimages/767014.png
+1705	Nicolás Tagliafico	1992-08-31	169	AR	31	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/195750.png
+1706	Clinton Mata	1992-11-07	180	AO	9	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/266105.png
+1707	Duje Caleta-Car	1996-09-17	186	HR	20	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/557799.png
+1708	Moussa Niakhaté	1996-03-08	180	SN	11	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/592102.png
+1709	Ainsley Maitland-Niles	1997-08-29	177	GB-ENG	9	10000000	Right Back	https://images.fotmob.com/image_resources/playerimages/604089.png
+1710	Abner	2000-05-27	181	BR	8	7500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1060604.png
+1711	Warmed Omari	2000-04-23	185	KM	2	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1202595.png
+1712	Saël Kumbedi	2005-03-26	175	FR	2	8000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1327298.png
+1713	Nemanja Matic	1988-08-01	194	RS	27	4000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/115067.png
+1714	Jordan Veretout	1993-03-01	176	FR	70	14000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/261313.png
+1715	Corentin Tolisso	1994-08-03	180	FR	67	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/473852.png
+1716	Paul Akouokou	1997-12-20	190	CI	5	2000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/797132.png
+1717	Thiago Almada	2001-04-26	171	AR	66	28000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/955271.png
+1718	Tanner Tessmann	2001-09-24	191	US	11	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1057433.png
+1719	Mathys de Carvalho	2005-05-01	175	FR	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1739906.png
+1720	Alexandre Lacazette	1991-05-28	175	FR	289	9500000	Striker	https://images.fotmob.com/image_resources/playerimages/169193.png
+1721	Said Benrahma	1995-08-10	172	DZ	95	16000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/491883.png
+1722	Rayan Cherki	2003-08-17	177	FR	43	30000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1104053.png
+1723	Georges Mikautadze	2000-10-31	175	GE	118	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/1117069.png
+1724	Ernest Nuamah	2003-11-01	178	GH	35	17000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1338390.png
+1725	Malick Fofana	2005-03-31	175	BE	28	12000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1364069.png
+1726	Enzo Molebe	2007-09-18	175	FR	6	0	forward	https://images.fotmob.com/image_resources/playerimages/1647188.png
+1727	Vito Mannone	1988-03-02	188	IT	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/37233.png
+1728	Marc-Aurèle Caillard	1994-05-12	191	FR	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/293477.png
+1729	Lucas Chevalier	2001-11-06	189	FR	0	28000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1177131.png
+1730	Lisandru Olmeta	2005-07-21	190	FR	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1592418.png
+1731	Ismaily	1990-01-11	176	BR	25	2300000	Left Back	https://images.fotmob.com/image_resources/playerimages/185949.png
+1732	Samuel Umtiti	1993-11-14	183	FR	13	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/210117.png
+1733	Aissa Mandi	1991-10-22	186	DZ	32	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/210683.png
+1734	Thomas Meunier	1991-09-12	190	BE	57	2300000	Right Back	https://images.fotmob.com/image_resources/playerimages/277771.png
+1735	Gabriel Gudmundsson	1999-04-29	181	SE	23	4500000	Left Back	https://images.fotmob.com/image_resources/playerimages/744494.png
+1736	Bafodé Diakité	2001-01-06	182	FR	24	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/979752.png
+1737	Alexsandro Ribeiro	1999-08-09	192	BR	10	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1186553.png
+1738	Tiago Santos	2002-07-23	175	PT	3	18000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1397857.png
+1739	Benjamin André	1990-08-03	180	FR	32	10000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/148830.png
+1740	André Gomes	1993-07-30	188	PT	34	11000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/361770.png
+1741	Nabil Bentaleb	1994-11-24	187	DZ	31	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/500520.png
+1742	Angel Gomes	2000-08-31	168	GB-ENG	19	28000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/848667.png
+1743	Hákon Arnar Haraldsson	2003-04-10	180	IS	27	9300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1044470.png
+1744	Ethan Mbappé	2006-12-29	176	FR	0	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1426809.png
+1745	Ngal Ayel Mukau	2004-11-03	188	CD	2	2800000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1428153.png
+1746	Ayyoub Bouaddi	2007-10-02	185	FR	0	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1561552.png
+1747	Rémy Cabella	1990-03-08	171	FR	93	4000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/199834.png
+1748	Chuba Akpom	1995-10-09	183	GB-ENG	112	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/413158.png
+1749	Edon Zhegrova	1999-03-31	174	XK	46	28000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/862616.png
+1750	Mitchel Bakker	2000-06-20	178	NL	10	7000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/891870.png
+1751	Jonathan David	2000-01-14	175	CA	178	50000000	Striker	https://images.fotmob.com/image_resources/playerimages/939569.png
+1752	Osame Sahraoui	2001-06-11	164	MA	27	8200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/988160.png
+1753	Mathias Fernandez-Pardo	2005-02-03	183	BE	20	3200000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1444231.png
+1754	Karl-Johan Johnsson	1990-01-28	187	SE	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/150021.png
+1755	Djordje Petrovic	1999-10-08	194	RS	0	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1067256.png
+1756	Alaa Bellaarouch	2002-02-01	188	MA	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1327488.png
+1757	Eduard Sobol	1995-04-20	186	UA	11	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/340940.png
+1758	Andrew Omobamidele	2002-06-23	188	IE	5	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1050822.png
+1759	Ismaël Doukouré	2003-07-24	183	FR	3	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1178332.png
+1760	Abakar Sylla	2002-12-25	192	CI	5	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1359613.png
+1761	Guéla Doué	2002-10-17	186	CI	2	8000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1395704.png
+1762	Mamadou Sarr	2005-08-29	194	FR	1	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1426170.png
+1763	Oscar Perea	2005-09-27	174	CO	10	2200000	Left Back	https://images.fotmob.com/image_resources/playerimages/1433034.png
+1764	Sacha Lung	2008-05-10	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1727393.png
+1765	Thomas Delaine	1992-03-24	180	FR	15	1300000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/267000.png
+1766	Dilane Bakwa	2002-08-26	177	FR	17	16000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1079539.png
+1767	Sebastian Nanasi	2002-05-16	178	SE	45	8500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1156569.png
+1768	Valentin Barco	2004-07-23	170	AR	2	7000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1272440.png
+1769	Félix Lemaréchal	2003-08-07	181	FR	8	5500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1284071.png
+1770	Habib Diarra	2004-01-03	179	SN	15	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1285866.png
+1771	Diego Moreira	2004-08-06	179	PT	6	3500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1342754.png
+1772	Andrey Santos	2004-05-03	180	BR	28	16000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1372921.png
+1773	Yoni Gomis	2005-09-23	186	FR	4	1000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1515498.png
+1774	Pape Diong	2006-06-15	193	SN	1	0	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1536974.png
+1775	Samir El Mourabet	2005-10-06	175	FR	2	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1598170.png
+1776	Rayane Messi	2007-05-23	175	FR	9	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1635507.png
+1777	Sékou Mara	2002-07-30	183	FR	29	7000000	Striker	https://images.fotmob.com/image_resources/playerimages/1177312.png
+1778	Emanuel Emegha	2003-02-03	195	NL	42	16000000	Striker	https://images.fotmob.com/image_resources/playerimages/1183148.png
+1779	Dion Sahi	2001-12-20	175	ML	28	2500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1243913.png
+1780	Abdoul Ouattara	2005-10-22	175	FR	4	0	Right Winger	https://images.fotmob.com/image_resources/playerimages/1343053.png
+1781	Zoumana Diallo	2005-02-02	175	FR	9	0	forward	https://images.fotmob.com/image_resources/playerimages/1366618.png
+1782	Samuel Amo-Ameyaw	2006-07-18	166	GB-ENG	7	350000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1418073.png
+1783	Tidiane Diallo	2006-05-28	176	FR	0	50000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1487963.png
+1784	Maxime Dupé	1993-03-04	186	FR	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/263511.png
+1785	Marcin Bulka	1999-10-04	196	PL	0	23000000	Keeper	https://images.fotmob.com/image_resources/playerimages/863455.png
+1786	Teddy Boulhendi	2001-04-09	185	DZ	0	150000	keeper	https://images.fotmob.com/image_resources/playerimages/1210649.png
+1787	Dante	1983-10-18	187	BR	27	700000	Center Back	https://images.fotmob.com/image_resources/playerimages/38432.png
+1788	Ali Abdi	1993-12-20	177	TN	44	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/566187.png
+1789	Youssouf Ndayishimiye	1998-10-27	183	BI	16	17000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1057703.png
+1790	Melvin Bard	2000-11-06	173	FR	6	13000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1092403.png
+1791	Mohamed Abdelmonem	1999-02-01	183	EG	13	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1179331.png
+1792	Antoine Mendy	2004-05-27	187	SN	2	850000	Center Back	https://images.fotmob.com/image_resources/playerimages/1254147.png
+1793	Moise Bombito	2000-03-30	191	CA	2	4300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1440009.png
+1794	Tom Louchet	2003-05-04	176	FR	8	4000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1463448.png
+1795	Amidou Doumbouya	2007-08-05	182	FR	0	400000	Center Back	https://images.fotmob.com/image_resources/playerimages/1610087.png
+1796	Iliesse Salhi	2007-07-27	175	FR	0	50000	defender	https://images.fotmob.com/image_resources/playerimages/1669929.png
+1797	Yael Nandjou	2005-07-06	185	FR	0	60000	Left Back	https://images.fotmob.com/image_resources/playerimages/1669933.png
+1798	Laurenzo Monteiro	2004-05-28	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1696774.png
+1799	Mousslim Youssouf	2006-01-09	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1709061.png
+1800	Morgan Sanson	1994-08-18	182	FR	55	7500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/355901.png
+1801	Baptiste Santamaria	1995-03-09	183	FR	25	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/478105.png
+1802	Jeremie Boga	1997-01-03	173	CI	41	20000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/643229.png
+1803	Pablo Rosario	1997-01-07	188	NL	18	7500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/664226.png
+1804	Jonathan Clauss	1992-09-25	185	FR	32	18000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/715301.png
+1805	Tanguy Ndombélé	1996-12-28	181	FR	22	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/773189.png
+1806	Hicham Boudaoui	1999-09-23	173	DZ	14	10000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1033099.png
+1807	Badredine Bouanani	2004-12-08	172	DZ	11	6000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1388070.png
+1808	Everton	2007-04-12	175	FR	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1696775.png
+1809	Gaëtan Laborde	1994-05-03	181	FR	143	9000000	Striker	https://images.fotmob.com/image_resources/playerimages/492158.png
+1810	Terem Moffi	1999-05-25	188	NG	85	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/885005.png
+1811	Sofiane Diop	2000-06-09	175	MA	34	13000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/953812.png
+1812	Evann Guessand	2001-07-01	185	CI	42	9000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1087966.png
+1813	Youssoufa Moukoko	2004-11-20	179	DE	32	23000000	Striker	https://images.fotmob.com/image_resources/playerimages/1174708.png
+1814	Mohamed-Ali Cho	2004-01-19	182	FR	15	13000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1180718.png
+1815	Victor Orakpo	2006-01-14	194	NG	0	75000	forward	https://images.fotmob.com/image_resources/playerimages/1669931.png
+1816	Fares Bousnina	2006-02-13	175	FR	0	0	Striker	https://images.fotmob.com/image_resources/playerimages/1696776.png
+1817	Marco Bizot	1991-03-10	184	NL	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/195782.png
+1818	Grégoire Coudert	1999-04-03	191	FR	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/864145.png
+1819	Noah Jauny	2004-08-26	194	IE	0	75000	keeper	https://images.fotmob.com/image_resources/playerimages/1667660.png
+1820	Massadio Haidara	1992-12-02	179	ML	7	2500000	Left Back	https://images.fotmob.com/image_resources/playerimages/240236.png
+1821	Kenny Lala	1991-10-03	180	FR	22	3500000	Right Back	https://images.fotmob.com/image_resources/playerimages/279461.png
+1822	Brendan Chardonnet	1994-12-22	181	FR	17	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/448865.png
+1823	Jordan Amavi	1994-03-09	180	FR	11	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/473853.png
+1824	Julien Le Cardinal	1997-08-03	182	FR	13	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/912342.png
+1825	Abdoulaye N'Diaye	2002-04-10	185	SN	2	2400000	Center Back	https://images.fotmob.com/image_resources/playerimages/1053676.png
+1826	Soumaila Coulibaly	2003-10-14	190	FR	0	5900000	Center Back	https://images.fotmob.com/image_resources/playerimages/1282000.png
+1827	Bradley Locko	2002-05-06	180	FR	1	15000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1285784.png
+1828	Luck Zogbe	2005-03-24	178	CI	0	150000	Right Back	https://images.fotmob.com/image_resources/playerimages/1592417.png
+1829	Justin Bourgault	2005-09-14	185	FR	4	200000	Left Back	https://images.fotmob.com/image_resources/playerimages/1668289.png
+1830	Paris Irie	2006-04-10	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1699530.png
+1831	Raphael Le Guen	2006-09-01	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1699556.png
+1832	Jonas Martin	1990-04-09	184	FR	25	1300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/210142.png
+1833	Edimilson Fernandes	1996-04-15	190	CH	16	3700000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/451335.png
+1834	Pierre Lees-Melou	1993-05-25	185	FR	55	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/660462.png
+1835	Mahdi Camara	1998-08-30	178	FR	36	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/770321.png
+1836	Hugo Magnetti	1998-05-30	173	FR	13	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/812415.png
+1837	Romain Faivre	1998-07-14	180	FR	42	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/904021.png
+1838	Kamory Doumbia	2003-02-18	170	ML	31	5500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1310270.png
+1839	Hamidou Makalou	2006-07-15	164	ML	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1581744.png
+1840	Ludovic Ajorque	1994-02-25	197	FR	119	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/471153.png
+1841	Mama Baldé	1995-11-06	176	GW	51	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/541933.png
+1842	Romain Del Castillo	1996-03-29	172	FR	37	9000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/696263.png
+1843	Mathias Pereira-Lage	1996-11-30	180	FR	46	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/725398.png
+1844	Abdallah Sima	2001-06-17	188	SN	49	7000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1189856.png
+1845	Ibrahim Salah	2001-08-30	185	MA	17	4500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1387741.png
+1846	Leo Botz	2005-01-11	175	FR	1	0	forward	https://images.fotmob.com/image_resources/playerimages/1669615.png
+1847	Ibrahim Kante	2007-04-11	175	FR	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1669616.png
+1848	Saliou Diop	2005-05-12	187	SN	0	75000	forward	https://images.fotmob.com/image_resources/playerimages/1676711.png
+1849	Denis Petric	1988-05-24	186	SI	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/79248.png
+1850	Mathew Ryan	1992-04-08	184	AU	0	2400000	Keeper	https://images.fotmob.com/image_resources/playerimages/185644.png
+1851	Hervé Koffi	1996-10-16	186	BF	0	2200000	Keeper	https://images.fotmob.com/image_resources/playerimages/695405.png
+1852	Adam Delplace	2006-09-03	175	FR	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1685512.png
+1853	Jonathan Gradit	1992-11-24	180	FR	5	5000000	Center Back	https://images.fotmob.com/image_resources/playerimages/513072.png
+1854	Ruben Aguilar	1993-04-26	172	FR	8	5500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/561046.png
+1855	Malang Sarr	1999-01-23	180	FR	5	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/782502.png
+1856	Facundo Medina	1999-05-28	184	AR	10	28000000	Center Back	https://images.fotmob.com/image_resources/playerimages/812652.png
+1857	Juma Bah	2006-04-11	175	SL	0	1200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1539619.png
+1858	Nidal Celik	2006-07-17	192	BA	0	1200000	Right Back	https://images.fotmob.com/image_resources/playerimages/1657810.png
+1859	Kyllian Antonio	2008-01-04	175	FR	0	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1685514.png
+1860	Souleymane Sagnan	2005-05-06	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1727044.png
+1861	Nampalys Mendy	1992-06-23	167	SN	2	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/210128.png
+1862	Adrien Thomasson	1993-12-10	177	FR	73	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/317062.png
+1863	Deiver Machado	1993-09-02	172	CO	15	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/578756.png
+1864	Angelo Fulgini	1996-08-20	183	FR	44	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/611528.png
+1865	Anass Zaroury	2000-11-07	176	MA	28	10000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1069536.png
+1866	Jhoanner Chavez	2002-04-25	181	EC	9	2300000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1191194.png
+1867	Andy Diouf	2003-05-17	181	FR	6	12000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1254297.png
+1868	Neil El Aynaoui	2001-07-02	182	FR	13	8500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1274060.png
+1869	Hamzat Ojediran	2003-11-14	179	NG	5	450000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1442054.png
+1870	Tom Pouilly	2003-06-18	175	FR	14	300000	midfielder	https://images.fotmob.com/image_resources/playerimages/1579220.png
+1871	Wesley Said	1995-04-19	171	FR	65	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/445856.png
+1872	Florian Sotoca	1990-10-25	187	FR	89	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/612699.png
+1873	M'Bala Nzola	1996-08-18	174	AO	81	8000000	Striker	https://images.fotmob.com/image_resources/playerimages/613334.png
+1874	Goduine Koyalipou	2000-02-15	184	CF	70	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/864154.png
+1875	Martin Satriano	2001-02-20	187	UY	11	7000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1197039.png
+1876	Rémy Lascary	2003-03-03	176	FR	21	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/1401248.png
+1877	Rayan Fofana	2006-02-12	175	FR	2	0	forward	https://images.fotmob.com/image_resources/playerimages/1586559.png
+1878	Jeremy Agbonifo	2005-10-24	178	SE	7	4000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1624587.png
+1879	Herve Boua Die	2005-07-01	175	FR	0	40000	forward	https://images.fotmob.com/image_resources/playerimages/1701786.png
+1880	Donovan Léon	1992-11-03	186	FR	0	600000	Keeper	https://images.fotmob.com/image_resources/playerimages/279866.png
+1881	Raphaël Adiceam	1990-07-03	180	FR	0	80000	keeper	https://images.fotmob.com/image_resources/playerimages/598937.png
+1882	Théo De Percin	2001-02-02	186	FR	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/1218841.png
+1883	Tom Negrel	2003-04-13	192	FR	0	75000	Keeper	https://images.fotmob.com/image_resources/playerimages/1463439.png
+1884	Jubal	1993-08-29	190	BR	26	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/493731.png
+1885	Gideon Mensah	1998-07-18	178	GH	0	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/771630.png
+1886	Gabriel Osho	1998-08-14	185	NG	7	2800000	Center Back	https://images.fotmob.com/image_resources/playerimages/789509.png
+1887	Ki-Jana Hoever	2002-01-18	180	NL	15	4000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1010733.png
+1888	Sinaly Diomandé	2001-04-09	184	CI	4	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1133081.png
+1889	Fredrik Oppegård	2002-08-07	175	NO	5	650000	Left Back	https://images.fotmob.com/image_resources/playerimages/1203189.png
+1890	Paul Joly	2000-06-07	182	FR	3	2300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1274452.png
+1891	Clement Akpa	2001-11-24	183	CI	1	950000	Center Back	https://images.fotmob.com/image_resources/playerimages/1388678.png
+1892	Ange Loic N'Gatta	2003-12-11	181	FR	1	200000	Right Back	https://images.fotmob.com/image_resources/playerimages/1526613.png
+1893	Marvyn Muzungu	2007-11-28	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1729332.png
+1894	Assane Dioussé	1997-09-20	183	SN	4	1000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/612212.png
+1895	Gaëtan Perrin	1996-06-07	169	FR	60	4000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/708435.png
+1896	Hamed Traorè	2000-02-16	184	CI	33	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/875672.png
+1897	Elisha Owusu	1997-11-07	182	GH	4	2000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/883823.png
+1898	Eros Maddy	2001-02-05	177	NL	4	300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/961355.png
+1899	Han-Noah Massengo	2001-07-07	178	FR	2	3400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/978680.png
+1900	Lasso Coulibaly	2002-10-19	176	CI	8	2000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1276685.png
+1901	Kévin Danois	2004-06-28	183	FR	6	130000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1305543.png
+1902	Nathan Buayi-Kiala	2004-02-29	176	FR	0	250000	midfielder	https://images.fotmob.com/image_resources/playerimages/1391705.png
+1903	Yoann Cisse	2004-12-13	175	FR	6	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1703570.png
+1904	Neil Glossoa	2004-09-10	175	FR	1	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1709475.png
+1905	Rudy Matondo	2008-03-13	175	FR	0	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1738340.png
+1906	Ado Onaiwu	1995-11-08	180	JP	100	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/628310.png
+1907	Florian Aye	1997-01-19	184	FR	92	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/660314.png
+1908	Lassine Sinayoko	1999-12-08	185	ML	45	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/923196.png
+1909	Thelonius Bair	1999-08-27	193	CA	28	1900000	Striker	https://images.fotmob.com/image_resources/playerimages/942893.png
+1910	Ben Viadere	2005-09-02	176	FR	1	0	forward	https://images.fotmob.com/image_resources/playerimages/1669910.png
+1911	Aristide Zossou	2005-06-14	175	CI	6	0	forward	https://images.fotmob.com/image_resources/playerimages/1679978.png
+1912	Steve Mandanda	1985-03-28	187	FR	0	850000	Keeper	https://images.fotmob.com/image_resources/playerimages/31293.png
+1913	Geoffrey Lembet	1988-09-23	186	CF	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/120090.png
+1914	Brice Samba	1994-04-25	186	FR	0	16000000	Keeper	https://images.fotmob.com/image_resources/playerimages/279714.png
+1915	Gauthier Gallon	1993-04-23	186	FR	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/348409.png
+1916	Dogan Alemdar	2002-10-29	189	TR	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/958273.png
+1917	Hans Hateboer	1994-01-09	180	NL	19	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/485047.png
+1918	Christopher Wooh	2001-09-18	191	CM	8	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/987142.png
+1919	Lilian Brassier	1999-11-02	184	FR	8	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1073941.png
+1920	Anthony Rouault	2001-05-29	186	FR	8	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1079554.png
+1921	Alidu Seidu	2000-06-04	173	GH	1	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1177779.png
+1922	Jérémy Jacquet	2005-07-13	188	FR	7	600000	Center Back	https://images.fotmob.com/image_resources/playerimages/1473534.png
+1923	Mikayil Faye	2004-07-14	186	SN	6	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1518451.png
+1924	Mahamadou Nagida	2005-06-28	176	CM	3	700000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1553514.png
+1925	Seko Fofana	1995-05-07	183	CI	51	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/602211.png
+1926	Ludovic Blas	1997-12-31	180	FR	73	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/693171.png
+1927	Azor Matusiwa	1998-04-28	173	NL	2	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/797594.png
+1928	Kazeem Olaigbe	2003-01-02	178	BE	23	1700000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1109486.png
+1929	Adrien Truffert	2001-11-20	173	FR	10	23000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1177358.png
+1930	Lorenz Assignon	2000-06-22	179	FR	11	11000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1192406.png
+1931	Naouirou Ahamada	2002-03-29	183	FR	2	8500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1192854.png
+1932	Ismael Kone	2002-06-16	187	CA	12	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1288119.png
+1933	Jordan James	2004-07-02	190	GB-WLS	11	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1310975.png
+1934	Ayanda Sishuba	2005-02-02	168	BE	14	1600000	midfielder	https://images.fotmob.com/image_resources/playerimages/1508735.png
+1935	Djaoui Cisse	2004-01-31	188	FR	10	5500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1553515.png
+1936	Joel Emmanuel Coulibaly	2007-05-11	175	FR	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1709768.png
+1937	Mousa Tamari	1997-06-10	178	JO	53	7000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/813055.png
+1938	Kyogo Furuhashi	1995-01-20	170	JP	159	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/826089.png
+1939	Arnaud Kalimuendo-Muinga	2002-01-20	175	FR	72	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/1095445.png
+1940	Andres Gomez	2002-09-12	181	CO	30	4500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1353421.png
+1941	Mohamed Meite	2007-10-11	175	FR	6	25000	Striker	https://images.fotmob.com/image_resources/playerimages/1693546.png
+1942	Kjetil Haug	1998-06-12	187	NO	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/760747.png
+1943	Mathys Niflore	2007-03-02	175	FR	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1487879.png
+1944	Guillaume Restes	2005-03-11	188	FR	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1524210.png
+1945	Justin Lacombe	2003-04-09	192	FR	0	80000	keeper	https://images.fotmob.com/image_resources/playerimages/1555493.png
+1946	Djibril Sidibé	1992-07-29	184	FR	22	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/242156.png
+1947	Rasmus Nicolaisen	1997-03-16	190	DK	14	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/656491.png
+1948	Mark McKenzie	1999-02-25	184	US	11	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/924485.png
+1949	Warren Kamanzi	2000-11-11	177	NO	7	1500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1145717.png
+1950	Charlie Cresswell	2002-08-17	183	GB-ENG	10	4200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1186444.png
+1951	Umit Akdag	2003-10-06	192	TR	4	855000	Center Back	https://images.fotmob.com/image_resources/playerimages/1366373.png
+1952	Ylies Aradj	2005-06-05	179	FR	0	75000	defender	https://images.fotmob.com/image_resources/playerimages/1428672.png
+1953	Dayann Methalie	2006-02-15	175	FR	1	0	defender	https://images.fotmob.com/image_resources/playerimages/1664716.png
+1954	Miha Zajc	1994-07-01	180	SI	65	2400000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/396949.png
+1955	Vincent Sierro	1995-10-08	184	CH	43	4500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/634310.png
+1956	Niklas Schmidt	1998-03-01	184	DE	29	3500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/637754.png
+1957	Gabriel Suazo	1997-08-09	180	CL	13	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/659490.png
+1958	Aron Dønnum	1998-04-20	179	NO	38	4000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/823293.png
+1959	Cristian Casseres Jr.	2000-01-20	176	VE	22	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/845943.png
+1960	Yann Gboho	2001-01-14	178	CI	20	4500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/955411.png
+1961	Shavy Babicka	2000-06-01	179	GA	24	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1586939.png
+1962	Rafik Messali	2003-04-28	175	DZ	0	40000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1640973.png
+1963	Jaydee Canvot	2006-07-29	175	FR	0	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1664722.png
+1964	Joshua King	1992-01-15	180	NO	110	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/185236.png
+1965	Zakaria Aboukhlal	2000-02-18	179	MA	66	13000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/846761.png
+1966	Frank Magri	1999-09-04	178	CM	54	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1324358.png
+1967	Noah Edjouma	2005-10-04	182	FR	9	0	forward	https://images.fotmob.com/image_resources/playerimages/1603990.png
+1968	Anthony Lopes	1990-10-01	184	PT	0	2000000	Keeper	https://images.fotmob.com/image_resources/playerimages/167035.png
+1969	Patrik Carlgren	1992-01-08	188	SE	0	900000	Keeper	https://images.fotmob.com/image_resources/playerimages/271031.png
+1970	Alban Lafont	1999-01-23	191	FR	0	12000000	Keeper	https://images.fotmob.com/image_resources/playerimages/698273.png
+1971	Hugo Barbet	2001-11-22	189	FR	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/1274032.png
+1972	Nicolas Pallois	1987-09-19	190	FR	17	700000	Center Back	https://images.fotmob.com/image_resources/playerimages/198277.png
+1973	Jean-Charles Castelletto	1995-01-26	185	CM	15	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/439368.png
+1974	Marcus Regis Coco	1996-06-24	180	FR	15	2000000	Right Back	https://images.fotmob.com/image_resources/playerimages/606491.png
+1975	Fabien Centonze	1996-01-16	182	FR	11	3500000	Right Back	https://images.fotmob.com/image_resources/playerimages/660887.png
+1976	Kelvin Amian	1998-02-08	179	FR	8	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/683473.png
+1977	Nicolas Cozza	1999-01-08	178	FR	6	3400000	Left Back	https://images.fotmob.com/image_resources/playerimages/865010.png
+1978	Saidou Sow	2002-07-04	185	GN	4	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1180730.png
+1979	Nathan Zeze	2005-06-17	190	FR	2	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1429120.png
+1980	Mathieu Acapandie	2004-12-14	182	MG	0	60000	Right Back	https://images.fotmob.com/image_resources/playerimages/1438316.png
+1981	Sekou Doucoure	2005-04-26	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1685496.png
+1982	Francis Coquelin	1991-05-13	178	FR	9	1200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/159594.png
+1983	Florent Mollet	1991-11-19	174	FR	62	2500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/319824.png
+1984	Douglas Augusto	1997-01-13	175	BR	21	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/671961.png
+1985	Pedro Chirivella	1997-05-23	178	ES	8	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/680031.png
+1986	Johann Lepenant	2002-10-22	176	FR	3	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1180481.png
+1987	Dehmaine Assoumani	2005-04-17	183	FR	1	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1607493.png
+1988	Louis Leroux	2006-01-23	175	FR	2	50000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1622889.png
+1989	Moses Simon	1995-07-12	168	NG	84	9500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/467486.png
+1990	Tino Kadewere	1996-01-05	183	ZW	65	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/666860.png
+1991	Meschack Elia	1997-08-06	173	CD	60	5100000	Striker	https://images.fotmob.com/image_resources/playerimages/694060.png
+1992	Sorba Thomas	1999-08-22	185	GB-WLS	16	4500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/812982.png
+1993	Mostafa Mohamed	1997-11-28	185	EG	102	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/817500.png
+1994	Matthis Abline	2003-03-28	176	FR	42	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/1250492.png
+1995	Bahereba Guirassy	2006-08-29	177	FR	3	0	Right Winger	https://images.fotmob.com/image_resources/playerimages/1670132.png
+1996	Yahia Fofana	2000-08-21	194	CI	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/873566.png
+1997	Melvin Zinga	2002-03-16	187	CG	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/1177482.png
+1998	Abdoulaye Bamba	1990-04-25	182	CI	3	500000	Center Back	https://images.fotmob.com/image_resources/playerimages/210400.png
+1999	Florent Hanin	1990-02-04	177	FR	7	400000	Left Back	https://images.fotmob.com/image_resources/playerimages/210423.png
+2000	Cédric Hountondji	1994-01-19	194	BJ	6	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/473858.png
+2001	Jordan Lefort	1993-06-28	183	FR	7	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/492116.png
+2002	Carlens Arcus	1996-06-28	180	HT	6	750000	Right Back	https://images.fotmob.com/image_resources/playerimages/634110.png
+2003	Halid Sabanovic	1999-08-22	182	BA	5	300000	Right Back	https://images.fotmob.com/image_resources/playerimages/949089.png
+2004	Ousmane Camara	2003-03-06	197	FR	1	650000	Center Back	https://images.fotmob.com/image_resources/playerimages/1178325.png
+2005	Jacques Ekomié	2003-08-19	179	GA	1	750000	Left Back	https://images.fotmob.com/image_resources/playerimages/1327156.png
+2006	Emmanuel Biumla	2005-05-08	185	FR	4	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1428420.png
+2007	Lilian Rao-Lisoa	2000-06-16	178	FR	3	850000	Right Back	https://images.fotmob.com/image_resources/playerimages/1431818.png
+2009	Marius Courcoul	2007-01-01	182	FR	0	0	Right Back	https://images.fotmob.com/image_resources/playerimages/1514645.png
+2010	Marius Louar	2007-03-11	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1688980.png
+2011	Pierrick Capelle	1987-04-15	180	FR	51	300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/310836.png
+2012	Adrien Hunou	1994-01-19	178	FR	85	800000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/447107.png
+2013	Jean Aholou	1994-03-20	186	CI	23	900000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/504314.png
+2014	Haris Belkebla	1994-01-28	177	DZ	10	2000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/561869.png
+2015	Himad Abdelli	1999-11-17	185	DZ	29	4500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/956659.png
+2016	Zinédine Ould Khaled	2000-01-14	195	FR	4	500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1116196.png
+2017	Yassin Belkhdim	2002-02-14	175	FR	5	130000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1347791.png
+2018	Zinedine Ferhat	1993-03-01	183	DZ	38	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/525565.png
+2019	Ibrahima Niane	1999-03-11	187	SN	47	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/848563.png
+2020	Farid El Melali	1997-05-05	168	DZ	24	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/884539.png
+2021	Jim Allevinah	1995-02-27	172	GA	48	2400000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1011026.png
+2022	Ahmadou Bamba Dieng	2000-03-23	178	SN	27	4400000	Striker	https://images.fotmob.com/image_resources/playerimages/1230848.png
+2023	Esteban Lepaul	2000-04-18	177	FR	53	900000	Striker	https://images.fotmob.com/image_resources/playerimages/1280225.png
+2024	Justin-Noel Kalumba	2004-12-25	182	FR	1	900000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1457823.png
+2025	Sidiki Cherif	2006-12-15	185	FR	2	150000	Striker	https://images.fotmob.com/image_resources/playerimages/1524069.png
+2026	Amine Moussaoui	2006-12-28	175	FR	2	0	forward	https://images.fotmob.com/image_resources/playerimages/1688984.png
+2027	Ludovic Butelle	1983-04-03	188	ES	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/34003.png
+2028	Alexandre Olliero	1996-02-15	193	FR	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/678767.png
+2029	Yehvann Diouf	1999-11-16	190	SN	0	10000000	Keeper	https://images.fotmob.com/image_resources/playerimages/766574.png
+2030	Sergio Akieme	1997-12-16	175	GQ	9	7500000	Left Back	https://images.fotmob.com/image_resources/playerimages/713924.png
+2031	Joseph Okumu	1997-05-26	193	KE	7	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/726442.png
+2032	Cedric Kipre	1996-12-09	196	CI	11	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/760398.png
+2033	Aurelio Buta	1997-02-10	171	PT	15	5300000	Right Back	https://images.fotmob.com/image_resources/playerimages/767716.png
+2034	Malcolm Jeng	2005-03-09	190	SE	0	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1457824.png
+2035	Nhoa Sangui	2006-02-27	178	FR	1	75000	Left Back	https://images.fotmob.com/image_resources/playerimages/1487894.png
+2036	Hiroki Sekine	2002-08-11	187	JP	0	850000	Right Back	https://images.fotmob.com/image_resources/playerimages/1543415.png
+2037	Abdoul Kone	2005-04-22	192	FR	1	15000	Right Back	https://images.fotmob.com/image_resources/playerimages/1643776.png
+2038	Teddy Teuma	1993-09-30	176	MT	57	6500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/720733.png
+2039	Mohamed Daramy	2002-01-07	180	DK	37	13000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/965349.png
+2040	Reda Khadra	2001-07-04	175	DE	11	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1089922.png
+2041	John Patrick	2003-09-24	192	IE	2	300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1211445.png
+2042	Mory Gbane	2000-12-25	188	CI	7	2800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1309372.png
+2043	Yaya Fofana	2004-06-12	180	ML	10	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1401227.png
+2044	Valentin Atangana Edoa	2005-08-25	173	FR	3	5500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1439625.png
+2045	Gabriel Moscardo	2005-09-28	185	BR	3	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1503655.png
+2046	Amadou Koné	2005-05-14	175	ML	1	600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1572809.png
+2047	Ange Martial Tia	2006-11-20	178	ML	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1584084.png
+2048	Mohamed Ali Diadie	2004-10-22	175	MR	1	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1695868.png
+2049	Junya Ito	1993-03-09	176	JP	81	10000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/604044.png
+2050	Jordan Pefok	1996-04-26	190	US	103	3200000	Striker	https://images.fotmob.com/image_resources/playerimages/613714.png
+2051	Keito Nakamura	2000-07-28	180	JP	72	9500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/887704.png
+2052	Oumar Diakité	2003-12-20	188	CI	28	7000000	Striker	https://images.fotmob.com/image_resources/playerimages/1328540.png
+2053	Mamadou Diakhon	2005-09-22	180	FR	8	750000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1484998.png
+2054	Hafiz Ibrahim	2005-12-20	175	NG	10	30000	Striker	https://images.fotmob.com/image_resources/playerimages/1703386.png
+2055	Mathieu Gorgelin	1990-08-05	187	FR	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/186811.png
+2056	Arthur Desmas	1994-04-07	196	FR	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/660479.png
+2057	Paul Argney	2006-05-23	186	FR	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/1487859.png
+2058	Alex Teixeira	2007-02-25	175	FR	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1735851.png
+2059	Loic Nego	1991-01-15	181	HU	44	1000000	Right Back	https://images.fotmob.com/image_resources/playerimages/179873.png
+2060	Gautier Lloris	1995-07-18	185	FR	13	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/420731.png
+2061	Oualid El Hajjam	1991-02-19	180	MA	9	900000	Left Back	https://images.fotmob.com/image_resources/playerimages/465946.png
+2062	Fodé Ballo	1997-01-03	177	SN	2	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/800520.png
+2063	Yanis Zouaoui	1998-04-28	183	FR	10	500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1098243.png
+2064	Timothée Pembélé	2002-09-09	182	FR	7	2700000	Center Back	https://images.fotmob.com/image_resources/playerimages/1108603.png
+2065	Arouna Sangante	2002-04-12	189	SN	6	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1244272.png
+2066	Mathéo Bodmer	2004-05-06	179	FR	1	100000	Center Back	https://images.fotmob.com/image_resources/playerimages/1256209.png
+2067	Étienne Youté Kinkoué	2002-01-14	196	FR	0	8000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1337979.png
+2068	Stephan Zagadou	2008-10-24	175	FR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1729826.png
+2069	Abdoulaye Touré	1994-03-03	187	GN	26	3500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/439366.png
+2070	Daler Kuzyaev	1993-01-15	182	RU	30	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/524423.png
+2071	Alois Confais	1996-09-07	174	FR	3	300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/634113.png
+2072	Rassoul Ndiaye	2001-12-11	179	FR	11	3200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1073905.png
+2073	Yassine Kechta	2002-02-25	174	MA	9	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1255855.png
+2074	Junior Mwanga	2003-05-11	184	FR	7	6500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1362622.png
+2075	Ismail Bouneb	2006-06-07	182	FR	7	75000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1487952.png
+2076	Mahamadou Diawara	2005-02-17	187	FR	1	2700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1514450.png
+2077	Guy Zohouri	2007-02-10	175	FR	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1667648.png
+2078	Daren Mosengo	2006-08-11	175	FR	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1667649.png
+2079	André Ayew	1989-12-17	175	GH	188	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/95955.png
+2080	Ahmed Hassan Koka	1993-03-05	191	EG	137	1000000	Striker	https://images.fotmob.com/image_resources/playerimages/403003.png
+2081	Yann Kitala	1998-04-09	186	FR	35	800000	Striker	https://images.fotmob.com/image_resources/playerimages/1074982.png
+2082	Issa Soumaré	2000-10-10	182	SN	21	900000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1103837.png
+2083	Josué Casimir	2001-09-24	178	FR	12	4000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1199382.png
+2084	Ilyes Housni	2005-05-14	176	FR	3	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/1404397.png
+2085	Antoine Joujou	2003-03-12	189	FR	10	1500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1432421.png
+2086	Andy Logbo	2004-05-06	188	FR	1	550000	Striker	https://images.fotmob.com/image_resources/playerimages/1482303.png
+2087	Ruben Londja	2006-06-10	175	CH	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1666469.png
+2088	Noam Jacquet	2006-03-15	175	FR	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1667650.png
+2089	Ben Bamba	2005-09-16	175	FR	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1667651.png
+2090	Enzo Kana-Biyik	2007-01-08	175	FR	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1714514.png
+2091	Hernani Mendes Vaz	2004-09-17	175	PT	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1717608.png
+2092	Brice Maubleu	1989-12-01	191	FR	0	630000	Keeper	https://images.fotmob.com/image_resources/playerimages/186806.png
+2093	Gautier Larsonneur	1997-02-23	181	FR	0	5000000	Keeper	https://images.fotmob.com/image_resources/playerimages/673050.png
+2094	Boubacar Fall	2001-02-03	198	SN	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/1205215.png
+2095	Dennis Appiah	1992-06-09	179	FR	1	1400000	Right Back	https://images.fotmob.com/image_resources/playerimages/210126.png
+2096	Yunis Abdelhamid	1987-09-28	190	MA	26	750000	Center Back	https://images.fotmob.com/image_resources/playerimages/289001.png
+2097	Anthony Briancon	1994-11-28	174	FR	20	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/542775.png
+2098	Léo Pétrot	1997-04-15	188	FR	7	950000	Left Back	https://images.fotmob.com/image_resources/playerimages/708457.png
+2099	Dylan Batubinsika	1996-02-15	184	CD	12	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/751762.png
+2100	Mickael Nade	1999-03-04	186	FR	8	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/770271.png
+2101	Maxime Bernauer	1998-07-01	186	FR	5	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/938542.png
+2102	Pierre Cornud	1996-12-12	177	FR	2	1300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1050156.png
+2103	Yvann Macon	1998-10-01	176	FR	8	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1131254.png
+2104	Marwann N'Zuzi	2004-05-16	175	FR	0	75000	Left Back	https://images.fotmob.com/image_resources/playerimages/1669648.png
+2105	Florian Tardieu	1992-04-22	184	FR	26	1300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/319305.png
+2106	Lamine Fomba	1998-01-26	175	FR	11	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/764775.png
+2107	Pierre Ekwah	2002-01-15	189	FR	6	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1113784.png
+2108	Aimen Moueffek	2001-04-09	179	FR	5	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1124453.png
+2109	Benjamin Bouchouari	2001-11-13	165	MA	5	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1174002.png
+2110	Benjamin Old	2002-08-13	173	NZ	14	350000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1257745.png
+2111	Louis Mouton	2002-06-03	180	FR	8	650000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1329255.png
+2112	Igor Miladinovic	2003-06-08	178	RS	15	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1392758.png
+2113	Antoine Gauthier	2004-07-01	175	FR	2	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1400913.png
+2114	Ibrahima Wadji	1995-05-05	175	SN	62	1500000	Striker	https://images.fotmob.com/image_resources/playerimages/643663.png
+2115	Ibrahim Sissoko	1995-11-27	192	ML	76	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/715610.png
+2116	Irvin Cardona	1997-08-08	180	FR	66	2200000	Right Winger	https://images.fotmob.com/image_resources/playerimages/769931.png
+2117	Zuriko Davitashvili	2001-02-15	175	GE	55	3500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/966146.png
+2118	Augustine Boakye	2000-11-03	173	GH	23	2800000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1211610.png
+2119	Lucas Stassin	2004-11-29	183	BE	38	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1398377.png
+2120	Benjamin Lecomte	1991-04-26	184	FR	0	4000000	Keeper	https://images.fotmob.com/image_resources/playerimages/210114.png
+2121	Dimitry Bertaud	1998-06-06	179	CD	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/634776.png
+2122	Belmin Dizdarevic	2001-08-09	189	BA	0	250000	keeper	https://images.fotmob.com/image_resources/playerimages/1065634.png
+2123	Nikola Maksimovic	1991-11-25	193	RS	4	500000	Center Back	https://images.fotmob.com/image_resources/playerimages/253088.png
+2124	Christopher Jullien	1993-03-22	195	FR	39	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/314437.png
+2125	Issiaga Sylla	1994-01-01	180	GN	18	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/409193.png
+2126	Falaye Sacko	1995-05-01	178	ML	2	3500000	Right Back	https://images.fotmob.com/image_resources/playerimages/643652.png
+2127	Kiki Kouyaté	1997-04-15	192	ML	10	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/789318.png
+2128	Théo Sainte-Luce	1998-10-20	181	FR	5	2000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/880618.png
+2129	Modibo Sagnan	1999-04-14	187	ML	10	2400000	Center Back	https://images.fotmob.com/image_resources/playerimages/884272.png
+2130	Becir Omeragic	2002-01-20	187	CH	1	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/949647.png
+2131	Bamo Meité	2001-06-20	183	CI	1	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1287489.png
+2132	Enzo Tchato	2002-11-23	182	CM	2	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1332850.png
+2133	Lucas Mincarelli Davin	2004-01-05	179	FR	6	1300000	Left Back	https://images.fotmob.com/image_resources/playerimages/1526773.png
+2134	Yael Mouanga	2005-07-23	175	FR	0	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1643774.png
+2135	Stefan Dzodic	2005-03-15	175	RS	0	50000	Center Back	https://images.fotmob.com/image_resources/playerimages/1670188.png
+2136	Wilfried Ndollo Bille	2005-04-15	175	CM	0	0	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1727021.png
+2137	Téji Savanier	1991-12-22	171	FR	75	10000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/179515.png
+2138	Jordan Ferri	1992-03-12	172	FR	30	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/210119.png
+2139	Joris Chotard	2001-09-24	179	FR	3	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1079548.png
+2140	Khalil Fayad	2004-06-09	172	FR	4	6000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1388749.png
+2141	Rabby Nzingoula	2005-11-25	183	CG	4	350000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1609064.png
+2142	Nicolas Pays	2003-07-07	175	FR	12	150000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1610103.png
+2143	Wahbi Khazri	1991-02-08	182	TN	130	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/166019.png
+2144	Andy Delort	1991-10-09	182	DZ	161	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/183530.png
+2145	Tanguy Coulibaly	2001-02-18	175	FR	9	2500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1072913.png
+2146	Axel Gueguin	2005-03-24	170	FR	5	750000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1366624.png
+2147	Othmane Maamma	2005-10-06	180	MA	10	400000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1579894.png
+2148	Junior Ndiaye	2005-03-29	180	AE	15	80000	forward	https://images.fotmob.com/image_resources/playerimages/1609215.png
+2149	Glenn Ngosso	2004-01-12	175	CM	6	0	forward	https://images.fotmob.com/image_resources/playerimages/1667972.png
+2150	Simon Cara	2005-03-31	175	FR	14	0	forward	https://images.fotmob.com/image_resources/playerimages/1683396.png
+2151	Yann Sommer	1988-12-17	183	CH	0	5500000	Keeper	https://images.fotmob.com/image_resources/playerimages/41618.png
+2152	Raffaele Di Gennaro	1993-10-03	185	IT	0	400000	keeper	https://images.fotmob.com/image_resources/playerimages/417743.png
+2153	Josep Martinez	1998-05-27	191	ES	0	8500000	Keeper	https://images.fotmob.com/image_resources/playerimages/772168.png
+2154	Francesco Acerbi	1988-02-10	190	IT	29	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/73024.png
+2155	Stefan de Vrij	1992-02-05	189	NL	33	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/188555.png
+2156	Benjamin Pavard	1996-03-28	186	FR	20	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/611223.png
+2157	Alessandro Bastoni	1999-04-13	190	IT	8	77000000	Center Back	https://images.fotmob.com/image_resources/playerimages/805451.png
+2158	Yann Aurel Bisseck	2000-11-29	196	DE	16	27000000	Center Back	https://images.fotmob.com/image_resources/playerimages/889535.png
+2159	Mike Aidoo	2005-05-30	175	IT	0	200000	defender	https://images.fotmob.com/image_resources/playerimages/1661190.png
+2160	Matteo Darmian	1989-12-02	182	IT	24	4500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/46820.png
+2161	Henrikh Mkhitaryan	1989-01-21	177	AM	210	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/73167.png
+2162	Hakan Calhanoglu	1994-02-08	176	TR	151	50000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/304733.png
+2163	Piotr Zielinski	1994-05-20	177	PL	75	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/362212.png
+2164	Nicolo Barella	1997-02-07	172	IT	43	83000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/541820.png
+2165	Denzel Dumfries	1996-04-18	189	NL	51	30000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/593118.png
+2166	Federico Dimarco	1997-11-10	174	IT	33	62000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/605224.png
+2167	Davide Frattesi	1999-09-22	178	IT	50	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/815431.png
+2168	Carlos Augusto	1999-01-07	184	BR	17	20000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/940829.png
+2169	Nicola Zalewski	2002-01-23	175	PL	8	10000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1053714.png
+2170	Kristjan Asllani	2002-03-09	175	AL	6	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1208969.png
+2171	Valentin Carboni	2005-03-05	178	AR	5	13000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1347567.png
+2172	Marko Arnautovic	1989-04-19	192	AT	178	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/110148.png
+2173	Joaquin Correa	1994-08-13	189	AR	68	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/319631.png
+2174	Mehdi Taremi	1992-07-18	185	IR	247	10000000	Striker	https://images.fotmob.com/image_resources/playerimages/619506.png
+2175	Marcus Thuram	1997-08-06	188	FR	109	60000000	Striker	https://images.fotmob.com/image_resources/playerimages/621562.png
+2176	Lautaro Martinez	1997-08-22	174	AR	215	103000000	Striker	https://images.fotmob.com/image_resources/playerimages/690230.png
+2177	Simone Scuffet	1996-05-31	193	IT	0	2300000	Keeper	https://images.fotmob.com/image_resources/playerimages/423223.png
+2178	Nikita Contini	1996-05-21	190	IT	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/517068.png
+2179	Alex Meret	1997-03-22	191	IT	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/577912.png
+2180	Juan Jesus	1991-06-10	185	BR	7	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/197352.png
+2181	Leonardo Spinazzola	1993-03-25	185	IT	11	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/215242.png
+2182	Giovanni Di Lorenzo	1993-08-04	183	IT	33	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/414906.png
+2183	Amir Rrahmani	1994-02-24	192	XK	28	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/544693.png
+2184	Pasquale Mazzocchi	1995-07-27	183	IT	6	4000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/675327.png
+2185	Mathias Olivera	1997-10-31	185	UY	10	25000000	Left Back	https://images.fotmob.com/image_resources/playerimages/729093.png
+2186	Alessandro Buongiorno	1999-06-06	191	IT	5	40000000	Center Back	https://images.fotmob.com/image_resources/playerimages/823018.png
+2187	Rafa Marin	2002-05-19	191	ES	4	12000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1313884.png
+2188	Mattia Esposito	2006-02-12	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1735913.png
+2189	Stanislav Lobotka	1994-11-25	170	SK	15	35000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/308517.png
+2190	Philip Billing	1996-06-11	193	DK	39	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/532743.png
+2191	Andre-Frank Zambo Anguissa	1995-11-16	184	CM	19	30000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/612863.png
+2192	Scott McTominay	1996-12-08	193	GB-SCT	48	33000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/843099.png
+2193	Billy Gilmour	2001-06-11	170	GB-SCT	8	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/942549.png
+2194	Romelu Lukaku	1993-05-13	190	BE	401	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/181276.png
+2195	Matteo Politano	1993-08-03	171	IT	89	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/415539.png
+2196	Giovanni Simeone	1995-07-05	180	AR	112	13000000	Striker	https://images.fotmob.com/image_resources/playerimages/469615.png
+2197	David Neres	1997-03-03	175	BR	74	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/793066.png
+2198	Noah Okafor	2000-05-24	185	CH	56	16000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/915797.png
+2199	Giacomo Raspadori	2000-02-18	172	IT	49	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/951743.png
+2200	Cyril Ngonge	2000-05-26	179	BE	37	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/994403.png
+2201	Luis Hasa	2004-01-06	172	IT	4	1000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1402924.png
+2202	Rui Patricio	1988-02-15	190	PT	0	1500000	Keeper	https://images.fotmob.com/image_resources/playerimages/40604.png
+2203	Francesco Rossi	1991-04-27	193	IT	1	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/181644.png
+2204	Marco Carnesecchi	2000-07-01	193	IT	0	20000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1013021.png
+2205	Matevz Dajcar	2002-02-05	190	SI	0	160000	keeper	https://images.fotmob.com/image_resources/playerimages/1337192.png
+2206	Paolo Vismara	2003-03-28	195	IT	0	650000	Keeper	https://images.fotmob.com/image_resources/playerimages/1594898.png
+2207	Rafael Toloi	1990-10-10	185	IT	37	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/127374.png
+2208	Juan Cuadrado	1988-05-26	179	CO	66	1200000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/155066.png
+2209	Davide Zappacosta	1992-06-11	185	IT	27	7000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/244811.png
+2210	Berat Djimsiti	1993-02-19	190	AL	17	13000000	Center Back	https://images.fotmob.com/image_resources/playerimages/260964.png
+2211	Sead Kolasinac	1993-06-20	183	BA	18	9500000	Center Back	https://images.fotmob.com/image_resources/playerimages/304345.png
+2212	Stefan Posch	1997-05-14	190	AT	22	16000000	Right Back	https://images.fotmob.com/image_resources/playerimages/557325.png
+2213	Raoul Bellanova	2000-05-17	185	IT	3	16000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/902651.png
+2214	Isak Hien	1999-01-13	191	SE	6	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/939780.png
+2215	Odilon Kossounou	2001-01-04	188	CI	2	36000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1014496.png
+2216	Giorgio Scalvini	2003-12-11	194	IT	5	50000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1202358.png
+2217	Marco Palestra	2005-03-03	186	IT	4	1300000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1473806.png
+2218	Tommaso Del Lungo	2003-11-21	186	IT	4	300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1489556.png
+2219	Relja Obric	2006-04-11	177	SI	2	500000	defender	https://images.fotmob.com/image_resources/playerimages/1692456.png
+2220	Marten de Roon	1991-03-29	185	NL	36	7300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/198559.png
+2221	Mario Pasalic	1995-02-09	186	HR	106	16000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/446266.png
+2222	Marco Brescianini	2000-01-20	188	IT	14	3300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/950596.png
+2223	Éderson	1999-07-07	183	BR	23	44000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/957203.png
+2224	Lazar Samardzic	2002-02-24	184	RS	25	23000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1050178.png
+2225	Matteo Ruggeri	2002-07-11	179	IT	2	23000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1051097.png
+2226	Daniel Maldini	2001-10-11	188	IT	12	6500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1072054.png
+2227	Ibrahim Sulemana	2003-05-22	179	GH	2	0	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1396375.png
+2228	Alberto Manzoni	2005-06-25	178	IT	0	250000	midfielder	https://images.fotmob.com/image_resources/playerimages/1591993.png
+2229	Federico Steffanoni	2008-09-04	180	IT	0	25000	midfielder	https://images.fotmob.com/image_resources/playerimages/1682106.png
+2230	Ademola Lookman	1997-10-20	174	NG	95	58000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/690516.png
+2231	Gianluca Scamacca	1999-01-01	195	IT	88	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/721089.png
+2232	Mateo Retegui	1999-04-29	186	IT	88	30000000	Striker	https://images.fotmob.com/image_resources/playerimages/905546.png
+2233	Charles De Ketelaere	2001-03-10	192	BE	56	40000000	Striker	https://images.fotmob.com/image_resources/playerimages/1095432.png
+2234	Mattia Perin	1992-11-10	188	IT	0	3500000	Keeper	https://images.fotmob.com/image_resources/playerimages/181910.png
+2235	Carlo Pinsoglio	1990-03-16	192	IT	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/196074.png
+2236	Michele Di Gregorio	1997-07-27	187	IT	0	15000000	Keeper	https://images.fotmob.com/image_resources/playerimages/766062.png
+2237	Lloyd Kelly	1998-10-06	190	GB-ENG	5	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/819215.png
+2238	Gleison Bremer	1997-03-18	188	BR	22	55000000	Center Back	https://images.fotmob.com/image_resources/playerimages/857269.png
+2239	Andrea Cambiaso	2000-02-20	182	IT	8	40000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1078846.png
+2240	Juan Cabal	2001-01-08	186	CO	1	8500000	Left Back	https://images.fotmob.com/image_resources/playerimages/1083562.png
+2241	Pierre Kalulu	2000-06-05	182	FR	6	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1131217.png
+2242	Federico Gatti	1998-06-24	190	IT	13	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1189288.png
+2243	Renato Veiga	2003-07-29	188	PT	9	11000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1343750.png
+2244	Alberto Costa	2003-09-29	186	PT	4	12000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1387439.png
+2245	Jonas Rouhi	2004-01-07	183	SE	2	400000	Left Back	https://images.fotmob.com/image_resources/playerimages/1427017.png
+2246	Nicolo Savona	2003-03-19	192	IT	4	7300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1622290.png
+2247	Niccolo Rizzo	2007-07-19	192	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1698703.png
+2248	Manuel Locatelli	1998-01-08	186	IT	20	35000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/624166.png
+2249	Douglas Luiz	1998-05-09	175	BR	28	47000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/787350.png
+2250	Weston McKennie	1998-08-28	185	US	34	25000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/848266.png
+2251	Teun Koopmeiners	1998-02-28	186	NL	86	55000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/866516.png
+2252	Khéphren Thuram-Ulien	2001-03-26	191	FR	16	33000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/980793.png
+2253	Vasilije Adzic	2006-05-12	185	ME	23	650000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1382375.png
+2254	Filippo Pagnucco	2006-02-09	180	IT	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1697407.png
+2255	Arkadiusz Milik	1994-02-28	186	PL	192	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/277460.png
+2256	Dusan Vlahovic	2000-01-28	190	RS	127	62000000	Striker	https://images.fotmob.com/image_resources/playerimages/737857.png
+2257	Randal Kolo Muani	1998-12-05	187	FR	94	32000000	Striker	https://images.fotmob.com/image_resources/playerimages/823825.png
+2258	Nicolás González	1998-04-06	180	AR	81	40000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/841672.png
+2259	Timothy Weah	2000-02-22	185	US	40	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/889536.png
+2260	Chico Conceicao	2002-12-14	170	PT	33	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1185336.png
+2261	Samuel Mbangula	2004-01-16	171	BE	8	250000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1402900.png
+2262	Kenan Yildiz	2005-05-04	185	TR	19	45000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1412132.png
+2263	Diego Pugno	2006-07-07	174	IT	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1697406.png
+2264	Lukasz Skorupski	1991-05-05	187	PL	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/178732.png
+2265	Federico Ravaglia	1999-11-11	190	IT	0	900000	Keeper	https://images.fotmob.com/image_resources/playerimages/793041.png
+2266	Nicola Bagnolini	2004-03-14	193	IT	0	220000	keeper	https://images.fotmob.com/image_resources/playerimages/1301935.png
+2267	Massimo Pessina	2007-12-25	175	IT	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1696050.png
+2268	Lorenzo De Silvestri	1988-05-23	185	IT	33	450000	Right Back	https://images.fotmob.com/image_resources/playerimages/25587.png
+2269	Charalambos Lykogiannis	1993-10-22	186	GR	17	1500000	Left Back	https://images.fotmob.com/image_resources/playerimages/395914.png
+2270	Davide Calabria	1996-12-06	176	IT	10	17000000	Right Back	https://images.fotmob.com/image_resources/playerimages/612755.png
+2271	Martin Erlic	1998-01-24	192	HR	9	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/616170.png
+2272	Nicolo Casale	1998-02-14	191	IT	2	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/814398.png
+2273	Jhon Lucumi	1998-06-26	185	CO	4	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/860913.png
+2274	Sam Beukema	1998-11-17	188	NL	19	20000000	Center Back	https://images.fotmob.com/image_resources/playerimages/873573.png
+2275	Juan Miranda	2000-01-19	185	ES	21	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/873956.png
+2276	Emil Holm	2000-05-13	191	SE	17	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1014630.png
+2277	Oussama El Azzouzi	2001-05-29	189	MA	5	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1283469.png
+2278	Remo Freuler	1992-04-15	181	CH	55	7000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/201704.png
+2279	Nikola Moro	1998-03-12	183	HR	39	5500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/641595.png
+2280	Jens Odgaard	1999-03-31	188	DK	58	4200000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/689680.png
+2281	Tommaso Pobega	1999-07-15	188	IT	29	13000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/790732.png
+2282	Michel Aebischer	1997-01-06	185	CH	17	10000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/792756.png
+2283	Lewis Ferguson	1999-08-24	181	GB-SCT	51	28000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/888921.png
+2284	Andri Fannar Baldursson	2002-01-10	178	IS	4	2300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/937034.png
+2285	Nicolo Cambiaghi	2000-12-28	173	IT	17	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1044029.png
+2286	Giovanni Fabbian	2003-01-14	186	IT	21	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1276505.png
+2287	Riccardo Orsolini	1997-01-24	183	IT	84	20000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/661761.png
+2288	Thijs Dallinga	2000-08-03	190	NL	79	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/885085.png
+2289	Dan Ndoye	2000-10-25	181	CH	47	28000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1022649.png
+2290	Santiago Castro	2004-09-18	175	AR	23	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/1282008.png
+2291	Benjamin Dominguez	2003-09-19	172	AR	14	5300000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1316088.png
+2292	Estanis Pedrola	2003-08-24	185	ES	12	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1321603.png
+2293	Ivan Provedel	1994-03-17	192	IT	2	18000000	Keeper	https://images.fotmob.com/image_resources/playerimages/364822.png
+2294	Christos Mandas	2001-09-17	185	GR	0	5000000	Keeper	https://images.fotmob.com/image_resources/playerimages/915156.png
+2295	Alessio Furlanetto	2002-02-07	191	IT	0	55000	keeper	https://images.fotmob.com/image_resources/playerimages/1050325.png
+2296	Davide Renzetti	2006-06-09	194	IT	0	65000	keeper	https://images.fotmob.com/image_resources/playerimages/1444195.png
+2297	Elseid Hysaj	1994-02-02	182	AL	6	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/293160.png
+2298	Patric	1993-04-17	184	ES	10	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/358149.png
+2299	Alessio Romagnoli	1995-01-12	185	IT	23	19000000	Center Back	https://images.fotmob.com/image_resources/playerimages/362195.png
+2300	Samuel Gigot	1993-10-12	187	FR	30	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/478112.png
+2301	Adam Marusic	1992-10-17	185	ME	43	4500000	Right Back	https://images.fotmob.com/image_resources/playerimages/478447.png
+2302	Manuel Lazzari	1993-11-29	174	IT	10	5000000	Right Back	https://images.fotmob.com/image_resources/playerimages/662205.png
+2303	Luca Pellegrini	1999-03-07	178	IT	1	4500000	Left Back	https://images.fotmob.com/image_resources/playerimages/807148.png
+2304	Nuno Tavares	2000-01-26	183	PT	10	12000000	Left Back	https://images.fotmob.com/image_resources/playerimages/957118.png
+2305	Mario Gila	2000-08-29	189	ES	7	16000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1106074.png
+2306	Oliver Provstgaard	2003-06-04	194	DK	5	2200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1333331.png
+2307	Filipe Bordon	2005-06-24	192	BR	0	300000	defender	https://images.fotmob.com/image_resources/playerimages/1574191.png
+2308	Alessandro Milani	2005-06-14	175	VE	0	200000	defender	https://images.fotmob.com/image_resources/playerimages/1667740.png
+2309	Matteo Zazza	2005-07-08	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1709057.png
+2310	Pedro Rodriguez	1987-07-28	169	ES	195	1500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/150250.png
+2311	Matias Vecino	1991-08-24	189	UY	48	3000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/206322.png
+2312	Toma Basic	1996-11-25	189	HR	24	3300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/651435.png
+2313	Matteo Guendouzi	1999-04-14	185	FR	20	28000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/800609.png
+2314	Boulaye Dia	1996-11-16	180	SN	89	12000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/972120.png
+2315	Nicolo Rovella	2001-12-04	179	IT	4	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1020963.png
+2316	Fisayo Dele-Bashiru	2001-02-06	176	NG	22	2000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1091907.png
+2317	Arijon Ibrahimovic	2005-12-11	179	DE	12	4100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1327150.png
+2318	Reda Belahyane	2004-06-01	169	MA	3	10000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1388071.png
+2319	Cristo Munoz	2005-02-01	175	ES	0	60000	midfielder	https://images.fotmob.com/image_resources/playerimages/1680548.png
+2320	Mattia Zaccagni	1995-06-16	176	IT	50	25000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/541555.png
+2321	Valentin Castellanos	1998-10-03	178	AR	96	20000000	Striker	https://images.fotmob.com/image_resources/playerimages/823658.png
+2322	André Anderson	1999-09-23	180	BR	7	600000	Left Winger	https://images.fotmob.com/image_resources/playerimages/957984.png
+2323	Gustav Isaksen	2001-04-19	178	DK	52	17000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1016093.png
+2324	Tijjani Noslin	1999-07-07	180	NL	20	13000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1282285.png
+2325	Loum Tchaouna	2003-09-08	180	FR	30	7500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1283034.png
+2326	Mahamadou Balde	2004-01-01	183	ES	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1709058.png
+2327	Pierluigi Gollini	1995-03-18	193	IT	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/553849.png
+2328	Mile Svilar	1999-08-27	189	RS	0	17000000	Keeper	https://images.fotmob.com/image_resources/playerimages/768474.png
+2329	Renato Marin	2006-07-10	193	IT	0	550000	keeper	https://images.fotmob.com/image_resources/playerimages/1602252.png
+2330	Mats Hummels	1988-12-16	192	DE	62	5300000	Center Back	https://images.fotmob.com/image_resources/playerimages/36388.png
+2331	Gianluca Mancini	1996-04-17	190	IT	25	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/588687.png
+2332	Victor Nelsson	1998-10-14	185	DK	8	14000000	Center Back	https://images.fotmob.com/image_resources/playerimages/776594.png
+2333	Evan N'Dicka	1999-08-20	192	CI	13	28000000	Center Back	https://images.fotmob.com/image_resources/playerimages/787242.png
+2334	Mehmet Zeki Celik	1997-02-17	180	TR	14	7000000	Right Back	https://images.fotmob.com/image_resources/playerimages/867225.png
+2335	Saud Abdulhamid	1999-07-18	171	SA	11	4000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1002617.png
+2336	Anass Salah-Eddine	2002-01-18	179	NL	5	5200000	Left Back	https://images.fotmob.com/image_resources/playerimages/1050838.png
+2337	Devyne Rensch	2003-01-18	179	NL	15	11500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1180321.png
+2338	Buba Sangare	2007-08-06	172	ES	0	1300000	Right Back	https://images.fotmob.com/image_resources/playerimages/1583872.png
+2339	Leandro Paredes	1994-06-29	180	AR	39	5300000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/237606.png
+2340	Bryan Cristante	1995-03-03	186	IT	38	15000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/299799.png
+2341	Paulo Dybala	1993-11-15	177	AR	199	10000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/325916.png
+2342	Lorenzo Pellegrini	1996-06-19	186	IT	75	17000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/540307.png
+2343	Angelino	1997-01-04	170	ES	22	5000000	Left Back	https://images.fotmob.com/image_resources/playerimages/603537.png
+2344	Kouadio Koné	2001-05-17	180	FR	15	20000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1016132.png
+2345	Lucas Gourna-Douath	2003-08-05	185	FR	4	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1137106.png
+2346	Tommaso Baldanzi	2003-03-23	170	IT	16	18000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1200591.png
+2347	Matias Soulé	2003-04-15	176	AR	19	26000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1280082.png
+2348	Niccolo Pisilli	2004-09-23	180	IT	7	14000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1451196.png
+2349	Stephan El Shaarawy	1992-10-27	178	IT	117	5500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/161328.png
+2350	Eldor Shomurodov	1995-06-29	190	UZ	96	6000000	Striker	https://images.fotmob.com/image_resources/playerimages/619513.png
+2351	Artem Dovbyk	1997-06-21	189	UA	133	36000000	Striker	https://images.fotmob.com/image_resources/playerimages/655696.png
+2352	Alexis Saelemaekers	1999-06-27	180	BE	24	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/921341.png
+2353	David De Gea	1990-11-07	192	ES	0	5300000	Keeper	https://images.fotmob.com/image_resources/playerimages/182917.png
+2354	Pietro Terracciano	1990-03-08	192	IT	0	2500000	Keeper	https://images.fotmob.com/image_resources/playerimages/281762.png
+2355	Tommaso Martinelli	2006-01-06	194	IT	0	1300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1420260.png
+2356	Pablo Mari	1993-08-31	191	ES	21	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/299981.png
+2357	Robin Gosens	1994-07-05	181	DE	56	12000000	Left Back	https://images.fotmob.com/image_resources/playerimages/518346.png
+2358	Dodo	1998-11-17	166	BR	8	20000000	Right Back	https://images.fotmob.com/image_resources/playerimages/750734.png
+2359	Marin Pongracic	1997-09-11	189	HR	3	7000000	Center Back	https://images.fotmob.com/image_resources/playerimages/831474.png
+2360	Luca Ranieri	1999-04-23	185	IT	9	9000000	Center Back	https://images.fotmob.com/image_resources/playerimages/935406.png
+2361	Fabiano Parisi	2000-11-09	178	IT	9	10000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1093285.png
+2362	Pietro Comuzzo	2005-02-20	183	IT	0	23000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1529222.png
+2363	Matias Moreno	2003-09-24	193	AR	0	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1605748.png
+2364	Leonardo Baroncelli	2005-08-13	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1669633.png
+2365	Eddy Kouadio	2006-05-07	191	CI	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1676901.png
+2366	Danilo Cataldi	1994-08-06	180	IT	19	6500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/362120.png
+2367	Rolando Mandragora	1997-06-29	183	IT	27	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/577911.png
+2368	Albert Gudmundsson	1997-06-15	177	IS	113	30000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/665188.png
+2369	Michael Folorunsho	1998-02-07	180	IT	33	9000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/822440.png
+2370	Yacine Adli	2000-07-29	186	FR	22	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/846002.png
+2371	Nicolo Fagioli	2001-02-12	178	IT	11	22000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/951712.png
+2372	Lucas Beltran	2001-03-29	176	AR	44	20000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/974755.png
+2373	Edoardo Bove	2002-05-16	179	IT	6	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1212866.png
+2374	Cher Ndour	2004-07-27	190	IT	11	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1246009.png
+2375	Amir Richardson	2002-01-24	195	MA	9	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1255860.png
+2376	Moise Kean	2000-02-28	182	IT	89	28000000	Striker	https://images.fotmob.com/image_resources/playerimages/747926.png
+2377	Nicolo Zaniolo	1999-07-02	190	IT	40	18000000	Striker	https://images.fotmob.com/image_resources/playerimages/818893.png
+2378	Andrea Colpani	1999-05-11	184	IT	21	18000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/937462.png
+2379	Maat Caprini	2006-02-11	175	IT	0	60000	forward	https://images.fotmob.com/image_resources/playerimages/1639457.png
+2380	Marco Sportiello	1992-05-10	181	IT	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/212630.png
+2381	Mike Maignan	1995-07-03	187	FR	0	35000000	Keeper	https://images.fotmob.com/image_resources/playerimages/466439.png
+2382	Lorenzo Torriani	2005-01-31	197	IT	0	10000	Keeper	https://images.fotmob.com/image_resources/playerimages/1642393.png
+2383	Kyle Walker	1990-05-28	178	GB-ENG	13	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/159833.png
+2384	Alessandro Florenzi	1991-03-11	173	IT	49	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/264842.png
+2385	Theo Hernández	1997-10-06	184	FR	39	52000000	Left Back	https://images.fotmob.com/image_resources/playerimages/724371.png
+2386	Fikayo Tomori	1997-12-19	185	GB-ENG	11	45000000	Center Back	https://images.fotmob.com/image_resources/playerimages/749662.png
+2387	Emerson Royal	1999-01-14	183	BR	11	15000000	Right Back	https://images.fotmob.com/image_resources/playerimages/797908.png
+2388	Matteo Gabbia	1999-10-21	185	IT	10	15000000	Center Back	https://images.fotmob.com/image_resources/playerimages/844996.png
+2389	Strahinja Pavlovic	2001-05-24	194	RS	15	25000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1048023.png
+2390	Malick Thiaw	2001-08-08	191	DE	6	22000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1137407.png
+2391	Filippo Terracciano	2003-02-08	181	IT	0	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1163501.png
+2392	Ruben Loftus-Cheek	1996-01-23	191	GB-ENG	37	30000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/604982.png
+2393	Joao Félix	1999-11-10	180	PT	96	33000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/794427.png
+2394	Tijjani Reijnders	1998-07-29	185	NL	55	50000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/868344.png
+2395	Youssouf Fofana	1999-01-10	185	FR	20	28000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/954621.png
+2396	Yunus Musah	2002-11-29	183	US	10	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1137272.png
+2397	Warren Bondo	2003-09-15	177	FR	4	7000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1209987.png
+2398	Luka Jovic	1997-12-23	181	RS	117	6000000	Striker	https://images.fotmob.com/image_resources/playerimages/463291.png
+2399	Christian Pulisic	1998-09-18	178	US	109	52000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/688295.png
+2400	Samuel Chukwueze	1999-05-22	182	NG	58	23000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/688300.png
+2401	Tammy Abraham	1997-10-02	190	GB-ENG	151	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/749661.png
+2402	Rafael Leao	1999-06-10	188	PT	94	85000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/848844.png
+2403	Riccardo Sottil	1999-06-03	180	IT	23	6000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/933817.png
+2404	Santiago Gimenez	2001-04-18	183	MX	93	38000000	Striker	https://images.fotmob.com/image_resources/playerimages/954092.png
+2405	Alex Jimenez	2005-05-08	177	ES	0	0	Right Winger	https://images.fotmob.com/image_resources/playerimages/1526689.png
+2406	Francesco Camarda	2008-03-10	175	IT	17	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1554575.png
+2407	Antonio Donnarumma	1990-07-07	192	IT	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/212772.png
+2408	Alberto Paleari	1992-08-29	193	IT	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/415137.png
+2409	Vanja Milinkovic-Savic	1997-02-20	202	RS	0	8500000	Keeper	https://images.fotmob.com/image_resources/playerimages/543021.png
+2410	Cristiano Biraghi	1992-09-01	186	IT	20	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/239350.png
+2411	Guillermo Maripan	1994-05-06	185	CL	21	10000000	Center Back	https://images.fotmob.com/image_resources/playerimages/402830.png
+2412	Adam Masina	1994-01-02	189	MA	10	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/500502.png
+2413	Perr Schuurs	1999-11-26	193	NL	22	30000000	Center Back	https://images.fotmob.com/image_resources/playerimages/726127.png
+2414	Sebastian Walukiewicz	2000-04-05	188	PL	3	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/860592.png
+2415	Saul Coco	1999-02-09	188	GQ	8	8000000	Center Back	https://images.fotmob.com/image_resources/playerimages/941953.png
+2416	Ali Dembélé	2004-01-05	184	FR	1	350000	Right Back	https://images.fotmob.com/image_resources/playerimages/1429871.png
+2417	Cornelius Olsson	2006-02-27	190	DK	1	0	defender	https://images.fotmob.com/image_resources/playerimages/1436878.png
+2418	Valentino Lazaro	1996-03-24	180	AT	28	4000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/321140.png
+2419	Karol Linetty	1995-02-02	176	PL	31	4000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/361403.png
+2420	Adrien Tamèze	1994-02-04	180	FR	11	6000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/426393.png
+2421	Nikola Vlasic	1997-10-04	178	HR	76	15000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/557677.png
+2422	Borna Sosa	1998-01-21	186	HR	8	8000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/622091.png
+2423	Marcus Holmgren Pedersen	2000-07-16	183	NO	4	5200000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/935622.png
+2424	Samuele Ricci	2001-08-21	174	IT	10	25000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/941656.png
+2425	Ivan Ilic	2001-03-17	182	RS	21	23000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1036182.png
+2426	Cesare Casadei	2003-01-10	192	IT	16	12000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1339372.png
+2427	Senan Mullen	2005-02-28	175	IE	0	25000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1345315.png
+2428	Gvidas Gineitis	2004-04-15	187	LT	6	1950000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1421505.png
+2429	Duvan Zapata	1991-04-01	186	CO	178	8500000	Striker	https://images.fotmob.com/image_resources/playerimages/116555.png
+2430	Antonio Sanabria	1996-03-04	180	PY	87	9000000	Striker	https://images.fotmob.com/image_resources/playerimages/474448.png
+2431	Che Adams	1996-07-13	178	GB-SCT	117	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/599353.png
+2432	Yann Karamoh	1998-07-08	185	FR	36	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/686102.png
+2433	Eljif Elmas	1999-09-24	182	MK	51	14000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/741049.png
+2434	Emirhan Ilkhan	2004-06-01	175	TR	3	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1301633.png
+2435	Amine Salama	2000-07-18	192	FR	5	2000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1332549.png
+2436	Zanos Savva	2005-11-26	191	CY	3	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/1357400.png
+2437	Alieu Njie	2005-05-14	185	SE	1	350000	Striker	https://images.fotmob.com/image_resources/playerimages/1607014.png
+2438	Alessio Raballo	2006-09-09	186	IT	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1702418.png
+2439	Daniele Padelli	1985-10-25	191	IT	0	250000	Keeper	https://images.fotmob.com/image_resources/playerimages/42692.png
+2440	Maduka Okoye	1999-08-28	197	NG	0	4500000	Keeper	https://images.fotmob.com/image_resources/playerimages/1091193.png
+2441	Razvan Sava	2002-06-21	194	RO	0	2000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1132319.png
+2442	Edoardo Piana	2003-09-29	197	IT	0	55000	Keeper	https://images.fotmob.com/image_resources/playerimages/1146636.png
+2443	Christian Kabasele	1991-02-24	188	BE	31	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/149219.png
+2444	Lautaro Gianetti	1993-11-13	184	AR	5	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/315235.png
+2445	Jaka Bijol	1999-02-05	190	SI	16	18000000	Center Back	https://images.fotmob.com/image_resources/playerimages/861805.png
+2446	Oumar Solet	2000-02-07	192	FR	7	8500000	Center Back	https://images.fotmob.com/image_resources/playerimages/866708.png
+2447	Souleymane Touré	2003-03-28	206	FR	5	7200000	Center Back	https://images.fotmob.com/image_resources/playerimages/1180547.png
+2448	Thomas Kristensen	2002-01-17	198	DK	3	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1190029.png
+2449	Matteo Palma	2008-03-13	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1645922.png
+2450	Jesper Karlström	1995-06-21	182	SE	23	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/322003.png
+2451	Hassane Kamara	1994-03-05	168	CI	30	5000000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/488415.png
+2452	Sandi Lovric	1998-03-28	180	SI	40	9000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/557346.png
+2453	Kingsley Ehizibue	1995-05-25	187	NL	12	3000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/586474.png
+2454	Martin Payero	1998-09-11	183	AR	12	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/874621.png
+2455	Jurgen Ekkelenkamp	2000-04-05	184	NL	48	4600000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/934156.png
+2456	Jordan Zemura	1999-11-14	173	ZW	5	6500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/982633.png
+2457	Oier Zarraga	1999-01-04	175	ES	16	2500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1106916.png
+2458	Rui Modesto	1999-10-07	180	AO	27	1800000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1188665.png
+2459	Simone Pafundi	2006-03-14	166	IT	11	8500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1366034.png
+2460	Arthur Atta	2003-01-14	189	FR	7	950000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1428426.png
+2461	David Pejicic	2007-06-14	182	SI	4	950000	midfielder	https://images.fotmob.com/image_resources/playerimages/1480713.png
+2462	Alexis Sánchez	1988-12-19	169	CL	261	2500000	Striker	https://images.fotmob.com/image_resources/playerimages/50047.png
+2463	Florian Thauvin	1993-01-26	180	FR	130	3600000	Striker	https://images.fotmob.com/image_resources/playerimages/254308.png
+2464	Keinan Davis	1998-02-13	191	GB-ENG	22	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/724368.png
+2465	Brenner da Silva	2000-01-16	175	BR	59	8000000	Striker	https://images.fotmob.com/image_resources/playerimages/856464.png
+2466	Lorenzo Lucca	2000-09-10	201	IT	51	25000000	Striker	https://images.fotmob.com/image_resources/playerimages/1212630.png
+2467	Iker Bravo	2005-01-13	184	ES	10	510000	Striker	https://images.fotmob.com/image_resources/playerimages/1308892.png
+2468	Damian Pizarro	2005-03-28	187	CL	13	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/1335154.png
+2469	Nicola Leali	1993-02-17	188	IT	0	700000	Keeper	https://images.fotmob.com/image_resources/playerimages/213299.png
+2470	Benjamin Siegrist	1992-01-31	194	CH	0	600000	Keeper	https://images.fotmob.com/image_resources/playerimages/265006.png
+2471	Daniele Sommariva	1997-07-18	186	IT	0	150000	Keeper	https://images.fotmob.com/image_resources/playerimages/577914.png
+2472	Stefano Sabelli	1993-01-13	180	IT	6	1300000	Right Back	https://images.fotmob.com/image_resources/playerimages/364104.png
+2473	Mattia Bani	1993-12-10	188	IT	11	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/415017.png
+2474	Aaron Martin Caricol	1997-04-22	180	ES	9	6000000	Left Back	https://images.fotmob.com/image_resources/playerimages/684981.png
+2475	Johan Vásquez	1998-10-22	185	MX	13	0	Center Back	https://images.fotmob.com/image_resources/playerimages/914103.png
+2476	Koni De Winter	2002-06-12	188	BE	5	7500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1200630.png
+2477	Brooke Norton-Cuffy	2004-01-12	181	GB-ENG	5	4500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1214915.png
+2478	Sebastian Otoa	2004-05-13	198	DK	2	600000	Center Back	https://images.fotmob.com/image_resources/playerimages/1404077.png
+2479	Alan Matturro	2004-10-11	189	UY	3	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1412942.png
+2480	Matteo Barbini	2006-12-11	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1729335.png
+2481	Milan Badelj	1989-02-25	186	HR	51	850000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/141699.png
+2482	Morten Thorsby	1996-05-05	186	NO	32	3700000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/439148.png
+2483	Ruslan Malinovsky	1993-05-04	180	UA	93	7000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/459658.png
+2484	Morten Frendrup	2001-04-07	178	DK	10	18000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/921543.png
+2485	Junior Messias	1991-05-13	174	BR	34	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/1003368.png
+2486	Jean Onana	2000-01-08	189	CM	6	3200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1027740.png
+2487	Patrizio Masini	2001-01-27	182	IT	13	650000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1189223.png
+2488	Lysandros Papastylianou	2005-11-29	187	CY	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1394618.png
+2489	Hugo Cuenca	2005-01-08	183	PY	0	130000	midfielder	https://images.fotmob.com/image_resources/playerimages/1515132.png
+2490	Lior Kasa	2005-09-27	185	IL	0	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1618922.png
+2491	Honest Ahanor	2008-02-23	184	IT	0	0	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1669629.png
+2492	Filippo Carbone	2006-12-29	175	IT	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1729333.png
+2493	Mario Balotelli	1990-08-12	189	IT	200	600000	Striker	https://images.fotmob.com/image_resources/playerimages/108808.png
+2494	Caleb Ekuban	1994-03-23	188	GH	73	2000000	Striker	https://images.fotmob.com/image_resources/playerimages/424614.png
+2495	Maxwel Cornet	1996-09-27	179	CI	84	8000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/426880.png
+2496	Andrea Pinamonti	1999-05-19	186	IT	65	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/750030.png
+2497	Alessandro Zanoli	2000-10-03	188	IT	4	5000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/916710.png
+2498	Vitor Oliveira	2000-03-15	178	PT	52	15000000	Striker	https://images.fotmob.com/image_resources/playerimages/1215057.png
+2499	Fabio Miretti	2003-08-03	179	IT	15	15000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1280080.png
+2500	Ifenna Dorgu	2006-08-23	175	DK	6	0	Striker	https://images.fotmob.com/image_resources/playerimages/1523821.png
+2501	Jeff Ekhator	2006-11-11	175	IT	4	850000	Striker	https://images.fotmob.com/image_resources/playerimages/1669628.png
+2502	Joi Xheto Nuredini	2007-08-05	175	AL	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1729334.png
+2504	Mauro Vigorito	1990-05-22	187	IT	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/111741.png
+2505	Jean Butez	1995-06-08	188	FR	1	4200000	Keeper	https://images.fotmob.com/image_resources/playerimages/560939.png
+2506	Pierre Bolchini	1999-02-27	200	IT	0	55000	keeper	https://images.fotmob.com/image_resources/playerimages/1289626.png
+2507	Alberto Moreno	1992-07-05	171	ES	20	2000000	Left Back	https://images.fotmob.com/image_resources/playerimages/314605.png
+2508	Marc-Oliver Kempf	1995-01-28	186	DE	25	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/355356.png
+2509	Edoardo Goldaniga	1993-11-02	188	IT	15	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/362121.png
+2510	Mergim Vojvoda	1995-02-01	187	XK	9	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/560945.png
+2511	Alessio Iovine	1991-02-01	174	IT	23	300000	Right Back	https://images.fotmob.com/image_resources/playerimages/566789.png
+2512	Alberto Dossena	1998-10-13	188	IT	7	6000000	Center Back	https://images.fotmob.com/image_resources/playerimages/822789.png
+2513	Ignace Van Der Brempt	2002-04-01	187	BE	6	3700000	Right Back	https://images.fotmob.com/image_resources/playerimages/1082597.png
+2514	Ivan Smolcic	2000-08-17	181	HR	8	2000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1353289.png
+2515	Álex Valle	2004-04-25	178	ES	0	2900000	Left Back	https://images.fotmob.com/image_resources/playerimages/1384881.png
+2516	Sven Lesjak	2006-08-23	190	HR	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1606869.png
+2517	William Feola	2006-01-04	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1648615.png
+2518	Fellipe Jack	2006-01-12	187	BR	0	0	Center Back	https://images.fotmob.com/image_resources/playerimages/1677221.png
+2519	Alessio Chiesa	2006-06-18	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1695978.png
+2520	Sergi Roberto	1992-02-07	178	ES	33	2500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/212472.png
+2521	Dele Alli	1996-04-11	188	GB-ENG	97	2400000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/363333.png
+2522	Maxence Caqueret	2000-02-15	174	FR	19	23000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/846000.png
+2523	Matthias Braunöder	2002-03-27	173	AT	9	2300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1073496.png
+2524	Lucas Da Cunha	2001-06-09	174	FR	27	7000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1076647.png
+2525	Yannik Engelhardt	2001-02-07	184	DE	8	2600000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1269497.png
+2526	Maximo Perrone	2003-01-07	178	AR	5	9500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1336582.png
+2527	Nico Paz	2004-09-08	176	AR	20	23000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1347574.png
+2528	Naj Razi	2006-10-28	175	IE	4	350000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1469649.png
+2529	Giuseppe Mazzaglia	2006-04-20	180	IT	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1599671.png
+2530	Francesco Andrealli	2007-08-05	175	IT	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1692655.png
+2531	Alessandro Gabrielloni	1994-07-10	178	IT	41	950000	Striker	https://images.fotmob.com/image_resources/playerimages/566776.png
+2532	Jonathan Ikoné	1998-05-02	175	FR	58	8000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/637745.png
+2533	Patrick Cutrone	1998-01-03	184	IT	85	6000000	Striker	https://images.fotmob.com/image_resources/playerimages/639671.png
+2534	Gabriel Strefezza	1997-04-18	170	BR	41	6500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/836436.png
+2535	Anastasios Douvikas	1999-08-02	184	GR	77	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/873270.png
+2536	Alieu Fadera	2001-11-03	179	GM	19	2400000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1159233.png
+2537	Iván Azon	2002-12-24	181	ES	27	3500000	Striker	https://images.fotmob.com/image_resources/playerimages/1203946.png
+2538	Assane Diao	2005-09-07	185	SN	18	27000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1434889.png
+2539	Federico Chinetti	2005-11-04	175	IT	0	70000	forward	https://images.fotmob.com/image_resources/playerimages/1592431.png
+2540	Alessandro Berardi	1991-01-16	185	IT	0	75000	Keeper	https://images.fotmob.com/image_resources/playerimages/213330.png
+2541	Simone Perilli	1995-01-07	184	IT	0	300000	Keeper	https://images.fotmob.com/image_resources/playerimages/364515.png
+2542	Lorenzo Montipo	1996-02-20	191	IT	0	4500000	Keeper	https://images.fotmob.com/image_resources/playerimages/491784.png
+2543	Federico Magro	2005-01-10	189	IT	0	300000	keeper	https://images.fotmob.com/image_resources/playerimages/1398126.png
+2544	Marco Davide Faraoni	1991-10-25	180	IT	28	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/109338.png
+2545	Pawel Dawidowicz	1995-05-20	188	PL	8	3500000	Center Back	https://images.fotmob.com/image_resources/playerimages/406505.png
+2546	Martin Frese	1998-01-04	179	DK	13	1800000	Left Back	https://images.fotmob.com/image_resources/playerimages/824623.png
+2547	Domagoj Bradaric	1999-12-10	178	HR	7	5000000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/921594.png
+2548	Flavius Daniliuc	2001-04-27	186	AT	2	7500000	Right Back	https://images.fotmob.com/image_resources/playerimages/1072472.png
+2549	Daniel Oyegoke	2003-01-03	178	GB-ENG	2	350000	Right Back	https://images.fotmob.com/image_resources/playerimages/1098817.png
+2550	Luan Patrick	2002-01-20	190	BR	0	1000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1118195.png
+2551	Jackson Tchatchoua	2001-09-14	186	CM	4	4000000	Right Back	https://images.fotmob.com/image_resources/playerimages/1210943.png
+2552	Nicolas Valentini	2001-04-06	184	AR	3	4300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1249665.png
+2553	Yllan Okou	2002-12-23	184	FR	6	930000	Center Back	https://images.fotmob.com/image_resources/playerimages/1320866.png
+2554	Diego Coppola	2003-12-28	192	IT	3	8000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1321562.png
+2555	Tobias Slotsager	2006-01-01	175	DK	2	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1367915.png
+2556	Daniele Ghilardi	2003-01-06	181	IT	4	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1386006.png
+2557	Karlson Nwanege	2005-04-28	175	SE	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1667734.png
+2558	Ondrej Duda	1994-12-05	181	SK	69	4500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/350634.png
+2559	Grigoris Kastanos	1998-01-30	176	CY	19	1900000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/625797.png
+2560	Suat Serdar	1997-04-11	183	DE	27	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/667790.png
+2561	Antoine Bernede	1999-05-26	177	FR	9	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/767013.png
+2562	Abdou Harroui	1998-01-13	181	NL	37	3000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/909030.png
+2563	Cheikh Niasse	2000-01-19	188	SN	4	1400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1011022.png
+2564	Tomas Suslov	2002-06-07	173	SK	16	7500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1127054.png
+2565	Joselito	2004-02-09	184	ES	1	90000	midfielder	https://images.fotmob.com/image_resources/playerimages/1434430.png
+2566	Alphadjo Cissè	2006-10-22	175	IT	0	1800000	midfielder	https://images.fotmob.com/image_resources/playerimages/1445650.png
+2567	Darko Lazovic	1990-09-15	181	RS	58	1800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/119014.png
+2568	Casper Tengstedt	2000-06-01	184	DK	52	5000000	Striker	https://images.fotmob.com/image_resources/playerimages/1102240.png
+2569	Daniel Mosquera	1999-10-20	180	CO	31	800000	Striker	https://images.fotmob.com/image_resources/playerimages/1130732.png
+2570	Amin Sarr	2001-03-11	188	SE	29	4500000	Striker	https://images.fotmob.com/image_resources/playerimages/1156568.png
+2571	Dailon Rocha Livramento	2001-05-04	185	CV	25	500000	Striker	https://images.fotmob.com/image_resources/playerimages/1309634.png
+2572	Mathis Lambourde	2006-01-09	179	FR	12	550000	Striker	https://images.fotmob.com/image_resources/playerimages/1485169.png
+2573	Luca Monticelli	2005-02-12	175	BE	4	550000	forward	https://images.fotmob.com/image_resources/playerimages/1503304.png
+2574	Junior Ajayi	2004-10-11	185	CI	0	200000	forward	https://images.fotmob.com/image_resources/playerimages/1646353.png
+2575	Elia Caprile	2001-08-25	191	IT	0	6500000	Keeper	https://images.fotmob.com/image_resources/playerimages/958422.png
+2576	Giuseppe Ciocci	2002-01-24	196	IT	0	150000	keeper	https://images.fotmob.com/image_resources/playerimages/1116589.png
+2577	Alen Sherri	1997-12-15	196	AL	0	400000	Keeper	https://images.fotmob.com/image_resources/playerimages/1178779.png
+2578	Velizar Iliya Iliev	2005-07-20	194	BG	0	130000	keeper	https://images.fotmob.com/image_resources/playerimages/1434461.png
+2579	Henrijs Auseklis	2006-12-19	175	LV	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/1714761.png
+2580	José Luis Palomino	1990-01-05	186	AR	16	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/185625.png
+2581	Yerry Mina	1994-09-23	195	CO	40	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/496042.png
+2582	Sebastiano Luperto	1996-09-06	191	IT	6	4000000	Center Back	https://images.fotmob.com/image_resources/playerimages/604330.png
+2583	Gabriele Zappa	1999-12-22	186	IT	11	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/949731.png
+2584	Adam Obert	2002-08-23	186	SK	1	3000000	Left Back	https://images.fotmob.com/image_resources/playerimages/1289961.png
+2585	Nicola Pintus	2005-05-25	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1735643.png
+2586	Nicolas Viola	1989-10-12	181	IT	56	850000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/68404.png
+2587	Alessandro Deiola	1995-08-01	183	IT	19	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/449283.png
+2588	Razvan Marin	1996-05-23	177	RO	48	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/574844.png
+2589	Jakub Jankto	1996-01-19	180	CZ	33	1500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/601591.png
+2590	Tommaso Augello	1994-08-30	180	IT	8	2500000	Left Back	https://images.fotmob.com/image_resources/playerimages/693160.png
+2591	Antoine Makoumbou	1998-07-18	187	CG	4	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/915238.png
+2592	Michel Ndary Adopo	2000-07-19	187	FR	4	1000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/936164.png
+2593	Gianluca Gaetano	2000-05-05	183	IT	26	6000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1012842.png
+2594	Mattia Felici	2001-04-17	179	IT	10	550000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1021302.png
+2595	Nadir Zortea	1999-06-19	175	IT	10	3000000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1080669.png
+2596	Matteo Prati	2003-12-28	185	IT	5	13000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1396089.png
+2597	Leonardo Pavoletti	1988-11-26	188	IT	129	850000	Striker	https://images.fotmob.com/image_resources/playerimages/231176.png
+2598	Florinel Coman	1998-04-10	182	RO	85	0	Left Winger	https://images.fotmob.com/image_resources/playerimages/770166.png
+2599	Roberto Piccoli	2001-01-27	187	IT	27	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/1017401.png
+2600	Zito Luvumbo	2002-03-09	171	AO	12	8000000	Striker	https://images.fotmob.com/image_resources/playerimages/1089744.png
+2601	Kingstone Mutandwa	2003-01-05	180	ZM	2	1300000	forward	https://images.fotmob.com/image_resources/playerimages/1498718.png
+2602	Richard Gabriel Marcone	1993-01-21	184	IT	0	0	keeper	https://images.fotmob.com/image_resources/playerimages/215724.png
+2603	Zion Suzuki	2002-08-21	189	JP	0	9300000	Keeper	https://images.fotmob.com/image_resources/playerimages/1053679.png
+2604	Edoardo Corvi	2001-03-23	183	IT	0	400000	Keeper	https://images.fotmob.com/image_resources/playerimages/1117310.png
+2605	Manuel Moretta	2006-01-15	175	IT	0	50000	keeper	https://images.fotmob.com/image_resources/playerimages/1680346.png
+2606	Yordan Osorio	1994-05-10	189	VE	10	1700000	Center Back	https://images.fotmob.com/image_resources/playerimages/617622.png
+2607	Emanuele Valeri	1998-12-07	180	IT	11	2700000	Left Back	https://images.fotmob.com/image_resources/playerimages/867789.png
+2608	Enrico Del Prato	1999-11-10	186	IT	12	5000000	Right Back	https://images.fotmob.com/image_resources/playerimages/935380.png
+2609	Alessandro Vogliacco	1998-09-14	188	IT	2	2500000	Center Back	https://images.fotmob.com/image_resources/playerimages/958401.png
+2610	Lautaro Valenti	1999-01-14	188	AR	5	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/968029.png
+2611	Botond Balogh	2002-06-06	189	HU	1	2300000	Center Back	https://images.fotmob.com/image_resources/playerimages/1117306.png
+2612	Antoine Hainaut	2002-02-18	176	FR	2	400000	Right Back	https://images.fotmob.com/image_resources/playerimages/1290968.png
+2613	Alessandro Circati	2003-10-10	190	AU	1	9500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1318686.png
+2614	Giovanni Leoni	2006-12-21	193	IT	2	4700000	Center Back	https://images.fotmob.com/image_resources/playerimages/1609209.png
+2615	Nicolas Trabucchi	2007-08-17	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1700516.png
+2616	Hernani	1994-03-27	188	BR	45	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/267374.png
+2617	Nahuel Estévez	1995-11-14	181	AR	17	3000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/815366.png
+2618	Adrián Bernabé	2001-05-26	170	ES	16	15000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/951714.png
+2619	Simon Sohm	2001-04-11	188	CH	10	3000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/975242.png
+2620	Mathias Fjørtoft Løvik	2003-12-06	183	NO	6	5500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1130733.png
+2621	Mandela Keita	2002-05-10	180	BE	1	12500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1239749.png
+2622	Anas Haj Mohamed	2005-03-26	174	TN	1	300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1529687.png
+2623	Elia Plicco	2007-02-01	175	IT	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1701756.png
+2624	Milan Djuric	1990-05-22	198	BA	107	1500000	Striker	https://images.fotmob.com/image_resources/playerimages/108381.png
+2625	Dennis Man	1998-08-26	182	RO	108	10000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/805767.png
+2626	Pontus Almqvist	1999-07-10	177	SE	23	3500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/822589.png
+2627	Valentin Mihaila	2000-02-02	180	RO	41	2500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/890266.png
+2628	Adrian Benedyczak	2000-11-24	190	PL	42	6500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/920861.png
+2629	Drissa Camara	2002-02-18	179	CI	7	1500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/967759.png
+2630	Gabriel Charpentier	1999-05-17	188	CG	27	1900000	Striker	https://images.fotmob.com/image_resources/playerimages/1059459.png
+2631	Jacob Ondrejka	2002-09-02	180	SE	36	7100000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1109476.png
+2632	Matteo Cancellieri	2002-02-12	180	IT	13	4800000	Left Winger	https://images.fotmob.com/image_resources/playerimages/1146500.png
+2633	Ange-Yoan Bonny	2003-10-25	188	FR	18	6500000	Striker	https://images.fotmob.com/image_resources/playerimages/1199383.png
+2634	Mateo Pellegrino	2001-10-22	190	AR	18	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/1224237.png
+2635	Mateusz Kowalski	2005-07-21	195	PL	2	350000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1367997.png
+2636	Wladimiro Falcone	1995-04-12	195	IT	0	6000000	Keeper	https://images.fotmob.com/image_resources/playerimages/362200.png
+2637	Christian Früchtl	2000-01-28	193	DE	0	1800000	Keeper	https://images.fotmob.com/image_resources/playerimages/820133.png
+2638	Jasper Samooja	2003-07-21	189	FI	0	100000	keeper	https://images.fotmob.com/image_resources/playerimages/1103947.png
+2639	Frédéric Guilbert	1994-12-24	178	FR	9	3800000	Right Back	https://images.fotmob.com/image_resources/playerimages/612747.png
+2640	Federico Baschirotto	1996-09-20	184	IT	14	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/799230.png
+2641	Marco Sala	1999-06-04	182	IT	3	1000000	Left Back	https://images.fotmob.com/image_resources/playerimages/860272.png
+2642	Antonino Gallo	2000-01-05	183	IT	1	4000000	Left Back	https://images.fotmob.com/image_resources/playerimages/879065.png
+2643	Kialonda Gaspar	1997-09-27	193	AO	4	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1206806.png
+2644	Danilo Veiga	2002-09-25	183	PT	1	900000	Right Back	https://images.fotmob.com/image_resources/playerimages/1306664.png
+2645	Gaby Jean	2000-02-19	191	FR	3	950000	Center Back	https://images.fotmob.com/image_resources/playerimages/1388474.png
+2646	Tiago Gabriel	2004-12-26	194	PT	3	400000	Center Back	https://images.fotmob.com/image_resources/playerimages/1574492.png
+2647	Lassana Coulibaly	1996-04-10	183	ML	10	3500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/664587.png
+2648	Ylber Ramadani	1996-04-12	185	AL	11	4500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/762028.png
+2649	Thorir Helgason	2000-09-28	187	IS	11	1400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/939593.png
+2650	Filip Marchwinski	2002-01-10	187	PL	36	5000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1003329.png
+2651	Hamza Rafia	1999-04-02	180	TN	16	2000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1093766.png
+2652	Balthazar Pierret	2000-05-15	186	FR	10	1300000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1125446.png
+2653	Joan Gonzalez	2002-02-01	190	ES	2	3500000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1289600.png
+2654	Mohamed Kaba	2001-10-27	185	FR	0	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/1299869.png
+2655	Medon Berisha	2003-10-21	186	AL	2	1500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1395728.png
+2656	Nicola Sansone	1991-09-10	175	IT	69	1500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/195199.png
+2657	Ante Rebic	1993-09-21	185	HR	88	2000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/265725.png
+2658	Jesper Karlsson	1998-07-25	171	SE	90	10000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/737061.png
+2659	Tete Morente	1996-12-04	184	ES	28	3000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/801213.png
+2660	Nikola Krstovic	2000-04-05	185	ME	114	5500000	Striker	https://images.fotmob.com/image_resources/playerimages/833638.png
+2661	Lameck Banda	2001-01-29	169	ZM	20	6500000	Left Winger	https://images.fotmob.com/image_resources/playerimages/896377.png
+2662	Konan N'Dri	2000-10-27	174	CI	14	1400000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1027594.png
+2663	Santiago Pierotti	2001-04-03	175	AR	14	2000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1039403.png
+2664	Rares Burnete	2004-01-31	185	RO	2	2050000	forward	https://images.fotmob.com/image_resources/playerimages/1286272.png
+2665	Ed McJannett	2004-01-25	183	GB-ENG	0	180000	forward	https://images.fotmob.com/image_resources/playerimages/1287251.png
+2666	Joel Voelkerling Persson	2003-01-15	194	SE	2	500000	Striker	https://images.fotmob.com/image_resources/playerimages/1320864.png
+2667	Jeppe Corfitzen	2004-12-29	181	DK	0	500000	forward	https://images.fotmob.com/image_resources/playerimages/1381582.png
+2668	Dario Daka	2004-01-24	173	AL	1	0	forward	https://images.fotmob.com/image_resources/playerimages/1668343.png
+2669	Marco Silvestri	1991-03-02	191	IT	0	500000	Keeper	https://images.fotmob.com/image_resources/playerimages/165952.png
+2670	Federico Brancolini	2001-07-14	194	IT	0	230000	Keeper	https://images.fotmob.com/image_resources/playerimages/936020.png
+2671	Devis Vásquez	1998-05-12	193	CO	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/1186685.png
+2672	Jacopo Seghetti	2005-02-17	180	IT	0	130000	Keeper	https://images.fotmob.com/image_resources/playerimages/1414496.png
+2673	Mattia De Sciglio	1992-10-20	183	IT	4	1000000	Center Back	https://images.fotmob.com/image_resources/playerimages/288613.png
+2674	Emmanuel Quartsin Gyasi	1994-01-11	180	GH	45	2500000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/526450.png
+2675	Tyronne Ebuehi	1995-12-16	187	NG	4	2500000	Right Back	https://images.fotmob.com/image_resources/playerimages/561844.png
+2676	Junior Sambia	1996-09-07	181	FR	14	3000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/581137.png
+2677	Giuseppe Pezzella	1997-11-29	185	IT	1	2700000	Left Wing-Back	https://images.fotmob.com/image_resources/playerimages/670928.png
+2678	Ardian Ismajli	1996-09-30	185	AL	6	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/750880.png
+2679	Mattia Viti	2002-01-24	190	IT	2	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1116749.png
+2680	Saba Sazonov	2002-02-01	194	GE	7	2800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1179368.png
+2681	Saba Goglichidze	2004-06-25	193	GE	0	8000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1507697.png
+2682	Luca Marianucci	2004-07-23	183	IT	0	850000	Center Back	https://images.fotmob.com/image_resources/playerimages/1529148.png
+2683	Liam Henderson	1996-04-25	173	GB-SCT	28	1800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/469939.png
+2684	Nicolas Haas	1996-01-23	178	CH	11	800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/570830.png
+2685	Alberto Grassi	1995-03-07	180	IT	8	2200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/575364.png
+2686	Viktor Kovalenko	1996-02-14	182	UA	51	1200000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/593213.png
+2687	Youssef Maleh	1998-08-22	177	MA	12	5000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/789243.png
+2688	Szymon Zurkowski	1997-09-25	185	PL	24	2400000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/846948.png
+2689	Liberato Cacace	2000-09-27	184	NZ	9	2300000	Left Back	https://images.fotmob.com/image_resources/playerimages/919671.png
+2690	Tino Anjorin	2001-11-23	186	GB-ENG	8	750000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/983199.png
+2691	Sebastiano Esposito	2002-07-02	186	IT	44	5300000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1030212.png
+2692	Jacopo Fazzini	2003-03-16	178	IT	3	6500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1329487.png
+2693	Ismael Konate	2006-03-29	175	IT	0	15000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1679963.png
+2694	Jacopo Bacci	2005-06-19	175	IT	0	200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1697238.png
+2695	Noah El Biache	2005-02-13	175	BE	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1697967.png
+2696	Christian Kouamé	1997-12-06	185	CI	52	7500000	Striker	https://images.fotmob.com/image_resources/playerimages/776940.png
+2697	Pietro Pellegri	2001-03-17	188	IT	18	3000000	Striker	https://images.fotmob.com/image_resources/playerimages/817844.png
+2698	Ola Solbakken	1998-09-07	186	NO	28	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/917779.png
+2699	Lorenzo Colombo	2002-03-08	183	IT	32	6300000	Striker	https://images.fotmob.com/image_resources/playerimages/1050163.png
+2700	Matteo Grandi	1992-10-12	176	IT	0	200000	Keeper	https://images.fotmob.com/image_resources/playerimages/415091.png
+2701	Jesse Joronen	1993-03-21	197	FI	1	1300000	Keeper	https://images.fotmob.com/image_resources/playerimages/436563.png
+2702	Ionut Andrei Radu	1997-05-28	186	RO	0	3400000	Keeper	https://images.fotmob.com/image_resources/playerimages/681213.png
+2703	Filippo Neri	2002-12-04	188	IT	0	255000	Keeper	https://images.fotmob.com/image_resources/playerimages/1025385.png
+2704	Filip Stankovic	2002-02-25	181	RS	0	3000000	Keeper	https://images.fotmob.com/image_resources/playerimages/1130600.png
+2705	Ridgeciano Haps	1993-06-12	175	SR	17	1100000	Left Back	https://images.fotmob.com/image_resources/playerimages/414232.png
+2706	Marin Sverko	1998-02-04	187	HR	4	800000	Center Back	https://images.fotmob.com/image_resources/playerimages/782703.png
+2707	Jay Idzes	2000-06-02	190	ID	9	5500000	Center Back	https://images.fotmob.com/image_resources/playerimages/937412.png
+2708	Michael Svoboda	1998-10-15	195	AT	10	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/951921.png
+2709	Fali Candé	1998-01-24	184	GW	4	1600000	Center Back	https://images.fotmob.com/image_resources/playerimages/1041522.png
+2710	Joel Schingtienne	2002-08-14	188	BE	2	2100000	Center Back	https://images.fotmob.com/image_resources/playerimages/1352744.png
+2711	Alessandro Marcandalli	2002-02-25	190	IT	2	2000000	Center Back	https://images.fotmob.com/image_resources/playerimages/1436436.png
+2712	Zaccaria Rioda	2006-01-01	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1677234.png
+2713	Alfred Duncan	1993-03-10	178	GH	17	4500000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/317156.png
+2714	Domen Crnigoj	1995-11-18	185	SI	26	1200000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/340790.png
+2715	Francesco Zampano	1993-09-30	177	IT	10	850000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/414924.png
+2716	Hans Nicolussi Caviglia	2000-06-18	181	IT	11	3500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/845994.png
+2717	Alessio Zerbin	1999-03-03	182	IT	21	4200000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/850295.png
+2718	Kike Pérez	1997-02-14	184	ES	19	2500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/888167.png
+2719	Gianluca Busio	2002-05-28	170	US	34	6500000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/924431.png
+2720	Mikael Egill Ellertsson	2002-03-11	182	IS	11	2500000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/942193.png
+2721	Bjarki Steinn Bjarkason	2000-05-11	180	IS	13	900000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/942203.png
+2722	Jack De Vries	2002-03-28	178	US	4	150000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1078085.png
+2723	Gaetano Oristanio	2002-09-28	174	IT	14	4100000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1110045.png
+2724	Cheick Conde	2000-07-26	185	GN	2	2920000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1132551.png
+2725	Franco Carboni	2003-04-04	190	AR	1	950000	Left Midfielder	https://images.fotmob.com/image_resources/playerimages/1199360.png
+2726	Issa Doumbia	2003-10-16	185	IT	4	0	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1339345.png
+2727	Richie Sagrado	2004-01-30	182	BE	2	1800000	Right Midfielder	https://images.fotmob.com/image_resources/playerimages/1388039.png
+2728	Saad El Haddad	2005-07-24	175	MA	0	0	midfielder	https://images.fotmob.com/image_resources/playerimages/1674890.png
+2729	Christian Gytkjær	1990-05-06	176	DK	201	850000	Striker	https://images.fotmob.com/image_resources/playerimages/121086.png
+2730	Mirko Maric	1995-05-16	188	HR	118	700000	Striker	https://images.fotmob.com/image_resources/playerimages/447680.png
+2731	John Yeboah	2000-06-23	170	EC	33	2500000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/845368.png
+2732	Daniel Fila	2002-08-21	190	CZ	35	1230000	Striker	https://images.fotmob.com/image_resources/playerimages/1203212.png
+2733	Babacar Diop	2003-09-21	188	SN	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1526764.png
+2734	Marco Ladisa	2006-07-07	175	IT	0	0	forward	https://images.fotmob.com/image_resources/playerimages/1741048.png
+2735	Stefano Turati	2001-09-05	186	IT	0	7000000	Keeper	https://images.fotmob.com/image_resources/playerimages/869054.png
+2736	Semuel Pizzignacco	2001-09-01	188	IT	0	350000	Keeper	https://images.fotmob.com/image_resources/playerimages/917464.png
+2737	Andrea Mazza	2004-03-19	190	IT	0	90000	keeper	https://images.fotmob.com/image_resources/playerimages/1239547.png
+2738	Danilo D'Ambrosio	1988-09-09	180	IT	32	1300000	Center Back	https://images.fotmob.com/image_resources/playerimages/130155.png
+2739	Luca Caldirola	1991-02-01	189	IT	13	1500000	Center Back	https://images.fotmob.com/image_resources/playerimages/154245.png
+2740	Armando Izzo	1992-03-02	183	IT	16	3000000	Center Back	https://images.fotmob.com/image_resources/playerimages/301023.png
+2741	Pedro Pereira	1998-01-22	182	PT	3	2000000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/660010.png
+2742	Arvid Brorsson	1999-05-08	188	SE	6	550000	Center Back	https://images.fotmob.com/image_resources/playerimages/805743.png
+2743	Andrea Carboni	2001-02-04	185	IT	4	4500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1123969.png
+2744	Tomas Palacios	2003-04-28	195	AR	0	6500000	Center Back	https://images.fotmob.com/image_resources/playerimages/1344726.png
+2745	Stefan Lekovic	2004-01-09	192	RS	8	1800000	Center Back	https://images.fotmob.com/image_resources/playerimages/1376137.png
+2746	Niccolo Postiglione	2005-04-16	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1681817.png
+2747	Endris Scaramelli	2006-09-19	175	IT	0	0	defender	https://images.fotmob.com/image_resources/playerimages/1681818.png
+2748	Kevin Martins	2005-01-31	175	IT	0	35000	Right Wing-Back	https://images.fotmob.com/image_resources/playerimages/1682864.png
+2749	Gianluca Caprari	1993-07-30	176	IT	77	5000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/252650.png
+2750	Jean-Daniel Akpa-Akpro	1992-10-11	180	CI	11	1400000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/279879.png
+2751	Stefano Sensi	1995-08-05	168	IT	30	3000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/470479.png
+2752	Patrick Ciurria	1995-02-09	178	IT	39	5000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/480021.png
+2753	Roberto Gagliardini	1994-04-07	188	IT	20	4000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/485634.png
+2754	Giorgos Kyriakopoulos	1996-02-05	178	GR	11	0	Left Back	https://images.fotmob.com/image_resources/playerimages/518633.png
+2755	Matteo Pessina	1997-04-21	183	IT	47	18000000	Defensive Midfielder	https://images.fotmob.com/image_resources/playerimages/566654.png
+2756	Gaetano Castrovilli	1997-02-17	180	IT	20	5000000	Left Winger	https://images.fotmob.com/image_resources/playerimages/574847.png
+2757	Samuele Birindelli	1999-08-19	175	IT	9	3000000	Right Back	https://images.fotmob.com/image_resources/playerimages/799497.png
+2758	Kacper Urbanski	2004-09-07	178	PL	3	8000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1121295.png
+2759	Alessandro Bianco	2002-10-01	173	IT	4	2000000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1228840.png
+2760	Samuel Vignato	2004-02-24	172	IT	7	4000000	Attacking Midfielder	https://images.fotmob.com/image_resources/playerimages/1251988.png
+2761	Kevin Zeroli	2005-01-11	187	IT	4	3800000	Central Midfielder	https://images.fotmob.com/image_resources/playerimages/1446625.png
+2762	Andrea Petagna	1995-06-30	185	IT	66	4000000	Striker	https://images.fotmob.com/image_resources/playerimages/413160.png
+2763	Keita Baldé	1995-03-08	181	SN	73	1300000	Striker	https://images.fotmob.com/image_resources/playerimages/488958.png
+2764	Silvère Ganvoula	1996-06-29	183	CG	63	2300000	Striker	https://images.fotmob.com/image_resources/playerimages/600513.png
+2765	Dany Mota	1998-05-02	180	PT	63	6000000	Striker	https://images.fotmob.com/image_resources/playerimages/737339.png
+2766	Omari Forson	2004-07-20	179	GB-ENG	3	1500000	Right Winger	https://images.fotmob.com/image_resources/playerimages/1190023.png
+708	Antony	2000-02-24	174	BR	52	22000000	Right Winger	https://images.fotmob.com/image_resources/playerimages/967622.png
 \.
 
 
