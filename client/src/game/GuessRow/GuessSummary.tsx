@@ -1,8 +1,9 @@
 import { useMemo } from "react";
 import { Player } from "../../models";
-import GuessSummaryBox from "./GuessSummaryBox";
+import GuessSummaryBox, { ArrowDirection } from "./GuessSummaryBox";
 import {
   getAgeFromBirthDate,
+  getArrowDirectionFromAge,
   getGuessedResult,
   getLeaguesFromPlayer,
   getPositionAbbreviation,
@@ -18,13 +19,20 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
     return getGuessedResult(guessedPlayer, correctPlayer);
   }, [guessedPlayer, correctPlayer]);
 
-  const birthdate = useMemo(() => {
+  const age = useMemo(() => {
     return getAgeFromBirthDate(guessedPlayer.birthDate);
   }, [guessedPlayer]);
 
   const leagues = useMemo(() => {
     return getLeaguesFromPlayer(guessedPlayer);
   }, [guessedPlayer]);
+
+  const arrowDirection = useMemo(() => {
+    return getArrowDirectionFromAge(
+      age,
+      getAgeFromBirthDate(correctPlayer.birthDate)
+    );
+  }, [age, correctPlayer]);
 
   return (
     <div className="flex flex-row items-center w-full h-full justify-between mb-4 py-2 border-2 rounded-lg border-white bg-background">
@@ -39,8 +47,12 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
         </h2>
       </div>
       <div className="flex flex-row items-center sm:w-[85%] lg:w-[75%] h-full">
-        <GuessSummaryBox title="Age" type={guessResult.age}>
-          <h1>{birthdate}</h1>
+        <GuessSummaryBox
+          title="Age"
+          type={guessResult.age}
+          arrowDirection={arrowDirection}
+        >
+          <h1>{age}</h1>
         </GuessSummaryBox>
         <GuessSummaryBox title="Nationality" type={guessResult.nationality}>
           <h2>{guessedPlayer.nationality}</h2>

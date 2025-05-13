@@ -1,5 +1,6 @@
 import { League, Player } from "../models";
 import { GuessSummaryBoxType } from "./GuessRow/GuessSummaryBox";
+import { ArrowDirection } from "./GuessRow/GuessSummaryBox";
 
 export const getGuessedResult = (
   guessedPlayer: Player,
@@ -7,10 +8,9 @@ export const getGuessedResult = (
 ): {
   [key: string]: GuessSummaryBoxType;
 } => {
-  const ageType = getSummaryBoxTypeFromInt(
-    getAgeFromBirthDate(guessedPlayer.birthDate),
-    getAgeFromBirthDate(correctPlayer.birthDate)
-  );
+  const guessedPlayerAge = getAgeFromBirthDate(guessedPlayer.birthDate);
+  const correctPlayerAge = getAgeFromBirthDate(correctPlayer.birthDate);
+  const ageType = getSummaryBoxTypeFromInt(guessedPlayerAge, correctPlayerAge);
   const nationalityType = getSummaryBoxTypeFromString(
     guessedPlayer.nationality,
     correctPlayer.nationality
@@ -43,6 +43,7 @@ export const getGuessedResult = (
     getTrophyIdsFromPlayer(guessedPlayer),
     getTrophyIdsFromPlayer(correctPlayer)
   );
+
   return {
     age: ageType,
     nationality: nationalityType,
@@ -135,4 +136,16 @@ export const getLeaguesFromPlayer = (player: Player): League[] => {
     }
   });
   return leagues;
+};
+
+export const getArrowDirectionFromAge = (
+  guessedPlayerAge: number,
+  correctPlayerAge: number
+): ArrowDirection => {
+  if (guessedPlayerAge < correctPlayerAge) {
+    return ArrowDirection.UP;
+  } else if (guessedPlayerAge > correctPlayerAge) {
+    return ArrowDirection.DOWN;
+  }
+  return ArrowDirection.NONE;
 };
