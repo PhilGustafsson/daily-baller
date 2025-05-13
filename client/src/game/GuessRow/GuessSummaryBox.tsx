@@ -44,12 +44,12 @@ const GuessSummaryBox = ({
   const arrowStyling = useMemo(() => {
     switch (arrowDirection) {
       case ArrowDirection.UP:
-        return "mb-2 opacity-50";
+        return "mb-2";
       case ArrowDirection.DOWN:
-        return "mt-2  opacity-50 rotate-180";
+        return "mt-2 rotate-180";
       case ArrowDirection.NONE:
       default:
-        return "opacity-0";
+        return "hidden";
     }
   }, [arrowDirection]);
 
@@ -65,7 +65,7 @@ const GuessSummaryBox = ({
         <img
           src={arrow}
           alt="Arrow Up"
-          className={`absolute w-20 h-20 ${arrowStyling}`}
+          className={`absolute w-20 h-20 ${arrowStyling} opacity-50`}
         />
         <div className="z-0 text-xl text-shadow-xs text-shadow-black">
           {props.children}

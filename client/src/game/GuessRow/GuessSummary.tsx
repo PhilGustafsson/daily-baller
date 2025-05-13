@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import { Player } from "../../models";
-import GuessSummaryBox, { ArrowDirection } from "./GuessSummaryBox";
+import GuessSummaryBox from "./GuessSummaryBox";
 import {
   getAgeFromBirthDate,
   getArrowDirectionFromAge,
@@ -34,9 +34,12 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
     );
   }, [age, correctPlayer]);
 
+  const flagURL =
+    "https://flagcdn.com/" + guessedPlayer.nationality.toLowerCase() + ".svg";
+
   return (
     <div className="flex flex-row items-center w-full h-full justify-between mb-4 py-2 border-2 rounded-lg border-white bg-background">
-      <div className="flex flex-col items-center sm:w-[15%] lg:w-[25%]">
+      <div className="flex flex-col items-center sm:w-[15%] lg:w-[25%] tex">
         <img
           src={guessedPlayer.imageUrl}
           alt={guessedPlayer.name}
@@ -55,7 +58,12 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
           <h1>{age}</h1>
         </GuessSummaryBox>
         <GuessSummaryBox title="Nationality" type={guessResult.nationality}>
-          <h2>{guessedPlayer.nationality}</h2>
+          <img
+            src={flagURL}
+            alt={guessedPlayer.nationality}
+            className="w-12 rounded-sm shadow-xs shadow-black"
+            title={guessedPlayer.nationality}
+          />
         </GuessSummaryBox>
         <GuessSummaryBox title="Clubs" type={guessResult.clubs}>
           <div className="flex flex-row items-center justify-center flex-wrap">
