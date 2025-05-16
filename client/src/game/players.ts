@@ -77,7 +77,6 @@ const getSummaryBoxTypeFromArray = (
 ): GuessSummaryBoxType => {
   const aSet = new Set(a.map((item) => item));
   const bSet = new Set(b.map((item) => item));
-  console.log(aSet, bSet);
   if (aSet.size === bSet.size && [...aSet].every((id) => bSet.has(id))) {
     return GuessSummaryBoxType.CORRECT;
   }

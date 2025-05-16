@@ -5,12 +5,15 @@ import { useQuery } from "@tanstack/react-query";
 import GuessSummary from "./GuessRow/GuessSummary";
 import { AutoComplete } from "@/components/ui/autocomplete";
 import GuessTracker from "./GuessTracker";
+import { Toaster } from "@/components/ui/sonner";
+import { toast } from "sonner";
 
 interface GameSessionProps {
   correctPlayer: Player;
 }
 
 const GameSession = ({ correctPlayer }: GameSessionProps) => {
+  const maxGuesses = 10;
   const [search, setSearch] = useState("");
   const [selectedPlayerId, setSelectedPlayerId] = useState<string>("");
   const [guessedPlayers, setGuessedPlayers] = useState<Player[]>([]);
@@ -34,15 +37,11 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
   }, [guessedPlayers, correctPlayer]);
 
   useEffect(() => {
-    if (hasWon) {
-      //TODO: add toaster
-      return;
-    }
     if (selectedPlayer) {
       setGuessedPlayers((prev) => [selectedPlayer, ...prev]);
+      setSelectedPlayerId("");
+      setSearch("");
     }
-    setSearch("");
-    setSelectedPlayerId("");
   }, [selectedPlayer]);
 
   return (
@@ -51,6 +50,14 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
         <AutoComplete
           selectedValue={selectedPlayerId}
           onSelectedValueChange={(id) => {
+            if (hasWon) {
+              toast.success("You already guessed the player!");
+              return;
+            }
+            if (guessedPlayers.length >= maxGuesses) {
+              toast.error("You have already used all your guesses!");
+              return;
+            }
             setSelectedPlayerId(id);
           }}
           searchValue={search}
@@ -69,7 +76,7 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
       <div className="mb-2">
         <GuessTracker
           guessCount={guessedPlayers.length}
-          maxGuesses={10}
+          maxGuesses={maxGuesses}
           hasWon={hasWon}
         />
       </div>
@@ -83,6 +90,7 @@ const GameSession = ({ correctPlayer }: GameSessionProps) => {
             />
           ))}
       </div>
+      <Toaster />
     </div>
   );
 };

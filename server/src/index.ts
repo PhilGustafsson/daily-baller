@@ -45,9 +45,6 @@ app.get("/daily_player/:date", async (req, res) => {
 
 app.get("/player/:id", async (req, res) => {
   const { id } = req.params;
-  // TODO: use date and select from DailyPlayer table
-  console.log("Fetching Guess for:", id);
-
   const player = await db.query.playersTable.findFirst({
     where: (player, { eq }) => eq(player.id, Number(id)),
     with: {
@@ -78,7 +75,6 @@ app.get("/search/:keyword", async (req, res) => {
       imageUrl: true,
     },
   });
-  console.log(players);
   res.json(players);
 });
 
