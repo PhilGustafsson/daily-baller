@@ -8,6 +8,7 @@ import {
   getLeaguesFromPlayer,
   getPositionAbbreviation,
 } from "../players";
+import PlayerAvatar from "@/components/PlayerAvatar";
 
 interface GuessSummaryProps {
   correctPlayer: Player;
@@ -39,16 +40,10 @@ const GuessSummary = ({ correctPlayer, guessedPlayer }: GuessSummaryProps) => {
 
   return (
     <div className="flex flex-row items-center w-full h-full justify-between mb-4 py-2 border-2 rounded-lg border-white bg-background">
-      <div className="flex flex-col items-center sm:w-[15%] lg:w-[25%] tex">
-        <img
-          src={guessedPlayer.imageUrl}
-          alt={guessedPlayer.name}
-          className="h-16 w-16 lg:w-24 lg:h-24 rounded-full"
-        />
-        <h2 className="sm:text-xs lg:text-lg text-white font-bold text-center">
-          {guessedPlayer.name}
-        </h2>
+      <div className="sm:w-[15%] lg:w-[25%]">
+        <PlayerAvatar player={guessedPlayer} />
       </div>
+
       <div className="flex flex-row items-center sm:w-[85%] lg:w-[75%] h-full">
         <GuessSummaryBox
           title="Age"

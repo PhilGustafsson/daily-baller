@@ -16,7 +16,7 @@ const DailyGameLayout = () => {
   };
 
   const renderContent = () => {
-    return <GameSession correctPlayer={data!} />;
+    return <GameSession correctPlayer={data!} date={date} />;
   };
 
   return <>{isLoading ? renderLoading() : renderContent()}</>;
