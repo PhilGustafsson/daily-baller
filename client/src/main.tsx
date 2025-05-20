@@ -5,6 +5,7 @@ import "./app.css";
 import App from "./App.tsx";
 import DailyGameLayout from "./layout/DailyGameLayout.tsx";
 import HomeLayout from "./layout/HomeLayout.tsx";
+import { Auth0Provider } from "@auth0/auth0-react";
 
 const router = createBrowserRouter([
   {
@@ -25,6 +26,14 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <RouterProvider router={router} />
+    <Auth0Provider
+      domain="dev-daily-baller.eu.auth0.com"
+      clientId="KSoEFfri7QhPlRnVb4VyYKtzwuLwEItD"
+      authorizationParams={{
+        redirect_uri: window.location.origin,
+      }}
+    >
+      <RouterProvider router={router} />
+    </Auth0Provider>
   </StrictMode>
 );
