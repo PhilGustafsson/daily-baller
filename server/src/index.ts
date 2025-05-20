@@ -3,11 +3,18 @@ import "dotenv/config";
 import { drizzle } from "drizzle-orm/node-postgres";
 import * as schema from "./db/schema";
 import { eq, ilike } from "drizzle-orm";
+import { auth } from "express-oauth2-jwt-bearer";
 
 var cors = require("cors");
 
 const db = drizzle(process.env.DATABASE_URL!, { schema });
 const app = express();
+
+const jwtCheck = auth({
+  audience: "https://daily-baller.example.com",
+  issuerBaseURL: "https://dev-daily-baller.eu.auth0.com/",
+  tokenSigningAlg: "RS256",
+});
 
 app.use(express.json());
 app.use(cors());
