@@ -17,7 +17,7 @@ const router = createBrowserRouter([
         element: <HomeLayout />,
       },
       {
-        path: "/daily",
+        path: "/daily/:date",
         element: <DailyGameLayout />,
       },
     ],
@@ -30,6 +30,7 @@ createRoot(document.getElementById("root")!).render(
       domain="dev-daily-baller.eu.auth0.com"
       clientId="KSoEFfri7QhPlRnVb4VyYKtzwuLwEItD"
       authorizationParams={{
+        audience: "https://daily-baller.example.com",
         redirect_uri: window.location.origin,
       }}
     >

@@ -1,10 +1,10 @@
 import GameSession from "@/game/GameSession";
 import { useQuery } from "@tanstack/react-query";
 import { fetchDailyPlayer } from "../fetch";
+import { useParams } from "react-router";
 
 const DailyGameLayout = () => {
-  const today = new Date();
-  const date = today.toISOString().split("T")[0]; // Format: YYYY-MM-DD
+  const { date } = useParams() as { date: string };
 
   const { isLoading, data } = useQuery({
     queryKey: ["daily_player", date],

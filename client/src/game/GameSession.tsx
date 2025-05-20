@@ -36,6 +36,13 @@ const GameSession = ({ correctPlayer, date }: GameSessionProps) => {
     }
   );
 
+  useEffect(() => {
+    const storedGuessedPlayers = localStorage.getItem(`guessedPlayers_${date}`);
+    if (storedGuessedPlayers) {
+      setGuessedPlayers(JSON.parse(storedGuessedPlayers));
+    }
+  }, [date]);
+
   const hasWon = useMemo(() => {
     if (guessedPlayers.length === 0) return false;
     return guessedPlayers[0].id === correctPlayer.id;
@@ -44,6 +51,11 @@ const GameSession = ({ correctPlayer, date }: GameSessionProps) => {
   useEffect(() => {
     if (selectedPlayer) {
       setGuessedPlayers((prev) => [selectedPlayer, ...prev]);
+      localStorage.setItem(
+        `guessedPlayers_${date}`,
+        JSON.stringify([selectedPlayer, ...guessedPlayers])
+      );
+
       setSelectedPlayerId("");
       setSearch("");
     }
