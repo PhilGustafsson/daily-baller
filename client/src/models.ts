@@ -38,3 +38,12 @@ export type Player = {
   imageUrl: string;
   totalGoals: number;
 };
+
+export type Guess = {
+  id: number;
+  guessOrder: number;
+  userId: string;
+  playerId: number;
+  dailyPlayerId: number;
+  createdAt: string;
+};

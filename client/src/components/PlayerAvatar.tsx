@@ -1,5 +1,4 @@
 import { Player } from "@/models";
-import { get } from "http";
 import { useMemo } from "react";
 
 interface PlayerAvatarProps {
