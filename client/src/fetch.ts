@@ -1,4 +1,4 @@
-import { Player } from "./models";
+import { Guess, Player } from "./models";
 
 const API_URL = import.meta.env.VITE_API_URL;
 
@@ -20,4 +20,49 @@ export async function fetchPlayersByName(
   }
   const response = await fetch(`${API_URL}/search/${playerName}`);
   return response.json();
+}
+
+export interface PutGuessBody {
+  playerId: number;
+  guessOrder: number;
+}
+
+export async function putGuess(
+  body: PutGuessBody,
+  date: string,
+  tokenGetter: () => Promise<string>
+): Promise<void> {
+  const token = await tokenGetter();
+  await fetch(`${API_URL}/guess/${date}`, {
+    method: "PUT",
+    body: JSON.stringify(body),
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${token}`,
+    },
+  });
+}
+
+export async function fetchGuesses(
+  date: string,
+  tokenGetter: () => Promise<string>
+): Promise<Guess[]> {
+  const token = await tokenGetter();
+  const response = await fetch(`${API_URL}/guesses/${date}`, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  });
+  return response.json();
+}
+
+export async function fetchPlayersFromGuesses(
+  guesses: Guess[]
+): Promise<Player[]> {
+  guesses.sort((a, b) => b.guessOrder - a.guessOrder);
+  const playerIds = guesses.map((guess) => guess.playerId);
+  const players = await Promise.all(
+    playerIds.map((playerId) => fetchPlayerById(playerId))
+  );
+  return players;
 }

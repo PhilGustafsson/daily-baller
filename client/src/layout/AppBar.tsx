@@ -6,8 +6,6 @@ import { Link } from "react-router";
 const AppBar = () => {
   const { user, isAuthenticated } = useAuth0();
 
-  console.log(user?.sub);
-
   return (
     <div className="bg-primary w-[100%] h-14">
       <div className="flex items-center justify-between px-4 h-full">

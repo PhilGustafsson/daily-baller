@@ -1,110 +1,86 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Player } from "../models";
-import { fetchPlayerById, fetchPlayersByName } from "../fetch";
-import { useQuery } from "@tanstack/react-query";
+import { putGuess, PutGuessBody } from "../fetch";
+import { useMutation } from "@tanstack/react-query";
 import GuessSummary from "./GuessRow/GuessSummary";
-import { AutoComplete } from "@/components/ui/autocomplete";
 import GuessTracker from "./GuessTracker";
 import { Toaster } from "@/components/ui/sonner";
-import { toast } from "sonner";
 import GameSummaryModal from "./GameSummaryModal";
-import Confetti from "react-confetti";
+
+import { useAuth0 } from "@auth0/auth0-react";
+import PlayerSelector from "./PlayerSelector";
 
 interface GameSessionProps {
   correctPlayer: Player;
   date: string;
+  previousGuessedPlayers: Player[];
 }
 
-const GameSession = ({ correctPlayer, date }: GameSessionProps) => {
+const GameSession = ({
+  correctPlayer,
+  date,
+  previousGuessedPlayers,
+}: GameSessionProps) => {
+  const { isAuthenticated, getAccessTokenSilently } = useAuth0();
   const maxGuesses = 10;
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [isConfettiActive, setIsConfettiActive] = useState(false);
-  const [search, setSearch] = useState("");
-  const [selectedPlayerId, setSelectedPlayerId] = useState<string>("");
   const [guessedPlayers, setGuessedPlayers] = useState<Player[]>([]);
-  const { data: searchedPlayers, isLoading: isLoadingSearchedPlayers } =
-    useQuery({
-      queryKey: ["playersByName", search],
-      queryFn: () => fetchPlayersByName(search),
-    });
+  const [hasWon, setHasWon] = useState(false);
 
-  const { data: selectedPlayer, isLoading: isLoadingSelectedPlayer } = useQuery(
-    {
-      queryKey: ["guessedPlayer", selectedPlayerId],
-      queryFn: () => fetchPlayerById(Number(selectedPlayerId)),
-      enabled: !!selectedPlayerId,
-    }
-  );
-
-  useEffect(() => {
-    const storedGuessedPlayers = localStorage.getItem(`guessedPlayers_${date}`);
-    if (storedGuessedPlayers) {
-      setGuessedPlayers(JSON.parse(storedGuessedPlayers));
-    }
-  }, [date]);
-
-  const hasWon = useMemo(() => {
-    if (guessedPlayers.length === 0) return false;
-    return guessedPlayers[0].id === correctPlayer.id;
-  }, [guessedPlayers, correctPlayer]);
-
-  useEffect(() => {
-    if (selectedPlayer) {
-      setGuessedPlayers((prev) => [selectedPlayer, ...prev]);
-      localStorage.setItem(
-        `guessedPlayers_${date}`,
-        JSON.stringify([selectedPlayer, ...guessedPlayers])
-      );
-
-      setSelectedPlayerId("");
-      setSearch("");
-    }
-  }, [selectedPlayer]);
-
-  useEffect(() => {
-    if (hasWon || guessedPlayers.length >= maxGuesses) {
-      setIsModalOpen(true);
-      if (hasWon) {
-        setIsConfettiActive(true);
-      }
-    }
-  }, [hasWon, guessedPlayers]);
-
-  const handlePlayerSelect = useCallback(
-    (id: string) => {
-      if (id === "") {
-        return;
-      }
-      if (hasWon) {
-        toast.success("You already guessed the correct player!");
-        return;
-      }
-      if (guessedPlayers.length >= maxGuesses) {
-        toast.error("You have already used all your guesses!");
-        return;
-      }
-      setSelectedPlayerId(id);
+  const postGuessMutation = useMutation({
+    mutationFn: (body: PutGuessBody) => {
+      return putGuess(body, date, getAccessTokenSilently);
     },
-    [hasWon, guessedPlayers.length, maxGuesses]
+  });
+
+  const isGameOver = useMemo(() => {
+    return hasWon || guessedPlayers.length >= maxGuesses;
+  }, [guessedPlayers, hasWon]);
+
+  useEffect(() => {
+    setGuessedPlayers(previousGuessedPlayers);
+  }, [previousGuessedPlayers]);
+
+  useEffect(() => {
+    if (isGameOver) {
+      setIsModalOpen(true);
+    }
+  }, [isGameOver]);
+
+  useEffect(() => {
+    let newGuessedPlayer = guessedPlayers[0];
+    if (!newGuessedPlayer) return;
+
+    if (newGuessedPlayer.id === correctPlayer.id) {
+      setHasWon(true);
+    }
+  }, [guessedPlayers]);
+
+  const handleSaveGuess = useCallback(
+    async (guessedPlayer: Player) => {
+      if (isAuthenticated) {
+        const body: PutGuessBody = {
+          playerId: guessedPlayer.id,
+          guessOrder: guessedPlayers.length,
+        };
+        postGuessMutation.mutate(body);
+      } else {
+        localStorage.setItem(
+          `guessedPlayers_${date}`,
+          JSON.stringify([guessedPlayer, ...guessedPlayers])
+        );
+      }
+    },
+    [guessedPlayers, date, isAuthenticated]
   );
 
   return (
     <div className="flex flex-col items-center w-full">
       <div className="flex mb-4 w-1/2 justify-center">
-        <AutoComplete
-          selectedValue={selectedPlayerId}
-          onSelectedValueChange={handlePlayerSelect}
-          searchValue={search}
-          onSearchValueChange={setSearch}
-          items={
-            searchedPlayers?.map((player) => ({
-              value: player.id.toString(),
-              label: player.name,
-            })) ?? []
-          }
-          isLoading={isLoadingSearchedPlayers}
-          emptyMessage="No players found."
-          placeholder="Search Player"
+        <PlayerSelector
+          setGuessedPlayers={setGuessedPlayers}
+          disabled={isGameOver}
+          onSelectPlayer={handleSaveGuess}
         />
       </div>
       <div className="mb-2">
@@ -132,16 +108,6 @@ const GameSession = ({ correctPlayer, date }: GameSessionProps) => {
         correctPlayer={correctPlayer}
         guessCount={guessedPlayers.length}
         maxGuesses={maxGuesses}
-      />
-      <Confetti
-        run={isConfettiActive}
-        recycle={false}
-        numberOfPieces={350}
-        onConfettiComplete={() => {
-          setIsConfettiActive(false);
-        }}
-        gravity={0.2}
-        tweenDuration={2500}
       />
     </div>
   );

@@ -7,7 +7,7 @@ import {
 } from "@/components/ui/dialog";
 import { Player } from "@/models";
 import { DialogDescription } from "@radix-ui/react-dialog";
-import { useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import GuessTracker from "./GuessTracker";
 import StatBox from "@/components/StatBox";
 import { IoShareSocialSharp } from "react-icons/io5";
@@ -15,6 +15,7 @@ import { IoMdTrophy } from "react-icons/io";
 import { FaChartColumn, FaChartLine } from "react-icons/fa6";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
+import Confetti from "react-confetti";
 
 interface GameSummaryModalProps {
   isOpen: boolean;
@@ -48,6 +49,14 @@ const GameSummaryModal = ({
     }
     return content;
   }, [hasWon]);
+
+  const [isConfettiActive, setIsConfettiActive] = useState(false);
+
+  useEffect(() => {
+    if (isOpen && hasWon) {
+      setIsConfettiActive(true);
+    }
+  }, [hasWon, isOpen]);
 
   return (
     <>
@@ -107,6 +116,16 @@ const GameSummaryModal = ({
           </Button>
         </DialogContent>
       </Dialog>
+      <Confetti
+        run={isConfettiActive}
+        recycle={false}
+        numberOfPieces={350}
+        onConfettiComplete={() => {
+          setIsConfettiActive(false);
+        }}
+        gravity={0.2}
+        tweenDuration={2500}
+      />
     </>
   );
 };

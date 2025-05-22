@@ -132,3 +132,27 @@ export const dailyPlayersRelations = relations(
     }),
   })
 );
+
+export const guessesTable = pgTable("guesses", {
+  id: integer().primaryKey().generatedAlwaysAsIdentity(),
+  guessOrder: smallint("guess_order").notNull(),
+  userId: varchar("user_id", { length: 255 }).notNull(),
+  playerId: integer("player_id")
+    .notNull()
+    .references(() => playersTable.id),
+  dailyPlayerId: integer("daily_player_id")
+    .notNull()
+    .references(() => dailyPlayersTable.id),
+  createdAt: date("created_at").notNull().defaultNow(),
+});
+
+export const guessesRelations = relations(guessesTable, ({ one }) => ({
+  player: one(playersTable, {
+    fields: [guessesTable.playerId],
+    references: [playersTable.id],
+  }),
+  dailyPlayer: one(dailyPlayersTable, {
+    fields: [guessesTable.dailyPlayerId],
+    references: [dailyPlayersTable.id],
+  }),
+}));

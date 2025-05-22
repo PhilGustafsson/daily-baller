@@ -1,14 +1,6 @@
-import { cn } from "@/lib/utils";
 import { Command as CommandPrimitive } from "cmdk";
-import { Check } from "lucide-react";
 import { useMemo, useState } from "react";
-import {
-  Command,
-  CommandEmpty,
-  CommandGroup,
-  CommandItem,
-  CommandList,
-} from "./command";
+import { Command, CommandGroup, CommandItem, CommandList } from "./command";
 import { Input } from "./input";
 import { Popover, PopoverAnchor, PopoverContent } from "./popover";
 import { Skeleton } from "./skeleton";
@@ -31,7 +23,6 @@ export function AutoComplete<T extends string>({
   onSearchValueChange,
   items,
   isLoading,
-  emptyMessage = "No items.",
   placeholder = "Search...",
 }: Props<T>) {
   const [open, setOpen] = useState(false);
