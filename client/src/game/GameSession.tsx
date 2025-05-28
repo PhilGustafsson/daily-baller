@@ -37,7 +37,7 @@ const GameSession = ({
         queryKey: ["history", user?.sub],
       });
       queryClient.invalidateQueries({
-        queryKey: ["guess_date", date, user?.sub],
+        queryKey: ["stats", date],
       });
     },
   });

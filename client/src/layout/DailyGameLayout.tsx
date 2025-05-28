@@ -37,8 +37,6 @@ const DailyGameLayout = () => {
 
   useEffect(() => {
     if (!isAuthenticated) {
-      console.log("not authenticated");
-      // get guesses from local storage
       const storedGuessedPlayers = localStorage.getItem(
         `guessedPlayers_${date}`
       );

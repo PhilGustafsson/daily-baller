@@ -1,5 +1,5 @@
 import GameHistory from "@/components/profile/GameHistory";
-import { useAuth0 } from "@auth0/auth0-react";
+import { useAuth0, withAuthenticationRequired } from "@auth0/auth0-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import UserStats from "@/components/profile/UserStats";
@@ -49,4 +49,6 @@ const ProfileLayout = () => {
   );
 };
 
-export default ProfileLayout;
+export default withAuthenticationRequired(ProfileLayout, {
+  onRedirecting: () => <></>,
+});

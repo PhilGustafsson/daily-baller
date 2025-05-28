@@ -1,20 +1,16 @@
 import { fetchHistory } from "@/fetch";
 import { useAuth0 } from "@auth0/auth0-react";
 import { useQuery } from "@tanstack/react-query";
-import DailyGameSummaryRow from "./DailyGameSummaryRow";
 import {
   Table,
   TableBody,
-  TableCaption,
   TableCell,
   TableHead,
   TableHeader,
   TableRow,
 } from "../ui/table";
 import { Link } from "react-router";
-import { Button } from "../ui/button";
 import GameHistoryPlayButton from "./GameHistoryPlayButton";
-import { useCallback, useMemo } from "react";
 import { DailyGameStatus } from "@/models";
 
 const GameHistory = () => {

@@ -4,7 +4,6 @@ import { useAuth0 } from "@auth0/auth0-react";
 import {
   Table,
   TableBody,
-  TableCaption,
   TableCell,
   TableHead,
   TableHeader,
@@ -55,7 +54,7 @@ const UserStats = () => {
               Average Amount of Guesses
             </TableCell>
             <TableCell className="text-right">
-              {data?.averageGuessesPerGame}
+              {data!.averageGuessesPerGame.toFixed(2)}
             </TableCell>
           </TableRow>
 

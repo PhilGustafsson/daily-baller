@@ -2,7 +2,6 @@ import { AutoComplete } from "@/components/ui/autocomplete";
 import { fetchPlayerById, fetchPlayersByName } from "@/fetch";
 import { Player } from "@/models";
 import { useQuery } from "@tanstack/react-query";
-import { on } from "events";
 import { useState } from "react";
 
 interface PlayerSelectorProps {

@@ -18,7 +18,6 @@ import { toast } from "sonner";
 import Confetti from "react-confetti";
 import { useQuery } from "@tanstack/react-query";
 import { fetchDailyGameStats } from "@/fetch";
-import { LoaderCircle } from "lucide-react";
 
 interface GameSummaryModalProps {
   isOpen: boolean;
@@ -38,12 +37,10 @@ const GameSummaryModal = ({
   maxGuesses,
   date,
 }: GameSummaryModalProps) => {
-  const { data: dailyGameStats, isLoading: isLoadingDailyGameStats } = useQuery(
-    {
-      queryKey: ["stats", date],
-      queryFn: () => fetchDailyGameStats(date),
-    }
-  );
+  const { data: dailyGameStats } = useQuery({
+    queryKey: ["stats", date],
+    queryFn: () => fetchDailyGameStats(date),
+  });
   const modalTextContent = useMemo(() => {
     let content = {
       title: "",
