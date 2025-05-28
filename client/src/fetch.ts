@@ -1,4 +1,4 @@
-import { Guess, Player } from "./models";
+import { DailyGameSummary, Guess, Player, UserGameStats } from "./models";
 
 const API_URL = import.meta.env.VITE_API_URL;
 
@@ -65,4 +65,28 @@ export async function fetchPlayersFromGuesses(
     playerIds.map((playerId) => fetchPlayerById(playerId))
   );
   return players;
+}
+
+export async function fetchHistory(
+  tokenGetter: () => Promise<string>
+): Promise<DailyGameSummary[]> {
+  const token = await tokenGetter();
+  const response = await fetch(`${API_URL}/history`, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  });
+  return response.json();
+}
+
+export async function fetchStats(
+  tokenGetter: () => Promise<string>
+): Promise<UserGameStats> {
+  const token = await tokenGetter();
+  const response = await fetch(`${API_URL}/stats`, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+    },
+  });
+  return response.json();
 }

@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Player } from "../models";
 import { putGuess, PutGuessBody } from "../fetch";
-import { useMutation } from "@tanstack/react-query";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
 import GuessSummary from "./GuessRow/GuessSummary";
 import GuessTracker from "./GuessTracker";
 import { Toaster } from "@/components/ui/sonner";
@@ -21,7 +21,8 @@ const GameSession = ({
   date,
   previousGuessedPlayers,
 }: GameSessionProps) => {
-  const { isAuthenticated, getAccessTokenSilently } = useAuth0();
+  const { isAuthenticated, getAccessTokenSilently, user } = useAuth0();
+  const queryClient = useQueryClient();
   const maxGuesses = 10;
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [guessedPlayers, setGuessedPlayers] = useState<Player[]>([]);
@@ -30,6 +31,14 @@ const GameSession = ({
   const postGuessMutation = useMutation({
     mutationFn: (body: PutGuessBody) => {
       return putGuess(body, date, getAccessTokenSilently);
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({
+        queryKey: ["history", user?.sub],
+      });
+      queryClient.invalidateQueries({
+        queryKey: ["guess_date", date, user?.sub],
+      });
     },
   });
 
