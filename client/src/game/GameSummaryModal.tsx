@@ -16,6 +16,9 @@ import { FaChartColumn, FaChartLine } from "react-icons/fa6";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
 import Confetti from "react-confetti";
+import { useQuery } from "@tanstack/react-query";
+import { fetchDailyGameStats } from "@/fetch";
+import { LoaderCircle } from "lucide-react";
 
 interface GameSummaryModalProps {
   isOpen: boolean;
@@ -24,8 +27,8 @@ interface GameSummaryModalProps {
   guessCount: number;
   onOpenChange: (open: boolean) => void;
   maxGuesses: number;
+  date: string;
 }
-
 const GameSummaryModal = ({
   isOpen,
   correctPlayer,
@@ -33,7 +36,14 @@ const GameSummaryModal = ({
   guessCount,
   onOpenChange,
   maxGuesses,
+  date,
 }: GameSummaryModalProps) => {
+  const { data: dailyGameStats, isLoading: isLoadingDailyGameStats } = useQuery(
+    {
+      queryKey: ["stats", date],
+      queryFn: () => fetchDailyGameStats(date),
+    }
+  );
   const modalTextContent = useMemo(() => {
     let content = {
       title: "",
@@ -84,24 +94,26 @@ const GameSummaryModal = ({
           <hr className="border-white opacity-40" />
           <div className="flex flex-col gap-3">
             <div className="grid grid-cols-3 sm:grid-cols-3 gap-4">
-              <StatBox
-                icon={<FaChartLine size={28} />}
-                color="bg-secondary-800 "
-                title="Average guesses"
-                value="6"
-              />
-              <StatBox
-                icon={<FaChartColumn size={28} />}
-                color="bg-amber-400"
-                title="Total players"
-                value="11"
-              />
-              <StatBox
-                icon={<IoMdTrophy size={28} />}
-                color="bg-purple-500"
-                title="Players won"
-                value="8"
-              />
+              <>
+                <StatBox
+                  icon={<FaChartLine size={28} />}
+                  color="bg-secondary-800 "
+                  title="Average guesses"
+                  value={dailyGameStats?.averageGuesses.toFixed(2) || "N/A"}
+                />
+                <StatBox
+                  icon={<FaChartColumn size={28} />}
+                  color="bg-amber-400"
+                  title="Total players"
+                  value={dailyGameStats?.totalPlayers || "N/A"}
+                />
+                <StatBox
+                  icon={<IoMdTrophy size={28} />}
+                  color="bg-purple-500"
+                  title="Players won"
+                  value={dailyGameStats?.playersWon || "N/A"}
+                />
+              </>
             </div>
           </div>
 

@@ -69,3 +69,9 @@ export type UserGameStats = {
   averageGuessesPerGame: number;
   winRate: number;
 };
+
+export type DailyGameStats = {
+  averageGuesses: number;
+  totalPlayers: number;
+  playersWon: number;
+};

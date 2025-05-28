@@ -225,6 +225,54 @@ app.get("/stats", jwtCheck, async (req, res) => {
   res.json(userStats);
 });
 
+app.get("/stats/:date", async (req, res) => {
+  const { date } = req.params;
+  const dailyPlayer = await db.query.dailyPlayersTable.findFirst({
+    where: (dailyPlayer, { eq }) => eq(dailyPlayer.date, date),
+  });
+  if (!dailyPlayer) {
+    res.status(404).json({ message: `No player found for date: ${date}` });
+    return;
+  }
+  const guesses = await db.query.guessesTable.findMany({
+    where: (guess, { eq }) => eq(guess.dailyPlayerId, dailyPlayer.id),
+  });
+  const groupedGuesses: Record<string, typeof guesses> = {};
+  for (const guess of guesses) {
+    if (!groupedGuesses[guess.userId]) {
+      groupedGuesses[guess.userId] = [];
+    }
+    groupedGuesses[guess.userId].push(guess);
+  }
+
+  let totalFinishedGuesses = 0;
+  let playersWon = 0;
+  let playersLost = 0;
+
+  Object.values(groupedGuesses).forEach((userGuesses) => {
+    const status = getDailyGameStatus(userGuesses, dailyPlayer.playerId);
+    if (status === DailyGameStatus.WON) {
+      playersWon++;
+    } else if (status === DailyGameStatus.LOST) {
+      playersLost++;
+    }
+    if (
+      status !== DailyGameStatus.IN_PROGRESS &&
+      status !== DailyGameStatus.NOT_STARTED
+    ) {
+      totalFinishedGuesses += userGuesses.length;
+    }
+  });
+
+  const averageGuesses = totalFinishedGuesses / (playersWon + playersLost) || 0;
+  const playerStats = {
+    averageGuesses,
+    totalPlayers: Object.keys(groupedGuesses).length,
+    playersWon,
+  };
+  res.json(playerStats);
+});
+
 const server = app.listen(3000, () => {
   console.log("Server is running on port 3000");
 });
