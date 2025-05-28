@@ -117,6 +117,7 @@ const GameSession = ({
         correctPlayer={correctPlayer}
         guessCount={guessedPlayers.length}
         maxGuesses={maxGuesses}
+        date={date}
       />
     </div>
   );

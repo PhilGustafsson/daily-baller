@@ -1,4 +1,10 @@
-import { DailyGameSummary, Guess, Player, UserGameStats } from "./models";
+import {
+  DailyGameStats,
+  DailyGameSummary,
+  Guess,
+  Player,
+  UserGameStats,
+} from "./models";
 
 const API_URL = import.meta.env.VITE_API_URL;
 
@@ -88,5 +94,12 @@ export async function fetchStats(
       Authorization: `Bearer ${token}`,
     },
   });
+  return response.json();
+}
+
+export async function fetchDailyGameStats(
+  date: string
+): Promise<DailyGameStats> {
+  const response = await fetch(`${API_URL}/stats/${date}`);
   return response.json();
 }
