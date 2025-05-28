@@ -12,7 +12,7 @@ import { Player } from "@/models";
 
 const DailyGameLayout = () => {
   const { date } = useParams() as { date: string };
-  const { isAuthenticated, getAccessTokenSilently } = useAuth0();
+  const { isAuthenticated, getAccessTokenSilently, user } = useAuth0();
   const [localStorageGuesses, setLocalStorageGuesses] = useState<Player[]>([]);
 
   const { isLoading: isLoadingCorrectPlayer, data: correctPlayer } = useQuery({
@@ -21,7 +21,7 @@ const DailyGameLayout = () => {
   });
 
   const { isLoading: isLoadingDBGuesses, data: dbGuesses } = useQuery({
-    queryKey: ["guess_date", date],
+    queryKey: ["guess_date", date, user?.sub],
     enabled: isAuthenticated,
     queryFn: () => fetchGuesses(date, getAccessTokenSilently),
   });
@@ -30,15 +30,10 @@ const DailyGameLayout = () => {
     isLoading: isLoadingPreviouslyGuessedPlayers,
     data: previouslyGuessedPlayers,
   } = useQuery({
-    queryKey: ["guesses", date],
+    queryKey: ["guesses", date, dbGuesses],
     enabled: isAuthenticated && !isLoadingDBGuesses,
     queryFn: () => fetchPlayersFromGuesses(dbGuesses!),
   });
-
-  console.log("db", dbGuesses);
-  console.log("date", date);
-
-  console.log("previouslyGuessedPlayers", previouslyGuessedPlayers);
 
   useEffect(() => {
     if (!isAuthenticated) {

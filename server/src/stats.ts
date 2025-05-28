@@ -2,7 +2,9 @@ export enum DailyGameStatus {
   WON,
   IN_PROGRESS,
   LOST,
+  NOT_STARTED,
 }
+
 interface Guess {
   id: number;
   playerId: number;
@@ -13,7 +15,7 @@ interface Guess {
 }
 
 export interface DailyGameSummary {
-  date: Date;
+  date: string;
   amountOfGuesses: number;
   status: DailyGameStatus;
 }
@@ -30,4 +32,33 @@ export const getDailyGameStatus = (
     : amountOfGuesses >= 10
       ? DailyGameStatus.LOST
       : DailyGameStatus.IN_PROGRESS;
+};
+
+export const getPlayerStats = (gameSummaries: DailyGameSummary[]) => {
+  const totalFinishedGuesses = gameSummaries.reduce((acc, summary) => {
+    if (
+      summary.status === DailyGameStatus.WON ||
+      summary.status === DailyGameStatus.LOST
+    ) {
+      return acc + summary.amountOfGuesses;
+    }
+    return acc;
+  }, 0);
+
+  const totalGames = gameSummaries.length;
+  const gamesWon = gameSummaries.filter(
+    (summary) => summary.status === DailyGameStatus.WON
+  ).length;
+  const gamesLost = gameSummaries.filter(
+    (summary) => summary.status === DailyGameStatus.LOST
+  ).length;
+  const stats = {
+    totalFinishedGuesses: totalFinishedGuesses,
+    totalGames: totalGames,
+    wonGames: gamesWon,
+    lostGames: gamesLost,
+    averageGuessesPerGame: totalFinishedGuesses / (gamesWon + gamesLost) || 0,
+    winRate: totalGames > 0 ? (gamesWon / totalGames) * 100 : 0,
+  };
+  return stats;
 };

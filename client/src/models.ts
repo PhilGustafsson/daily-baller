@@ -47,3 +47,25 @@ export type Guess = {
   dailyPlayerId: number;
   createdAt: string;
 };
+
+export enum DailyGameStatus {
+  WON,
+  IN_PROGRESS,
+  LOST,
+  NOT_STARTED,
+}
+
+export type DailyGameSummary = {
+  date: string;
+  amountOfGuesses: number;
+  status: DailyGameStatus;
+};
+
+export type UserGameStats = {
+  totalFinishedGuesses: number;
+  totalGames: number;
+  wonGames: number;
+  lostGames: number;
+  averageGuessesPerGame: number;
+  winRate: number;
+};

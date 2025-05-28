@@ -2,9 +2,14 @@ import express from "express";
 import "dotenv/config";
 import { drizzle } from "drizzle-orm/node-postgres";
 import * as schema from "./db/schema";
-import { eq, ilike } from "drizzle-orm";
+import { eq, ilike, count } from "drizzle-orm";
 import { auth } from "express-oauth2-jwt-bearer";
-import { getDailyGameStatus } from "./stats";
+import {
+  DailyGameStatus,
+  DailyGameSummary,
+  getDailyGameStatus,
+  getPlayerStats,
+} from "./stats";
 
 var cors = require("cors");
 
@@ -135,8 +140,59 @@ app.put("/guess/:date", jwtCheck, async (req, res) => {
   res.status(201).json({ message: "Guess created" });
 });
 
-app.get("/stats", async (req, res) => {
-  const userId = "google-oauth2|109735414688125498965";
+app.get("/history", jwtCheck, async (req, res) => {
+  // Fetch game history for the authenticated user
+  const userId = req.auth?.payload.sub;
+  const today = new Date().toISOString().split("T")[0];
+  const guesses = await db.query.guessesTable.findMany({
+    where: (guess, { eq }) => eq(guess.userId, userId!),
+  });
+
+  const allDailyPlayers = await db.query.dailyPlayersTable.findMany({
+    where: (dailyPlayer, { lte }) => lte(dailyPlayer.date, today),
+  });
+  const result: Record<string, DailyGameSummary> = {};
+  for (const dailyPlayer of allDailyPlayers) {
+    result[dailyPlayer.date] = {
+      date: dailyPlayer.date,
+      amountOfGuesses: 0,
+      status: DailyGameStatus.NOT_STARTED,
+    };
+  }
+
+  const groupedGuesses: Record<number, typeof guesses> = {};
+  for (const guess of guesses) {
+    if (!groupedGuesses[guess.dailyPlayerId]) {
+      groupedGuesses[guess.dailyPlayerId] = [];
+    }
+    groupedGuesses[guess.dailyPlayerId].push(guess);
+  }
+  const stats: DailyGameSummary[] = await Promise.all(
+    Object.entries(groupedGuesses).map(async ([dailyPlayerId, guesses]) => {
+      const dailyPlayer = await db.query.dailyPlayersTable.findFirst({
+        where: (dailyPlayer, { eq }) =>
+          eq(dailyPlayer.id, Number(dailyPlayerId)),
+      });
+
+      const status = getDailyGameStatus(guesses, dailyPlayer!.playerId);
+      return {
+        date: dailyPlayer!.date,
+        amountOfGuesses: guesses.length,
+        status,
+      };
+    })
+  );
+
+  for (const stat of stats) {
+    result[stat.date] = stat;
+  }
+
+  res.json(Object.values(result).reverse());
+});
+
+app.get("/stats", jwtCheck, async (req, res) => {
+  const userId = req.auth?.payload.sub;
+
   const guesses = await db.query.guessesTable.findMany({
     where: (guess, { eq }) => eq(guess.userId, userId!),
   });
@@ -148,27 +204,25 @@ app.get("/stats", async (req, res) => {
     }
     groupedGuesses[guess.dailyPlayerId].push(guess);
   }
-  const stats = await Promise.all(
+  const stats: DailyGameSummary[] = await Promise.all(
     Object.entries(groupedGuesses).map(async ([dailyPlayerId, guesses]) => {
       const dailyPlayer = await db.query.dailyPlayersTable.findFirst({
         where: (dailyPlayer, { eq }) =>
           eq(dailyPlayer.id, Number(dailyPlayerId)),
-        with: {
-          player: true,
-        },
       });
-      if (!dailyPlayer) return null;
 
-      const correctPlayerId = dailyPlayer.playerId;
-      const status = getDailyGameStatus(guesses, correctPlayerId);
+      const status = getDailyGameStatus(guesses, dailyPlayer!.playerId);
       return {
-        date: dailyPlayer.date,
+        date: dailyPlayer!.date,
         amountOfGuesses: guesses.length,
         status,
       };
     })
   );
-  res.json(stats.filter((stat) => stat !== null));
+
+  const userStats = getPlayerStats(stats);
+
+  res.json(userStats);
 });
 
 const server = app.listen(3000, () => {

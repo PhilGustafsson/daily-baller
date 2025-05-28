@@ -6,6 +6,7 @@ import App from "./App.tsx";
 import DailyGameLayout from "./layout/DailyGameLayout.tsx";
 import HomeLayout from "./layout/HomeLayout.tsx";
 import { Auth0Provider } from "@auth0/auth0-react";
+import ProfileLayout from "./layout/ProfileLayout.tsx";
 
 const router = createBrowserRouter([
   {
@@ -19,6 +20,10 @@ const router = createBrowserRouter([
       {
         path: "/daily/:date",
         element: <DailyGameLayout />,
+      },
+      {
+        path: "/profile",
+        element: <ProfileLayout />,
       },
     ],
   },
