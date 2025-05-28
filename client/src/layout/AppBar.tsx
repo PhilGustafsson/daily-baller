@@ -2,7 +2,6 @@ import LoginButton from "@/components/LoginButton";
 import LogoutButton from "@/components/LogoutButton";
 import { useAuth0 } from "@auth0/auth0-react";
 import { FaChartLine } from "react-icons/fa6";
-import { IoGitBranchSharp } from "react-icons/io5";
 import { Link } from "react-router";
 
 const AppBar = () => {

@@ -1,5 +1,4 @@
-import { DailyGameStatus, DailyGameSummary } from "@/models";
-import { stat } from "fs";
+import { DailyGameSummary } from "@/models";
 
 const DailyGameSummaryRow = ({
   amountOfGuesses,
