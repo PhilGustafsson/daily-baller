@@ -4,7 +4,7 @@ Project Screencast: https://www.youtube.com/watch?v=rsQfyVYJGgY
 
 Emil (emiho191) Screencast - https://www.youtube.com/watch?v=q-nxeEOQbEw
 
-Philip (phigu187) Screencast - link here
+Philip (phigu187) Screencast - https://youtu.be/Zao7KuYxVw0 
 
 ## Project specification
 
