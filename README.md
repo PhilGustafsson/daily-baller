@@ -1,5 +1,12 @@
 # TDDD27_2025_emiho191_phigu187
 
+Project Screencast: https://www.youtube.com/watch?v=rsQfyVYJGgY
+
+Individual Screencasts:
+emiho191 - link here
+
+phigu187 - link here
+
 ## Project specification
 
 ### Functional
