@@ -2,10 +2,9 @@
 
 Project Screencast: https://www.youtube.com/watch?v=rsQfyVYJGgY
 
-Individual Screencasts:
-emiho191 - link here
+Emil (emiho191) Screencast - https://www.youtube.com/watch?v=q-nxeEOQbEw
 
-phigu187 - link here
+Philip (phigu187) Screencast - link here
 
 ## Project specification
 
