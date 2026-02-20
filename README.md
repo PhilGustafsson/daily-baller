@@ -19,3 +19,6 @@ Search for a player and lock in your guess. You will receive feedback across six
 * 🟩 **Green:** Perfect match!
 * 🟨 **Yellow:** At least one match.
 * 🟥 **Red:** No match.
+
+
+![Game Session Example](./images/daily_baller.png)
