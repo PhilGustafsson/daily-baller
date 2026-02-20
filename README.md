@@ -1,44 +1,21 @@
-# TDDD27_2025_emiho191_phigu187
+# ⚽ Daily Baller
 
-Project Screencast: https://www.youtube.com/watch?v=rsQfyVYJGgY
+A daily guessing game for football fans, inspired by Wordle! Where the goal is to dentify the mystery footballer of the day.
 
-Emil (emiho191) Screencast - https://www.youtube.com/watch?v=q-nxeEOQbEw
+## 🏆 The Objective
+Guess the correct footballer using as few attempts as possible. With every guess, you will get color coded hints to help you narrow down the answer. 
 
-Philip (phigu187) Screencast - https://youtu.be/Zao7KuYxVw0 
+## 🎮 How to Play
+Search for a player and lock in your guess. You will receive feedback across six key categories:
 
-## Project specification
+* **Age:** Up or down arrows indicate if the player is older or younger.
+* **Nationality:** Did you guess the correct home country?
+* **Clubs:** Do they currently play for, or have played for, the same club?
+* **Leagues:** Do they play in the same league (e.g., Premier League, Bundesliga, Serie A)?
+* **Position:** Did you guess the correct position?
+* **Trophies:** Have they won the same major trophies?
 
-### Functional
-
-We aspire to create a daily game, similar to wordle, gamedle, loldle and many others. The objective for our game is guess a specific football player, where there is a new player for each day.
-
-The process of the game will be the follow.
-
-- The player starts by guessing a footballer, for example Leonel Messi.
-- If the player is not Leonel Messi, the application will provide clues that will compare the correct player to Leonel Messi, in different areas of football. For example, country, league, world cup titles, age, etc.
-- If the player guesses the correct player they win!
-
-Everyone should be able to play the daily game. But if a player wants to play the game from previous days they have to register an account.
-
-If a player is signed in. They will also be able to see their guessing stats for each day and also have stats for their average guesses etc.
-
-The site will also save guessing data from all users. Averague guesses etc.
-
-### Technological
-
-#### Client
-
-The client frameworks that we are gonna use for this application is
-React, using Typescript. We will use Vite to build the client.
-
-TailwindCSS will be used for styling the client.
-
-For simple components we will look at shadcn.ui which is a minimal ui component library.
-
-For data fetching we use Tanstack-Query (formerly React-Query).
-
-#### Server
-
-For the database. We will use PostgreSQL.
-
-We will also create an Express.js backend. Which will communicate with our postgreSQL database. We will use Drizzle ORM to handle communication with the database.
+### 🚦 Hint Guide
+* 🟩 **Green:** Perfect match!
+* 🟨 **Yellow:** At least one match.
+* 🟥 **Red:** No match.
